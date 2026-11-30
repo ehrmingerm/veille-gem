@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-30T01:53:47+00:00",
+ "genere": "2026-11-30T13:24:16+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 1,
+   "retenus": 1,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-11-25"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 13,
+ "total": 12,
  "items": [
   {
    "id": "u904063e2",
@@ -86,14 +86,6 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u3ce2dc72",
-   "title": "Monistrol-sur-Loire : une chatte disparu depuis une semaine sur la route du Pont de Lignon",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQzJSanZCQzJTRFZjZW9zVEhya3hzZFcwWEJrSkZhOTJ5LVlrNGxEdTk4LU1yOUxqdUUydTljX3I5d2M3dllXaDlsMEFFVUNOQ0FFeEEwVnlaMUdUVW9WRHJXSzlONUJNZGg2TVVEUHVLWGJPajJybWpadGJCZ09jQnFrN3hPOEtPUnB6MTYxemFYN3dLb285ajRyR3NqbzNKVEhHQjZ4TEJHTzhBb1VCNVp2NU8xb3I4VTlHSnN5N043OWhiRWxIOVQwa3V1a1l0TnNLT0F6bTZIbTYwN2VrZ2RVUnZmdGNT?oc=5",
-   "source": "La Commère 43",
-   "published": "2026-11-25",
-   "feed": "terme-exact"
-  },
-  {
    "id": "uc7f1167e",
    "title": "Santé mentale : entre le généraliste et l’hôpital, le chaînon manquant",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmNCSXd4N3NvN2R4QUxWdDZMb2R5ajVmQ1NOY2l1SnpublJhT1FuSnNoN3pjY25LZE5IdHY5a1NsZE9RamVRVU5OS2xjYUJXRFpvSjJfYzJuLTk4SmRGTmpJcG5OZmJxM2RQTWNOMDRhNFJPbFFTQi1ReElJa0w4MXd3LVh2ZHBuc29vdkVkdkpJSXVqa01EdkZkS0VwcnhwVDBV?oc=5",
@@ -126,12 +118,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ube7187ad",
-   "title": "Autisme : \"Le manque de places en unités d'accueil est un vrai sujet, mais l'offre d'accompagnement s'est diversifiée\"",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMXV2TnJVamVGUWlZUGUweEFQUEVxREJKRUd0ZDkxa0NmQjk1UFJhS0k4ZFFiTmhvY0dMdV9na1VMelhaLTM3VkV0SDNiZ2dUNDZoWGlXMlRhYlQxYW5nemd2V0R3Z0JwUXFTai1PbTJXR2dxbDdkeVQ5b3VVbnA0REpiUVdPcnN5d3I4cnFreEkzbjBjLU9HWFBGMWZKTWg0QWRreldwZG16UUttcnJGcWIzNmNMTk1nZENWX2tkbFNrLVRUR1AzdGVyWDAzdVdNSk1oZm92UWV0YXlmUVJHYnJkUzlSVzJQZGl1NWQtMVJOUHRQLXJsNg?oc=5",
-   "source": "La Provence",
+   "id": "ud1c56df6",
+   "title": "La Chapelle-sur-Erdre. Le Rendez-vous des Possibles : deux semaines dédiées au handicap",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQ0FUWkVsbUJvdE5oQ2JrU0NXYlRucHRoMUN3Tkh5TmJPZHVlVXlPcmxzNm41S1kwOVc3M0hQWFRWOFpodVNMaTJVaTNpR09WMjJXRzdRbUxueWFmY2J1QmdRSmRZRTMwSGpJckNfX3cyWk1Ybk1Ra2VMbU1aY0FTeU9qNXF6RWlpd2J2eDY1cnNKSnRhcGlpWURRME1UdDZUem1LTU5RWWZ5RmZ2SlZZUXM0dmF3WmVoMDdhMUFVTElqVGNvTkN2QjRUZURoWlNBQXhqVGE3d2JWRDAxT0lCTVY1YlFyNTR0VnlONzUtWHNoTFNpWG55S0lXUkUxeWkydi1PSjBMQkVJSGc2U3RqODhSNEh1djNGRzNDdzlPOA?oc=5",
+   "source": "Ouest-France",
    "published": "2026-11-23",
-   "feed": "terme-exact-pluriel"
+   "feed": "terme-exact"
   },
   {
    "id": "u5d3516a0",
