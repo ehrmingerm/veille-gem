@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-27T12:02:26+00:00",
+ "genere": "2026-11-30T01:53:47+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,14 +10,14 @@
    "retenus": 8,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-11-27"
+   "plus_recent": "2026-11-29"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 3,
-   "retenus": 3,
+   "bruts": 2,
+   "retenus": 2,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-11-25"
@@ -26,11 +26,11 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 3,
+   "retenus": 3,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-11-21"
+   "plus_recent": "2026-11-25"
   },
   {
    "cle": "federation",
@@ -43,8 +43,24 @@
    "plus_recent": ""
   }
  ],
- "total": 12,
+ "total": 13,
  "items": [
+  {
+   "id": "u904063e2",
+   "title": "Monistrol-sur-Loire. Groupe d’entraide mutuel : « Ici on ne soigne pas, on se retrouve »",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2Z5emh1WnlLVF9NSDdNcXZaeTlxTVAtRDJGMzk0MUw2dVVUdElUWmZkTFNzM3g0WGNBRk5aLWNxbVZwQVRwN0pQMFV4d21peTJoUjk4YXczVkVicFo5T2lRVWcybnlQRjBkakdHbnpPc2FiWng3aWVxQmJzMVV0VHY4OHllcEVFaDI5RGhoWWVsWGxTbEpNZ3pTWkY3TTliOUZQdFln?oc=5",
+   "source": "Le Progrès",
+   "published": "2026-11-29",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u30f17b6d",
+   "title": "« Ici je me sens bien, c’est comme une deuxième famille » : à Dinard, le Sémaphore lutte contre l’isolement depuis 20 ans",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbTByVVYxQVYwcElDdGt3Qkw1Q0dqMmo1c0tTQTRJNGw2ZF82T2hSTFhqN3lVdVdxa1Q0Z2RxZFM4elhlSWxrR1p2ZDJOQXIyWjgtTGZTQzZ1aF9FZ283VTR6ZllSYW1SYkl4Yjl1ai1jZGJKdnc2V2JGQVNZM2NFc2JWQ0xrVlZ6VExNN3A1SG1jT2tpcjg3eGF3X1BTbzV1WU9hRUtKRk4zTEN1alBDRzNWQ1dVdTIxV2VIU3BGVHBZZ3Uxazh1SlU1LXlHemEyX2tONUpib0o1YU05S19yZkxIcEU0QmVncUE2YTltRWE5VVd4S0g3ZFQxLVB6R1ZGdURsdzQwVjVlS29JX1ZMV19GdnFGQ3ZQd25UUjVZYlBvV1Uw?oc=5",
+   "source": "Ouest-France",
+   "published": "2026-11-27",
+   "feed": "terme-exact"
+  },
   {
    "id": "u693ee59c",
    "title": "Bayeux. Le Groupe d'entraide mutuelle organise son marché de Noël",
@@ -94,6 +110,14 @@
    "feed": "terme-exact"
   },
   {
+   "id": "ua29c3d6",
+   "title": "Semaines d'information sur la santé mentale",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaks4bTZWbWVRWjlWcmRUdkRELWs2NDRaQkVKa0tQMWdLcEMxcGl1U09YdjJBanctd3ZTZzNwTW11cjdDRWVWSkxFQkVGTE0yQ0xhd3dZNlZPcF9sazlKZkJPaTg0d3hxNzdnM3ZBaUFzN0t0TVNRU1EyaUNib1hnNUZYVUpPUFZPUGxTcnhZTm53dWtRMktfTFB4Um1SMHN5UzdodA?oc=5",
+   "source": "Ville de Reims",
+   "published": "2026-11-25",
+   "feed": "sigle-qualifie"
+  },
+  {
    "id": "uf95d7486",
    "title": "Jeux, exposition, café et concert : à Dinard, l’association Le Sémaphore fête ses 20 ans lors d’une journée festive",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVThTN0gyXzUzTlN2aTJLOTZiVThyek9JZjViQjBsb0k3b3VjMEFTT3l1NTRfLUNyZFpEaW1NWThrNnhYSlFpbUswZjg2cGFDeTgwSVo0SnpmOHlzRjVWaEd6cy1HOVNDVFBwMG55LU84WExPTEdVZEhIS0xESXV0Z25aVlBEdlQ2NDhvYXhKdlN3WWZGM1loclZrRk1XRzlmTmFuNlpsRnRUZ0piV2ZTSjlTWGVQU2xMdThJSWVBbWZiaDRBeFlfdFZsbTQ4eGRRbElTRmFjYXJhTnQ4Y3ZBRnBMMjgyZlI0d1RDaU1PbjJvdmdXMWV4WnlQb05paWNIbE1aTGgtTVlucGhVem1FbW9EN21pWC02YVNtcWM1ajY?oc=5",
@@ -121,25 +145,9 @@
    "id": "u180520a2",
    "title": "À Beaux, l’État mobilise 1,23 million d’euros pour moderniser l’EHPAD Les Cèdres",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMWw5WUtmMHl4aTRuRWNmWmtuZzhNMXVENmY1bzZQNENlRXVLREg0d2V1ZlBwb0NiemtOT3hqakZiYmxkZHltTG5fRDlsbW5SNDRScG1BbHBQWm43MTBQTFQtcWRFVkJNQkoxOXlnNHVzMW5BSDhwVVlNQlBzLWxkRmNBQ28ydXF2a25Hdl9RVEJ3SndWcE1OSkNkTjVnRVBweEhiLWlWSVFsMVZlSW9Ha0NyNDdZMWVzS2h3?oc=5",
-   "source": "Agence Régionale de Santé (ARS) Auvergne-Rhône-Alpes",
+   "source": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
    "published": "2026-11-20",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "u3d0744bd",
-   "title": "Quingey. Rompre l’isolement face à la souffrance psychique",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlEwU1hqYkhtNDJNRGluXzVDZjVKZU4wd3puTE9TWXlIay1aclBIZWxfVEFIUTBseVVwYWpwTGYzamlzRlBYSXBYaUVxQmdvcXRKc21PUUFfRjJpYjFTX1hYOHFFcF92ZlpsbEhUZHdLUVAyWGkzN3RqM2dLbHZDakp1UkJKM3NIUXQ3VmVmVVh6eWFwX3VqRXJJVzc?oc=5",
-   "source": "L'Est Républicain",
-   "published": "2026-11-15",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "ucdea486e",
-   "title": "Les Invités au Festin : cinq dispositifs repris par la Fondation Pluriel",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR21tay05MVVWb0JZcEhDSWd6UGtiTzNZcUUwZUNueWV5U3pLUFBsYkI1WUNUUmxNRUNnOVByVVNmMkQ5dnhmZkdraXdJWUpSclFEbUhvMF8tZFc5STlieUd4STcyX0JfV2VzbVlvaTBpMm1TNjI0bmMtbVZYbEtxUmdFNzNVLWlhaUowcFY5YnFNcjJBdWR5ZEl4azRTeGVpTlFPTW9Wc2hoWFZFaC12TjJGYmhleHRm?oc=5",
-   "source": "Plein Air",
-   "published": "2026-11-14",
-   "feed": "terme-exact"
   }
  ]
 }

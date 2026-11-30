@@ -1,9 +1,53 @@
 {
- "maj": "2026-11-27T12:02:26+00:00",
- "jours_couverts": 38,
- "total": 40,
- "liens_non_resolus": 40,
+ "maj": "2026-11-30T01:53:47+00:00",
+ "jours_couverts": 40,
+ "total": 43,
+ "liens_non_resolus": 43,
  "jours": [
+  {
+   "date": "2026-11-30",
+   "items": [],
+   "collecte": "2026-11-30T01:53:47+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "u904063e2",
+     "title": "Monistrol-sur-Loire. Groupe d’entraide mutuel : « Ici on ne soigne pas, on se retrouve »",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2Z5emh1WnlLVF9NSDdNcXZaeTlxTVAtRDJGMzk0MUw2dVVUdElUWmZkTFNzM3g0WGNBRk5aLWNxbVZwQVRwN0pQMFV4d21peTJoUjk4YXczVkVicFo5T2lRVWcybnlQRjBkakdHbnpPc2FiWng3aWVxQmJzMVV0VHY4OHllcEVFaDI5RGhoWWVsWGxTbEpNZ3pTWkY3TTliOUZQdFln?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Progrès",
+     "published": "2026-11-29",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "items": [
@@ -14,6 +58,18 @@
      "gnews": "",
      "resolu": false,
      "source": "lamanchelibre.fr",
+     "published": "2026-11-27",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u30f17b6d",
+     "title": "« Ici je me sens bien, c’est comme une deuxième famille » : à Dinard, le Sémaphore lutte contre l’isolement depuis 20 ans",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbTByVVYxQVYwcElDdGt3Qkw1Q0dqMmo1c0tTQTRJNGw2ZF82T2hSTFhqN3lVdVdxa1Q0Z2RxZFM4elhlSWxrR1p2ZDJOQXIyWjgtTGZTQzZ1aF9FZ283VTR6ZllSYW1SYkl4Yjl1ai1jZGJKdnc2V2JGQVNZM2NFc2JWQ0xrVlZ6VExNN3A1SG1jT2tpcjg3eGF3X1BTbzV1WU9hRUtKRk4zTEN1alBDRzNWQ1dVdTIxV2VIU3BGVHBZZ3Uxazh1SlU1LXlHemEyX2tONUpib0o1YU05S19yZkxIcEU0QmVncUE2YTltRWE5VVd4S0g3ZFQxLVB6R1ZGdURsdzQwVjVlS29JX1ZMV19GdnFGQ3ZQd25UUjVZYlBvV1Uw?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ouest-France",
      "published": "2026-11-27",
      "feed": "terme-exact",
      "summary": "",
@@ -144,6 +200,18 @@
      "source": "The Conversation",
      "published": "2026-11-25",
      "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "ua29c3d6",
+     "title": "Semaines d'information sur la santé mentale",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaks4bTZWbWVRWjlWcmRUdkRELWs2NDRaQkVKa0tQMWdLcEMxcGl1U09YdjJBanctd3ZTZzNwTW11cjdDRWVWSkxFQkVGTE0yQ0xhd3dZNlZPcF9sazlKZkJPaTg0d3hxNzdnM3ZBaUFzN0t0TVNRU1EyaUNib1hnNUZYVUpPUFZPUGxTcnhZTm53dWtRMktfTFB4Um1SMHN5UzdodA?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ville de Reims",
+     "published": "2026-11-25",
+     "feed": "sigle-qualifie",
      "summary": "",
      "statut": ""
     }
