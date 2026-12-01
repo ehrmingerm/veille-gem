@@ -1,28 +1,65 @@
 {
- "maj": "2026-12-01T09:21:48+00:00",
+ "maj": "2026-12-01T20:53:43+00:00",
  "jours_couverts": 41,
- "total": 45,
- "liens_non_resolus": 45,
+ "total": 48,
+ "liens_non_resolus": 48,
  "jours": [
   {
    "date": "2026-12-01",
-   "items": [],
-   "collecte": "2026-12-01T09:21:48+00:00",
+   "items": [
+    {
+     "id": "u6888995",
+     "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis »",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSERBRVFxUFlrYTEwU0lzbzlaUF9jcUZ2eTFreXM5UVZ4bkM5Skt6dXpfQ1ZMc0NUZnhVSzNPQm4zZTRSUFNMMkpQc0RCejFzWHJ6UFl4UHZnZV9HV3lETC14ak45NFRrTU00RWNEb3JJeGtVQnkzejNrLUZaRlQwY3V4R2lmQ1VaNDJEektfWU1SVEFmR1MxenlEdG1MVnNDYzNLenlYZFZVRVEzSnBhT3NfWG1uamh5OHVWN3RhZEl2QkYzVHVUYm1SaFBXZ1FOOFlrTzZpZ0hWSGl2QmVKWWx3VFFXQ3VnWWVEMlpXNmVtazFsZHFsSTF6azlKM2U4TDVucG82SzJmRUZXd1AyWEg0UWhYM0RtNXk3Umo1Z0hsN0VaOW5iZEhIdjAyeVdxa3o0Wmtn?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ouest-France",
+     "published": "2026-12-01",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "ua63b7790",
+     "title": "« J’ai trouvé des amis à qui parler » : dans le Chablais, un lieu pour rompre l’isolement des personnes souffrant de troubles psychiques",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzFqNHJoNTZhcUM0bmhob3JMcV9KTXpOVHZEQXRseGtvanozRzJvc0tiS0djQWxmbXU5d2JVc09wa2s0ZjRrZ0M2R3FqdXRlSUZWei1tVF9fTFN2MC00V0FaT1FUVG1HWTBhaV9xR1pZbDYycXR4WWdDTk50SFc0UkVwaWl6T1B3V05vLUpNYkdISmlnVjN6YXdMWUlxMlEwbDF4NEsyTF9BajVBM3U1eDhWS2hXbk45Vi1vb3JicGVxVnU4VnEyQ2ozN1U2WHRS?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Messager",
+     "published": "2026-12-01",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u9a1715cf",
+     "title": "Santé mentale dans l’Ain : 20 actions prioritaires pour améliorer la prévention, l’accès aux soins et l’accompagnement des habitants",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUhReF9MdW9SSjhSTmdKRExEN2JvaHZldHYyTlVPcFByZl9LQnBZOE9wN2tSem8xekpLbjhIWXlwLXNwOC1Mc0FjeUVCVDlGTWYtYVBaMnh5VFRsS0JOZW15MXFKVXBSMnFFdnlER04yTmdaZV81TnV4ZGJxX2JidjlZMmkzanFhZExDd0oxTDFEcnVaSHUtWWxyeEJVbkVoOUVKZnZjR1RSR0RnZUFjVDlPa0JZbEFSN09xcjJ2N2hyQ25Xd2tNSDhlM1FzRlJESERQeTFGa05ZQQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
+     "published": "2026-12-01",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-01T20:53:43+00:00",
    "flux": [
     {
      "cle": "terme-exact",
      "etat": "ok",
-     "retenus": 8
+     "retenus": 10
     },
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 3
+     "retenus": 4
     },
     {
      "cle": "sigle-qualifie",
      "etat": "ok",
-     "retenus": 3
+     "retenus": 5
     },
     {
      "cle": "federation",
