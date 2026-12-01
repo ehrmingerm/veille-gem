@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-30T13:24:16+00:00",
+ "genere": "2026-12-01T09:21:48+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,17 +10,17 @@
    "retenus": 8,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-11-29"
+   "plus_recent": "2026-11-30"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 1,
-   "retenus": 1,
+   "bruts": 3,
+   "retenus": 3,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-11-25"
+   "plus_recent": "2026-11-30"
   },
   {
    "cle": "sigle-qualifie",
@@ -43,8 +43,24 @@
    "plus_recent": ""
   }
  ],
- "total": 12,
+ "total": 13,
  "items": [
+  {
+   "id": "u5d864f38",
+   "title": "\"Ici, c’est ma deuxième famille\" : le témoignage des membres du Gem L’Élan, qui fêtait ses 10 ans à Tours",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOamVUNkRoZ1VGQ0VyVEY5ZFVZTXIySlRzYVhsWDA1MG43WjQxT0xRbHNGX1VLeVV1eHlzU3RXSEhYVmJBSFFBSGhYRTBsSmc2V3NoVWd5WjJNbllDSjUxQkpsbnFWT2JNVkM4ZnhpSjBzclllNzVVdXJwcGJFTEJUQllZQ3lRZVhmbHE1ZU5nYlY5WFl2TXM2dUVyOEpGakVTY29BdmgzMENzaHRPUWNmd21uMkRQUzFlcnl0ZTJid2dJbjNpNjVtX2plOGZxa2tNaXJpSTRmZDcwSllvWmY4c0JNNmxoUGJYbVc2dy01SExoSDA?oc=5",
+   "source": "lanouvellerepublique.fr",
+   "published": "2026-11-30",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u6dde2b80",
+   "title": "Autisme : \"Un GEM ne doit pas être associé au médico-social\"",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHUxVkFhMlNTNDJSXzI2bDdwMTd0UDQwajZwdTM1RGU1TUxXVEI4LTBTM002RnZSMzRualp2MEwtWnlCZ3g2d0ZPUnd0eHNzSHFEZGM2Mlpic3VPM0pyTVdyMkRiaDlfQXdHMjFIVHBiNmIwdmZWbUNuTU91Mm95eGhQcDZjTGVRZ0RjX1hQTzJQY3pQLU00?oc=5",
+   "source": "Le Media Social",
+   "published": "2026-11-30",
+   "feed": "terme-exact-pluriel"
+  },
   {
    "id": "u904063e2",
    "title": "Monistrol-sur-Loire. Groupe d’entraide mutuel : « Ici on ne soigne pas, on se retrouve »",
@@ -113,14 +129,6 @@
    "id": "uf95d7486",
    "title": "Jeux, exposition, café et concert : à Dinard, l’association Le Sémaphore fête ses 20 ans lors d’une journée festive",
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVThTN0gyXzUzTlN2aTJLOTZiVThyek9JZjViQjBsb0k3b3VjMEFTT3l1NTRfLUNyZFpEaW1NWThrNnhYSlFpbUswZjg2cGFDeTgwSVo0SnpmOHlzRjVWaEd6cy1HOVNDVFBwMG55LU84WExPTEdVZEhIS0xESXV0Z25aVlBEdlQ2NDhvYXhKdlN3WWZGM1loclZrRk1XRzlmTmFuNlpsRnRUZ0piV2ZTSjlTWGVQU2xMdThJSWVBbWZiaDRBeFlfdFZsbTQ4eGRRbElTRmFjYXJhTnQ4Y3ZBRnBMMjgyZlI0d1RDaU1PbjJvdmdXMWV4WnlQb05paWNIbE1aTGgtTVlucGhVem1FbW9EN21pWC02YVNtcWM1ajY?oc=5",
-   "source": "Ouest-France",
-   "published": "2026-11-23",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "ud1c56df6",
-   "title": "La Chapelle-sur-Erdre. Le Rendez-vous des Possibles : deux semaines dédiées au handicap",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQ0FUWkVsbUJvdE5oQ2JrU0NXYlRucHRoMUN3Tkh5TmJPZHVlVXlPcmxzNm41S1kwOVc3M0hQWFRWOFpodVNMaTJVaTNpR09WMjJXRzdRbUxueWFmY2J1QmdRSmRZRTMwSGpJckNfX3cyWk1Ybk1Ra2VMbU1aY0FTeU9qNXF6RWlpd2J2eDY1cnNKSnRhcGlpWURRME1UdDZUem1LTU5RWWZ5RmZ2SlZZUXM0dmF3WmVoMDdhMUFVTElqVGNvTkN2QjRUZURoWlNBQXhqVGE3d2JWRDAxT0lCTVY1YlFyNTR0VnlONzUtWHNoTFNpWG55S0lXUkUxeWkydi1PSjBMQkVJSGc2U3RqODhSNEh1djNGRzNDdzlPOA?oc=5",
    "source": "Ouest-France",
    "published": "2026-11-23",
    "feed": "terme-exact"
