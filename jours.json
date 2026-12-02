@@ -1,9 +1,61 @@
 {
- "maj": "2026-12-01T20:53:43+00:00",
- "jours_couverts": 41,
- "total": 48,
- "liens_non_resolus": 48,
+ "maj": "2026-12-02T16:03:13+00:00",
+ "jours_couverts": 42,
+ "total": 51,
+ "liens_non_resolus": 51,
  "jours": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "id": "u5d8307c7",
+     "title": "L'Ain et ses partenaires se mobilisent pour la santé mentale des habitants",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWI2QnJJOGNyXy1jSk9GSnBpVWIyRXl6Q0ZMUEFxNXFJdDZxMEllYjZsaE9zYWl3dWhHaWNxWmpMNDNBNnhZdHZxVzFTMmRzM19oU0dzUWJhUUNCN0hfV0lORlZhczBVV3VNemdHTUc3TEE1VUZSd3p6aHlpSFNZU3I1cHNPc1NMeFFkbVo5allhUUVsZmhCYnlBOGZ4blhsTUtEZ082RDJ1LTJuVWNEZjhB?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Lyon Capitale",
+     "published": "2026-12-02",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u1eba21e5",
+     "title": "Santé mentale dans l’Ain : 20 actions pour améliorer prévention, accès aux soins et accompagnement",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1Y2VEZkbkpySVJrdF9uWXExYVRtbWVkSjJ3RGl0bENaMXhKdzBEbHJCLUtZbG9fZGtieHV0SV9JRWIwYUxrdnlXVzNzbjVYZXN1cmwwT3R6aGEySDB5cmphaVZaNGRWLV82WnF6dDJsUE45d0pKUGJMOThYRE9BNkl4VTczU1lsNXZVNUNwZXdXVVRHalFvTk0yUGJZcExkWVVPdjhEVTcxWlJpSk16R05Lb3hTbENiV1BuSHA5R28?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "ECO Savoie Mont Blanc",
+     "published": "2026-12-02",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-02T16:03:13+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
@@ -211,6 +263,18 @@
      "gnews": "",
      "resolu": false,
      "source": "L'Indépendant",
+     "published": "2026-11-26",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u1ed38d0a",
+     "title": "GEM 23 à La Souterraine : un lieu d'entraide pour rompre l'isolement après une lésion cérébrale",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVQ5S2pvOGRkMHZrTUxHeEZHdWF4ZTdYWDJqZWdVOXllcEJCSDd3VGVXcU1Nb1hYNW0yNUNSUi14Y19ZdzBpNS1Ka0xGSjM2UUZtWGlOU0daXzRnSkhhSEZxcWlBRk9TeHlzc01PbUZJb043SXU1cmhrQzkzZ01wbVpUQlZhbVhId2tIN1lMYXBfelktclhrcEtvbllsTW9FQjByeFJ6TUljZTFWbm8wbWNVVE1mVnNRSnMydw?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "ici.fr",
      "published": "2026-11-26",
      "feed": "terme-exact",
      "summary": "",
