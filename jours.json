@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-03T02:01:31+00:00",
+ "maj": "2026-12-03T20:31:31+00:00",
  "jours_couverts": 43,
- "total": 51,
- "liens_non_resolus": 51,
+ "total": 52,
+ "liens_non_resolus": 52,
  "jours": [
   {
    "date": "2026-12-03",
    "items": [],
-   "collecte": "2026-12-03T02:01:31+00:00",
+   "collecte": "2026-12-03T20:31:31+00:00",
    "flux": [
     {
      "cle": "terme-exact",
      "etat": "ok",
-     "retenus": 10
+     "retenus": 11
     },
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 6
+     "retenus": 7
     },
     {
      "cle": "sigle-qualifie",
@@ -304,6 +304,18 @@
      "source": "ici.fr",
      "published": "2026-11-26",
      "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u9b76aae7",
+     "title": "Bilan d’activité des groupes d’entraide mutuelle (GEM) - 2024",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEQ0UmtSS25jRXhUOUJ6Nks0ejZZSlNzNjlkMTl1dVR5TlJNM2ZLbU1MZ1NCNURnckVwTENmbV9nQllXVGpSYV9tT0pLVmJGWlJBanBDUzNEM3I2WlBWSjJLc0xmQ0UxVDYycGVzaEFVUzZ3bkU5Q2V0N0Q3QXJhZ1ZKZy1JZFQwUzM4QURQSm9oZw?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
+     "published": "2026-11-26",
+     "feed": "terme-exact-pluriel",
      "summary": "",
      "statut": ""
     }

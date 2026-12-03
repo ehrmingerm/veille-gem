@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-03T02:01:31+00:00",
+ "genere": "2026-12-03T20:31:31+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 10,
-   "retenus": 10,
+   "bruts": 11,
+   "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-01"
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 6,
-   "retenus": 6,
+   "bruts": 7,
+   "retenus": 7,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-02"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 18,
+ "total": 20,
  "items": [
   {
    "id": "u5d8307c7",
@@ -134,6 +134,14 @@
    "feed": "terme-exact"
   },
   {
+   "id": "u9b76aae7",
+   "title": "Bilan d’activité des groupes d’entraide mutuelle (GEM) - 2024",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEQ0UmtSS25jRXhUOUJ6Nks0ejZZSlNzNjlkMTl1dVR5TlJNM2ZLbU1MZ1NCNURnckVwTENmbV9nQllXVGpSYV9tT0pLVmJGWlJBanBDUzNEM3I2WlBWSjJLc0xmQ0UxVDYycGVzaEFVUzZ3bkU5Q2V0N0Q3QXJhZ1ZKZy1JZFQwUzM4QURQSm9oZw?oc=5",
+   "source": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
+   "published": "2026-11-26",
+   "feed": "terme-exact-pluriel"
+  },
+  {
    "id": "u4f2c8016",
    "title": "Au quartier GEM à Narbonne, de petites sorties pour de grands pas vers la vie pour les jeunes atteints de troubles psychiques",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSEx1UDJiZGVYV2dSbVM1blJKM3U4LWVreUJvclA2RDBmbHhrZDltS0VfRDFlckp4YWdsV1hJSFNIdkdmZ1c3T1F4RUJMMFpIekNOdDEzcXdMeXNSWHhIRXYyME5acUN5SWZIWXpUdlRwQ3l0WUt6NEFTRjBkNmZRQVYwcDI4NWJNSlJXSXZndDlBdUIyVEY4cEVoOXp1M1NRemNxMTRDd3B1WUlvSHNBQzVVSk5nNWQ1cER1N3VQWVRfeDJzR0l2MWtXM1hKQm56MmVyNHJlbVljdmZQYllLVmM5Vkp5S3FNd3h6ZU5pejliTWtfVG4yVnZISGdCaW5Db2RWZW5LVQ?oc=5",
@@ -171,6 +179,14 @@
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVThTN0gyXzUzTlN2aTJLOTZiVThyek9JZjViQjBsb0k3b3VjMEFTT3l1NTRfLUNyZFpEaW1NWThrNnhYSlFpbUswZjg2cGFDeTgwSVo0SnpmOHlzRjVWaEd6cy1HOVNDVFBwMG55LU84WExPTEdVZEhIS0xESXV0Z25aVlBEdlQ2NDhvYXhKdlN3WWZGM1loclZrRk1XRzlmTmFuNlpsRnRUZ0piV2ZTSjlTWGVQU2xMdThJSWVBbWZiaDRBeFlfdFZsbTQ4eGRRbElTRmFjYXJhTnQ4Y3ZBRnBMMjgyZlI0d1RDaU1PbjJvdmdXMWV4WnlQb05paWNIbE1aTGgtTVlucGhVem1FbW9EN21pWC02YVNtcWM1ajY?oc=5",
    "source": "Ouest-France",
    "published": "2026-11-23",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u3906ae86",
+   "title": "Creuse : des habitants sont appelés à fouiller dans leur grenier pour trouver des photos de la Seconde Guerre mondiale",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa1FVdERqTzlleXlGRVZGcU9qZFhxenRjcnNxSWM2QXB5c2dLeDVwVlRJRGNJdlllMFBVcU5Ha3NNeUtBYjJfVWdJWHFwYTZRNmI3MDFacTd2UGRZOGYwVUN5YWlKWlFndmtYb0ROSlFUaHJ4bTYxQ2hmVnRwLW5QR0ptWTVselFvQ05BeHhDdHIwcUpaSHJJOTk4RU5lNlRnMjBSeENRaXBfdGdpOVVteUlSUlZrUUp1YXZwR0FzUmF1QnN0X3dnQjBURG9fU1VzZTlaSWdvcVNhRVFTeGExZmJvOXVuYkp5YnlWVnM4WG9EY21BV1NvM3pmaFpZUUU2N0N3SmZseHhmNjlrSHNtWQ?oc=5",
+   "source": "ici.fr",
+   "published": "2026-11-22",
    "feed": "terme-exact"
   },
   {
