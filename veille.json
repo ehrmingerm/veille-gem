@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-02T16:03:13+00:00",
+ "genere": "2026-12-03T02:01:31+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 11,
-   "retenus": 11,
+   "bruts": 10,
+   "retenus": 10,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-01"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 19,
+ "total": 18,
  "items": [
   {
    "id": "u5d8307c7",
@@ -114,14 +114,6 @@
    "title": "« Ici je me sens bien, c’est comme une deuxième famille » : à Dinard, le Sémaphore lutte contre l’isolement depuis 20 ans",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbTByVVYxQVYwcElDdGt3Qkw1Q0dqMmo1c0tTQTRJNGw2ZF82T2hSTFhqN3lVdVdxa1Q0Z2RxZFM4elhlSWxrR1p2ZDJOQXIyWjgtTGZTQzZ1aF9FZ283VTR6ZllSYW1SYkl4Yjl1ai1jZGJKdnc2V2JGQVNZM2NFc2JWQ0xrVlZ6VExNN3A1SG1jT2tpcjg3eGF3X1BTbzV1WU9hRUtKRk4zTEN1alBDRzNWQ1dVdTIxV2VIU3BGVHBZZ3Uxazh1SlU1LXlHemEyX2tONUpib0o1YU05S19yZkxIcEU0QmVncUE2YTltRWE5VVd4S0g3ZFQxLVB6R1ZGdURsdzQwVjVlS29JX1ZMV19GdnFGQ3ZQd25UUjVZYlBvV1Uw?oc=5",
    "source": "Ouest-France",
-   "published": "2026-11-27",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u693ee59c",
-   "title": "Bayeux. Le Groupe d'entraide mutuelle organise son marché de Noël",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM29ya0Nwbk1pcFJXbjQxYzVVZkNYZXczNVZNVDR2SGYtWEhfbmNEYjFONzBWYVZRTmY0UElhckNTb0lTUnJkUkZieEVVLVNkbTRJYm16LURZYUZpcFd3MDlEVEljQzB5Z0t0TGRyRjlrd0NWMVdudHc5LXpiVU13cEZNNnZWckJ2N282RE82TkN5cFRha0hmTlFsRjV4c1lkeWhSUDlrR2hyUXFSaWFrNA?oc=5",
-   "source": "lamanchelibre.fr",
    "published": "2026-11-27",
    "feed": "terme-exact"
   },
