@@ -1,9 +1,36 @@
 {
- "maj": "2026-12-03T20:31:31+00:00",
- "jours_couverts": 43,
+ "maj": "2026-12-04T04:07:43+00:00",
+ "jours_couverts": 44,
  "total": 52,
  "liens_non_resolus": 52,
  "jours": [
+  {
+   "date": "2026-12-04",
+   "items": [],
+   "collecte": "2026-12-04T04:07:43+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [],
