@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-07T01:49:41+00:00",
+ "genere": "2026-12-07T13:06:22+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,14 +10,14 @@
    "retenus": 12,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-04"
+   "plus_recent": "2026-12-06"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 5,
-   "retenus": 5,
+   "bruts": 4,
+   "retenus": 4,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-02"
@@ -43,8 +43,16 @@
    "plus_recent": ""
   }
  ],
- "total": 18,
+ "total": 16,
  "items": [
+  {
+   "id": "u5bb11250",
+   "title": "Solidarité et fierté pour le marché de Noël de l’Arche",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUs3TWEwcHRwRWpSaGFQcWs0MFNoa292WnNFY3VpcGVnMWNuRFNzN1RfYm5iRXozdUhpNnF1TTFLcXpwbXVNNnNQR2tFYmhhSHBhRkF3LVBla0Z5aWVCYklCc3RFU1JYaXVFS25uNUVKQTdrQjdpUnhHRHV4alQ2X2NfZThXTkItdVJEQ0Jaa3lRSHJtZG5fc1JfX1Bsc1JQcnlWcExR?oc=5",
+   "source": "www.lamarseillaise.fr",
+   "published": "2026-12-06",
+   "feed": "terme-exact"
+  },
   {
    "id": "u2d4766f1",
    "title": "\"La bonne santé mentale\" pour tous à Prades",
@@ -86,10 +94,10 @@
    "feed": "terme-exact-pluriel"
   },
   {
-   "id": "u6888995",
-   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis »",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSERBRVFxUFlrYTEwU0lzbzlaUF9jcUZ2eTFreXM5UVZ4bkM5Skt6dXpfQ1ZMc0NUZnhVSzNPQm4zZTRSUFNMMkpQc0RCejFzWHJ6UFl4UHZnZV9HV3lETC14ak45NFRrTU00RWNEb3JJeGtVQnkzejNrLUZaRlQwY3V4R2lmQ1VaNDJEektfWU1SVEFmR1MxenlEdG1MVnNDYzNLenlYZFZVRVEzSnBhT3NfWG1uamh5OHVWN3RhZEl2QkYzVHVUYm1SaFBXZ1FOOFlrTzZpZ0hWSGl2QmVKWWx3VFFXQ3VnWWVEMlpXNmVtazFsZHFsSTF6azlKM2U4TDVucG82SzJmRUZXd1AyWEg0UWhYM0RtNXk3Umo1Z0hsN0VaOW5iZEhIdjAyeVdxa3o0Wmtn?oc=5",
-   "source": "Ouest-France",
+   "id": "ube341849",
+   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONFdETjBTakJnWjlQTXM5b2g5Vk0wWFhPcXIwYlRJRmd1dlUwUUZYTkU4RUd1LXR1WUxDQ2VfVFRfZTI1ei13LUhPQk9WNHFHOFp1REFKb0JEcEs0ZG5nVUZpbjZJaDhqLVBYSnRYVGszak1jekVIZW85V1pSRWs3anF6T1lYcWpuYllyeTNKSGdmSF9GUi0tR3BRV2tIOHBVWW1TT3drN2xabmpGZm5aazBYZFZhWlVra0xDSUZvbDhTMGpzQkJHeFl3LUtVQnZHdDR0bzAwYklaMHpKblR3S2pjeTh3ZTI5OTV0RWZLUlRyMVFKZFdyM09MeEtzNVZSSzFIcVNEZjdSQ3gwTWxqYl9adDE?oc=5",
+   "source": "maville.com",
    "published": "2026-12-01",
    "feed": "terme-exact"
   },
@@ -150,14 +158,6 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ub1bcc212",
-   "title": "Coutances. Le Gem Arrimage fait ses débuts sur les ondes avec une association",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUFob2hkZS1BaENod3FPVVJYYmQtdkxoVTRnNzd1TUtTQU9CVFRGVXJJTHlmZlB2bWRJMFN4bFR1NS05bFNXS0JxQmoyalk1VFRURVowdU9hSWRIRVhsZTQtRERJeEt3NHk0cVhJdlRWUHBISkhUcVMtbXBSV2ZWX3NXZHlzSnYtbWdlbHZ4ay10c2RWMEtfbXg5V0xjQ1d2WXZteUc0NFpocktreHBGS0NPS1JvZVhtYnU4T0l1bGI?oc=5",
-   "source": "lamanchelibre.fr",
-   "published": "2026-11-25",
-   "feed": "terme-exact"
-  },
-  {
    "id": "uc7f1167e",
    "title": "Santé mentale : entre le généraliste et l’hôpital, le chaînon manquant",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmNCSXd4N3NvN2R4QUxWdDZMb2R5ajVmQ1NOY2l1SnpublJhT1FuSnNoN3pjY25LZE5IdHY5a1NsZE9RamVRVU5OS2xjYUJXRFpvSjJfYzJuLTk4SmRGTmpJcG5OZmJxM2RQTWNOMDRhNFJPbFFTQi1ReElJa0w4MXd3LVh2ZHBuc29vdkVkdkpJSXVqa01EdkZkS0VwcnhwVDBV?oc=5",
@@ -172,22 +172,6 @@
    "source": "Ville de Reims",
    "published": "2026-11-25",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "uf95d7486",
-   "title": "Jeux, exposition, café et concert : à Dinard, l’association Le Sémaphore fête ses 20 ans lors d’une journée festive",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVThTN0gyXzUzTlN2aTJLOTZiVThyek9JZjViQjBsb0k3b3VjMEFTT3l1NTRfLUNyZFpEaW1NWThrNnhYSlFpbUswZjg2cGFDeTgwSVo0SnpmOHlzRjVWaEd6cy1HOVNDVFBwMG55LU84WExPTEdVZEhIS0xESXV0Z25aVlBEdlQ2NDhvYXhKdlN3WWZGM1loclZrRk1XRzlmTmFuNlpsRnRUZ0piV2ZTSjlTWGVQU2xMdThJSWVBbWZiaDRBeFlfdFZsbTQ4eGRRbElTRmFjYXJhTnQ4Y3ZBRnBMMjgyZlI0d1RDaU1PbjJvdmdXMWV4WnlQb05paWNIbE1aTGgtTVlucGhVem1FbW9EN21pWC02YVNtcWM1ajY?oc=5",
-   "source": "Ouest-France",
-   "published": "2026-11-23",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "ube7187ad",
-   "title": "Autisme : \"Le manque de places en unités d'accueil est un vrai sujet, mais l'offre d'accompagnement s'est diversifiée\"",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMXV2TnJVamVGUWlZUGUweEFQUEVxREJKRUd0ZDkxa0NmQjk1UFJhS0k4ZFFiTmhvY0dMdV9na1VMelhaLTM3VkV0SDNiZ2dUNDZoWGlXMlRhYlQxYW5nemd2V0R3Z0JwUXFTai1PbTJXR2dxbDdkeVQ5b3VVbnA0REpiUVdPcnN5d3I4cnFreEkzbjBjLU9HWFBGMWZKTWg0QWRreldwZG16UUttcnJGcWIzNmNMTk1nZENWX2tkbFNrLVRUR1AzdGVyWDAzdVdNSk1oZm92UWV0YXlmUVJHYnJkUzlSVzJQZGl1NWQtMVJOUHRQLXJsNg?oc=5",
-   "source": "La Provence",
-   "published": "2026-11-23",
-   "feed": "terme-exact-pluriel"
   }
  ]
 }

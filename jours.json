@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-07T01:49:41+00:00",
+ "maj": "2026-12-07T13:06:22+00:00",
  "jours_couverts": 46,
- "total": 56,
- "liens_non_resolus": 56,
+ "total": 57,
+ "liens_non_resolus": 57,
  "jours": [
   {
    "date": "2026-12-07",
    "items": [],
-   "collecte": "2026-12-07T01:49:41+00:00",
+   "collecte": "2026-12-07T13:06:22+00:00",
    "flux": [
     {
      "cle": "terme-exact",
@@ -17,7 +17,7 @@
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 5
+     "retenus": 4
     },
     {
      "cle": "sigle-qualifie",
@@ -43,6 +43,18 @@
      "source": "L'Indépendant",
      "published": "2026-12-06",
      "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u5bb11250",
+     "title": "Solidarité et fierté pour le marché de Noël de l’Arche",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUs3TWEwcHRwRWpSaGFQcWs0MFNoa292WnNFY3VpcGVnMWNuRFNzN1RfYm5iRXozdUhpNnF1TTFLcXpwbXVNNnNQR2tFYmhhSHBhRkF3LVBla0Z5aWVCYklCc3RFU1JYaXVFS25uNUVKQTdrQjdpUnhHRHV4alQ2X2NfZThXTkItdVJEQ0Jaa3lRSHJtZG5fc1JfX1Bsc1JQcnlWcExR?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "www.lamarseillaise.fr",
+     "published": "2026-12-06",
+     "feed": "terme-exact",
      "summary": "",
      "statut": ""
     }
