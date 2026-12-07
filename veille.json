@@ -1,23 +1,23 @@
 {
- "genere": "2026-12-04T04:07:43+00:00",
+ "genere": "2026-12-07T01:49:41+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 11,
-   "retenus": 11,
+   "bruts": 12,
+   "retenus": 12,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-01"
+   "plus_recent": "2026-12-04"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 7,
-   "retenus": 7,
+   "bruts": 5,
+   "retenus": 5,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-02"
@@ -26,11 +26,11 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 7,
-   "retenus": 7,
+   "bruts": 4,
+   "retenus": 4,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-02"
+   "plus_recent": "2026-12-06"
   },
   {
    "cle": "federation",
@@ -43,21 +43,45 @@
    "plus_recent": ""
   }
  ],
- "total": 20,
+ "total": 18,
  "items": [
+  {
+   "id": "u2d4766f1",
+   "title": "\"La bonne santé mentale\" pour tous à Prades",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
+   "source": "L'Indépendant",
+   "published": "2026-12-06",
+   "feed": "sigle-qualifie"
+  },
+  {
+   "id": "u691944b1",
+   "title": "Mont-de-Marsan : un nouveau groupe d’entraide pour rompre l’isolement des personnes sourdes et malvoyantes",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc1hOUUxFdXg4UjhWelgzc19QcEtUeThBd09heXVQMHFJeFAwbTNvb2dMWk9zM1V5RG9Eb3NmZTQteTdUR2UxLTNSTUVQWVZOYWxHeV9OVU5aWnRyUVdmYjJtNGRiZXJ5ZEpFaEV2aEs5ZXRMRDl3bkR0Ri05ejVpOXBxX0I5NlhqcVRpcEZGaGF2Y3d1RlowcEJsczBzZm9hWDhCVFNBMFRqSjN2c29BWnF1dU9EemRTdm5jVUVJX0Nocy1MSUl1NkNEQUpwNVpYVkw1RHFCcm4ta0dNbXJtUkE3YVRHMFg2ZlRQMg?oc=5",
+   "source": "Sud Ouest",
+   "published": "2026-12-04",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u61dc99bf",
+   "title": "Pithiviers : le Rotary club organise un marché de Noël pour financer un minibus pour le Groupe d'entraide mutuelle",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN1ZJYzV5bV8tUF9TZmRwWkJJS044NmNxbmlCQmpHTzJDRW1XZERZU21kYWV0NFJtTTFjWjI2Q09uR2t3NTF2LXBtTVZpNXRKN0pFeFRXVU9Gd3ZKbWlYbWY2cnczdjlCWDhQZ0RFdTlZLWdVQ3NoSDJZVnctVjQ2bnotUkYyaWx5RzFjWUJXT2RsU0FET0lCeE1jZS1Rdl9EM3FWVlljUHJvX1ZMYXNXYzFlQV80N2JZZjVCQ3JIM2NrVEZQU0E2Z2FyT29pNGFEZGJPNnBpV29KUWdzMkFDWXo0MGYtSUF1R0UtOWJHZmJpQTBzSkw5WXViU3FVdkhX?oc=5",
+   "source": "La République du Centre",
+   "published": "2026-12-04",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "uc00cab18",
+   "title": "À Fort-de-France, le transport solidaire roule contre l'isolement",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzN6aUVMRGdha0lzbDlqZ3BvQkpwNUVDVkdUOUhUR1p0MXpjbWZTLTlKOEcxYWhGV1F4OEc5ZDZLVURCTXhSbkI3NVFIVTlhZ01SMUdYWHpONlVVNUVfSGVqQ3ZBNGVPVnJWdE9pNURIY0d4LVViTlVqOUJxbVo2M29FZ2lXNHBoQ1ExZkxJQzVTY2J1LWdseVpsbU9hZUtRLUt5QmI1RmhLT0NMLU9QWmdzbWV2d3ZlbUZWcnVnS0d6a2Nsa2tIc3dCOFVYZw?oc=5",
+   "source": "martinique.franceantilles.fr",
+   "published": "2026-12-04",
+   "feed": "terme-exact"
+  },
   {
    "id": "u5d8307c7",
    "title": "L'Ain et ses partenaires se mobilisent pour la santé mentale des habitants",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWI2QnJJOGNyXy1jSk9GSnBpVWIyRXl6Q0ZMUEFxNXFJdDZxMEllYjZsaE9zYWl3dWhHaWNxWmpMNDNBNnhZdHZxVzFTMmRzM19oU0dzUWJhUUNCN0hfV0lORlZhczBVV3VNemdHTUc3TEE1VUZSd3p6aHlpSFNZU3I1cHNPc1NMeFFkbVo5allhUUVsZmhCYnlBOGZ4blhsTUtEZ082RDJ1LTJuVWNEZjhB?oc=5",
    "source": "Lyon Capitale",
-   "published": "2026-12-02",
-   "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "u1eba21e5",
-   "title": "Santé mentale dans l’Ain : 20 actions pour améliorer prévention, accès aux soins et accompagnement",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1Y2VEZkbkpySVJrdF9uWXExYVRtbWVkSjJ3RGl0bENaMXhKdzBEbHJCLUtZbG9fZGtieHV0SV9JRWIwYUxrdnlXVzNzbjVYZXN1cmwwT3R6aGEySDB5cmphaVZaNGRWLV82WnF6dDJsUE45d0pKUGJMOThYRE9BNkl4VTczU1lsNXZVNUNwZXdXVVRHalFvTk0yUGJZcExkWVVPdjhEVTcxWlJpSk16R05Lb3hTbENiV1BuSHA5R28?oc=5",
-   "source": "ECO Savoie Mont Blanc",
    "published": "2026-12-02",
    "feed": "terme-exact-pluriel"
   },
@@ -70,36 +94,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ua63b7790",
-   "title": "« J’ai trouvé des amis à qui parler » : dans le Chablais, un lieu pour rompre l’isolement des personnes souffrant de troubles psychiques",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzFqNHJoNTZhcUM0bmhob3JMcV9KTXpOVHZEQXRseGtvanozRzJvc0tiS0djQWxmbXU5d2JVc09wa2s0ZjRrZ0M2R3FqdXRlSUZWei1tVF9fTFN2MC00V0FaT1FUVG1HWTBhaV9xR1pZbDYycXR4WWdDTk50SFc0UkVwaWl6T1B3V05vLUpNYkdISmlnVjN6YXdMWUlxMlEwbDF4NEsyTF9BajVBM3U1eDhWS2hXbk45Vi1vb3JicGVxVnU4VnEyQ2ozN1U2WHRS?oc=5",
-   "source": "Le Messager",
-   "published": "2026-12-01",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u9a1715cf",
-   "title": "Santé mentale dans l’Ain : 20 actions prioritaires pour améliorer la prévention, l’accès aux soins et l’accompagnement des habitants",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUhReF9MdW9SSjhSTmdKRExEN2JvaHZldHYyTlVPcFByZl9LQnBZOE9wN2tSem8xekpLbjhIWXlwLXNwOC1Mc0FjeUVCVDlGTWYtYVBaMnh5VFRsS0JOZW15MXFKVXBSMnFFdnlER04yTmdaZV81TnV4ZGJxX2JidjlZMmkzanFhZExDd0oxTDFEcnVaSHUtWWxyeEJVbkVoOUVKZnZjR1RSR0RnZUFjVDlPa0JZbEFSN09xcjJ2N2hyQ25Xd2tNSDhlM1FzRlJESERQeTFGa05ZQQ?oc=5",
-   "source": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
-   "published": "2026-12-01",
-   "feed": "terme-exact-pluriel"
-  },
-  {
    "id": "u5d864f38",
    "title": "\"Ici, c’est ma deuxième famille\" : le témoignage des membres du Gem L’Élan, qui fêtait ses 10 ans à Tours",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOamVUNkRoZ1VGQ0VyVEY5ZFVZTXIySlRzYVhsWDA1MG43WjQxT0xRbHNGX1VLeVV1eHlzU3RXSEhYVmJBSFFBSGhYRTBsSmc2V3NoVWd5WjJNbllDSjUxQkpsbnFWT2JNVkM4ZnhpSjBzclllNzVVdXJwcGJFTEJUQllZQ3lRZVhmbHE1ZU5nYlY5WFl2TXM2dUVyOEpGakVTY29BdmgzMENzaHRPUWNmd21uMkRQUzFlcnl0ZTJid2dJbjNpNjVtX2plOGZxa2tNaXJpSTRmZDcwSllvWmY4c0JNNmxoUGJYbVc2dy01SExoSDA?oc=5",
    "source": "lanouvellerepublique.fr",
    "published": "2026-11-30",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u6dde2b80",
-   "title": "Autisme : \"Un GEM ne doit pas être associé au médico-social\"",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHUxVkFhMlNTNDJSXzI2bDdwMTd0UDQwajZwdTM1RGU1TUxXVEI4LTBTM002RnZSMzRualp2MEwtWnlCZ3g2d0ZPUnd0eHNzSHFEZGM2Mlpic3VPM0pyTVdyMkRiaDlfQXdHMjFIVHBiNmIwdmZWbUNuTU91Mm95eGhQcDZjTGVRZ0RjX1hQTzJQY3pQLU00?oc=5",
-   "source": "Le Media Social",
-   "published": "2026-11-30",
-   "feed": "terme-exact-pluriel"
   },
   {
    "id": "u904063e2",
@@ -118,18 +118,18 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u1ed38d0a",
-   "title": "GEM 23 à La Souterraine : un lieu d'entraide pour rompre l'isolement après une lésion cérébrale",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVQ5S2pvOGRkMHZrTUxHeEZHdWF4ZTdYWDJqZWdVOXllcEJCSDd3VGVXcU1Nb1hYNW0yNUNSUi14Y19ZdzBpNS1Ka0xGSjM2UUZtWGlOU0daXzRnSkhhSEZxcWlBRk9TeHlzc01PbUZJb043SXU1cmhrQzkzZ01wbVpUQlZhbVhId2tIN1lMYXBfelktclhrcEtvbllsTW9FQjByeFJ6TUljZTFWbm8wbWNVVE1mVnNRSnMydw?oc=5",
-   "source": "ici.fr",
-   "published": "2026-11-26",
-   "feed": "terme-exact"
-  },
-  {
    "id": "u3805f4f8",
    "title": "Monistrol-sur-Loire : un Groupe d'Entraide Mutuelle a ouvert dans le centre-ville pour rompre l'isolement",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBhTzhGTTlFc19zLVNyN002bFBqSVkweFIzZ29NN01ybDcyWWdsQ2Z2QnZxTGpUWHQyY3hCcEY0d0xjY2o2aC13eVp1N2R5cXVLR1BwU1k2bmZBMGRzSU1ZYkVTTHgwc0NxcmdGak9TbHdQcV9GRnpTVmM3bXJMWGZTbTluWEdteHRVNnhaejM?oc=5",
    "source": "La Commère 43",
+   "published": "2026-11-26",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u1ed38d0a",
+   "title": "GEM 23 à La Souterraine : un lieu d'entraide pour rompre l'isolement après une lésion cérébrale",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVQ5S2pvOGRkMHZrTUxHeEZHdWF4ZTdYWDJqZWdVOXllcEJCSDd3VGVXcU1Nb1hYNW0yNUNSUi14Y19ZdzBpNS1Ka0xGSjM2UUZtWGlOU0daXzRnSkhhSEZxcWlBRk9TeHlzc01PbUZJb043SXU1cmhrQzkzZ01wbVpUQlZhbVhId2tIN1lMYXBfelktclhrcEtvbllsTW9FQjByeFJ6TUljZTFWbm8wbWNVVE1mVnNRSnMydw?oc=5",
+   "source": "ici.fr",
    "published": "2026-11-26",
    "feed": "terme-exact"
   },
@@ -182,28 +182,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u3906ae86",
-   "title": "Creuse : des habitants sont appelés à fouiller dans leur grenier pour trouver des photos de la Seconde Guerre mondiale",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa1FVdERqTzlleXlGRVZGcU9qZFhxenRjcnNxSWM2QXB5c2dLeDVwVlRJRGNJdlllMFBVcU5Ha3NNeUtBYjJfVWdJWHFwYTZRNmI3MDFacTd2UGRZOGYwVUN5YWlKWlFndmtYb0ROSlFUaHJ4bTYxQ2hmVnRwLW5QR0ptWTVselFvQ05BeHhDdHIwcUpaSHJJOTk4RU5lNlRnMjBSeENRaXBfdGdpOVVteUlSUlZrUUp1YXZwR0FzUmF1QnN0X3dnQjBURG9fU1VzZTlaSWdvcVNhRVFTeGExZmJvOXVuYkp5YnlWVnM4WG9EY21BV1NvM3pmaFpZUUU2N0N3SmZseHhmNjlrSHNtWQ?oc=5",
-   "source": "ici.fr",
-   "published": "2026-11-22",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u5d3516a0",
-   "title": "Souad, 45 ans. Schizophrène rétablie, cette Haguenovienne craint qu’on « coupe les vannes » aux structures œuvrant pour la santé mentale",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXFXeXIyNTJLeVVJcWk1aWRFR2d4RzJiQWV3d1JQU3FlRVJra1JzWDhPazRmVFJpVmZXUWZBcVZWalhiNVBQcFd4cnA2Q1NQVmxCXzBpWnlsUHExWEQ4WGNqUmpPdkN4VXJvS2dYN2R5UXlINmp5RjFmb1dKbWhQMVRCYXc0bzR3dHpUTVpteE9KS1Z6LVhmLXpEV0RPQmRvdW9ZeWRxeXdHNm1RNWRFdkI3dE9QNWhZWVF3a0R3N1JBTExaMVNQTjBGVDVaZ0ptdnQzcw?oc=5",
-   "source": "dna.fr",
-   "published": "2026-11-21",
-   "feed": "sigle-qualifie"
-  },
-  {
-   "id": "u180520a2",
-   "title": "À Beaux, l’État mobilise 1,23 million d’euros pour moderniser l’EHPAD Les Cèdres",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMWw5WUtmMHl4aTRuRWNmWmtuZzhNMXVENmY1bzZQNENlRXVLREg0d2V1ZlBwb0NiemtOT3hqakZiYmxkZHltTG5fRDlsbW5SNDRScG1BbHBQWm43MTBQTFQtcWRFVkJNQkoxOXlnNHVzMW5BSDhwVVlNQlBzLWxkRmNBQ28ydXF2a25Hdl9RVEJ3SndWcE1OSkNkTjVnRVBweEhiLWlWSVFsMVZlSW9Ha0NyNDdZMWVzS2h3?oc=5",
-   "source": "Agence régionale de santé (ARS) Auvergne-Rhône-Alpes",
-   "published": "2026-11-20",
-   "feed": "sigle-qualifie"
+   "id": "ube7187ad",
+   "title": "Autisme : \"Le manque de places en unités d'accueil est un vrai sujet, mais l'offre d'accompagnement s'est diversifiée\"",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMXV2TnJVamVGUWlZUGUweEFQUEVxREJKRUd0ZDkxa0NmQjk1UFJhS0k4ZFFiTmhvY0dMdV9na1VMelhaLTM3VkV0SDNiZ2dUNDZoWGlXMlRhYlQxYW5nemd2V0R3Z0JwUXFTai1PbTJXR2dxbDdkeVQ5b3VVbnA0REpiUVdPcnN5d3I4cnFreEkzbjBjLU9HWFBGMWZKTWg0QWRreldwZG16UUttcnJGcWIzNmNMTk1nZENWX2tkbFNrLVRUR1AzdGVyWDAzdVdNSk1oZm92UWV0YXlmUVJHYnJkUzlSVzJQZGl1NWQtMVJOUHRQLXJsNg?oc=5",
+   "source": "La Provence",
+   "published": "2026-11-23",
+   "feed": "terme-exact-pluriel"
   }
  ]
 }

@@ -1,12 +1,93 @@
 {
- "maj": "2026-12-04T04:07:43+00:00",
- "jours_couverts": 44,
- "total": 52,
- "liens_non_resolus": 52,
+ "maj": "2026-12-07T01:49:41+00:00",
+ "jours_couverts": 46,
+ "total": 56,
+ "liens_non_resolus": 56,
  "jours": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "items": [],
+   "collecte": "2026-12-07T01:49:41+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "u2d4766f1",
+     "title": "\"La bonne santé mentale\" pour tous à Prades",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "L'Indépendant",
+     "published": "2026-12-06",
+     "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "u691944b1",
+     "title": "Mont-de-Marsan : un nouveau groupe d’entraide pour rompre l’isolement des personnes sourdes et malvoyantes",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc1hOUUxFdXg4UjhWelgzc19QcEtUeThBd09heXVQMHFJeFAwbTNvb2dMWk9zM1V5RG9Eb3NmZTQteTdUR2UxLTNSTUVQWVZOYWxHeV9OVU5aWnRyUVdmYjJtNGRiZXJ5ZEpFaEV2aEs5ZXRMRDl3bkR0Ri05ejVpOXBxX0I5NlhqcVRpcEZGaGF2Y3d1RlowcEJsczBzZm9hWDhCVFNBMFRqSjN2c29BWnF1dU9EemRTdm5jVUVJX0Nocy1MSUl1NkNEQUpwNVpYVkw1RHFCcm4ta0dNbXJtUkE3YVRHMFg2ZlRQMg?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Sud Ouest",
+     "published": "2026-12-04",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u61dc99bf",
+     "title": "Pithiviers : le Rotary club organise un marché de Noël pour financer un minibus pour le Groupe d'entraide mutuelle",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN1ZJYzV5bV8tUF9TZmRwWkJJS044NmNxbmlCQmpHTzJDRW1XZERZU21kYWV0NFJtTTFjWjI2Q09uR2t3NTF2LXBtTVZpNXRKN0pFeFRXVU9Gd3ZKbWlYbWY2cnczdjlCWDhQZ0RFdTlZLWdVQ3NoSDJZVnctVjQ2bnotUkYyaWx5RzFjWUJXT2RsU0FET0lCeE1jZS1Rdl9EM3FWVlljUHJvX1ZMYXNXYzFlQV80N2JZZjVCQ3JIM2NrVEZQU0E2Z2FyT29pNGFEZGJPNnBpV29KUWdzMkFDWXo0MGYtSUF1R0UtOWJHZmJpQTBzSkw5WXViU3FVdkhX?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "La République du Centre",
+     "published": "2026-12-04",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "uc00cab18",
+     "title": "À Fort-de-France, le transport solidaire roule contre l'isolement",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzN6aUVMRGdha0lzbDlqZ3BvQkpwNUVDVkdUOUhUR1p0MXpjbWZTLTlKOEcxYWhGV1F4OEc5ZDZLVURCTXhSbkI3NVFIVTlhZ01SMUdYWHpONlVVNUVfSGVqQ3ZBNGVPVnJWdE9pNURIY0d4LVViTlVqOUJxbVo2M29FZ2lXNHBoQ1ExZkxJQzVTY2J1LWdseVpsbU9hZUtRLUt5QmI1RmhLT0NMLU9QWmdzbWV2d3ZlbUZWcnVnS0d6a2Nsa2tIc3dCOFVYZw?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "martinique.franceantilles.fr",
+     "published": "2026-12-04",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-04T04:07:43+00:00",
    "flux": [
     {
