@@ -1,28 +1,53 @@
 {
- "maj": "2026-12-08T06:43:59+00:00",
- "jours_couverts": 47,
- "total": 58,
- "liens_non_resolus": 58,
+ "maj": "2026-12-08T14:13:42+00:00",
+ "jours_couverts": 48,
+ "total": 61,
+ "liens_non_resolus": 61,
  "jours": [
   {
    "date": "2026-12-08",
-   "items": [],
-   "collecte": "2026-12-08T06:43:59+00:00",
+   "items": [
+    {
+     "id": "ua8c44cb8",
+     "title": "GEM L’Étincelle de Molsheim : quand l’expérience des troubles psychiques devient une force pour aider les autres",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObm9UYzJEaU0tbTF5bTBkdWNmNC1MSFFRT1VFdVB5aFVmajZ2bGZ1RWJBT2V2UmQ5VGlveFVKVFJadGliYVRNUkdOY0U2Uk9odFpHa2ktUi11TWxWRU9OX0tEVDk2aFFOUTUwVW9FeDBsZFY0aERUbkEzUlo3NTEtbzNBem9QckZELXFnbEdfaWV3N0MtMi15ejh5WnFXTDBMNDdPTnlpaTU5ODBEMlI3NEFJVkF4VFVPeGc3V3pZVWtDaHBoS0EtZHkwVDJSM2RkY0J4OFV0aE1fVmtGWC1GOWxESUJnNGNEQVZuYnlrUXdNUkYwTS1CNjZaakZGZUNuSzRzOExhdDU?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "ici.fr",
+     "published": "2026-12-08",
+     "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u65fa5824",
+     "title": "Après une opération, comment organiser le retour à domicile",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkg5VXZCZlotX0c1bDFhc1RZeDZSQVl3c2RjT3p3Y0l6a0Zqay0xRUVYNXdPUmttNlNGMXhOWGJHa3RkTmhPUlRYaHRGZlg2X3EyVE03X0NZTDU1ZjVudkhBZGI3ZDNKQlBIRVlpd3NZdE9qakV1alpnQlRNbE4wamhHOVZkRUdUaVRiLXo4WEE5elhUZDBBYTZuem9SeVFuV0VmMGJ3?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Handicap.fr",
+     "published": "2026-12-08",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-08T14:13:42+00:00",
    "flux": [
     {
      "cle": "terme-exact",
      "etat": "ok",
-     "retenus": 12
+     "retenus": 13
     },
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 4
+     "retenus": 5
     },
     {
      "cle": "sigle-qualifie",
      "etat": "ok",
-     "retenus": 4
+     "retenus": 7
     },
     {
      "cle": "federation",
@@ -82,6 +107,23 @@
      "source": "www.lamarseillaise.fr",
      "published": "2026-12-06",
      "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "id": "u7a72ce97",
+     "title": "Santé mentale > Ciné débat",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ville de Nogent-sur-Marne",
+     "published": "2026-12-05",
+     "feed": "sigle-qualifie",
      "summary": "",
      "statut": ""
     }
