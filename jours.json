@@ -1,9 +1,36 @@
 {
- "maj": "2026-12-07T13:06:22+00:00",
- "jours_couverts": 46,
- "total": 57,
- "liens_non_resolus": 57,
+ "maj": "2026-12-08T06:43:59+00:00",
+ "jours_couverts": 47,
+ "total": 58,
+ "liens_non_resolus": 58,
  "jours": [
+  {
+   "date": "2026-12-08",
+   "items": [],
+   "collecte": "2026-12-08T06:43:59+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [],
@@ -524,6 +551,18 @@
      "source": "Ville de Reims",
      "published": "2026-11-25",
      "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u80aebcd0",
+     "title": "Cross UNSS 2026 : les photos des minimes",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXhuTUdVRVZYVHlLVjZELUxWQ2R3UVZ1OExWczRyYXR4S2t3N1BWRGR5UmFkdWRsWTZ1cmZUdWtOSWhEVkNUdlVkZWttWUJrWlRoaXpZSUkzcTJaaXBKT05FMjJuVTJHSmJkR3B3dS1sdk1TYzZlQlhIRzAySXRVWnJTQ043ZnpQMWdIRGY2amN5LVRVcmd4blRR?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "La Commère 43",
+     "published": "2026-11-25",
+     "feed": "terme-exact",
      "summary": "",
      "statut": ""
     }

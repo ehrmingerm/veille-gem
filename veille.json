@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-07T13:06:22+00:00",
+ "genere": "2026-12-08T06:43:59+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -60,14 +60,6 @@
    "source": "L'Indépendant",
    "published": "2026-12-06",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "u691944b1",
-   "title": "Mont-de-Marsan : un nouveau groupe d’entraide pour rompre l’isolement des personnes sourdes et malvoyantes",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc1hOUUxFdXg4UjhWelgzc19QcEtUeThBd09heXVQMHFJeFAwbTNvb2dMWk9zM1V5RG9Eb3NmZTQteTdUR2UxLTNSTUVQWVZOYWxHeV9OVU5aWnRyUVdmYjJtNGRiZXJ5ZEpFaEV2aEs5ZXRMRDl3bkR0Ri05ejVpOXBxX0I5NlhqcVRpcEZGaGF2Y3d1RlowcEJsczBzZm9hWDhCVFNBMFRqSjN2c29BWnF1dU9EemRTdm5jVUVJX0Nocy1MSUl1NkNEQUpwNVpYVkw1RHFCcm4ta0dNbXJtUkE3YVRHMFg2ZlRQMg?oc=5",
-   "source": "Sud Ouest",
-   "published": "2026-12-04",
-   "feed": "terme-exact"
   },
   {
    "id": "u61dc99bf",
@@ -155,6 +147,14 @@
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSEx1UDJiZGVYV2dSbVM1blJKM3U4LWVreUJvclA2RDBmbHhrZDltS0VfRDFlckp4YWdsV1hJSFNIdkdmZ1c3T1F4RUJMMFpIekNOdDEzcXdMeXNSWHhIRXYyME5acUN5SWZIWXpUdlRwQ3l0WUt6NEFTRjBkNmZRQVYwcDI4NWJNSlJXSXZndDlBdUIyVEY4cEVoOXp1M1NRemNxMTRDd3B1WUlvSHNBQzVVSk5nNWQ1cER1N3VQWVRfeDJzR0l2MWtXM1hKQm56MmVyNHJlbVljdmZQYllLVmM5Vkp5S3FNd3h6ZU5pejliTWtfVG4yVnZISGdCaW5Db2RWZW5LVQ?oc=5",
    "source": "L'Indépendant",
    "published": "2026-11-26",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u80aebcd0",
+   "title": "Cross UNSS 2026 : les photos des minimes",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXhuTUdVRVZYVHlLVjZELUxWQ2R3UVZ1OExWczRyYXR4S2t3N1BWRGR5UmFkdWRsWTZ1cmZUdWtOSWhEVkNUdlVkZWttWUJrWlRoaXpZSUkzcTJaaXBKT05FMjJuVTJHSmJkR3B3dS1sdk1TYzZlQlhIRzAySXRVWnJTQ043ZnpQMWdIRGY2amN5LVRVcmd4blRR?oc=5",
+   "source": "La Commère 43",
+   "published": "2026-11-25",
    "feed": "terme-exact"
   },
   {
