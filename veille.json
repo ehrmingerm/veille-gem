@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-08T14:13:42+00:00",
+ "genere": "2026-12-09T04:43:17+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 13,
-   "retenus": 13,
+   "bruts": 12,
+   "retenus": 12,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-06"
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 5,
-   "retenus": 5,
+   "bruts": 4,
+   "retenus": 4,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-08"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 20,
+ "total": 19,
  "items": [
   {
    "id": "ua8c44cb8",
@@ -102,18 +102,10 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u5d8307c7",
-   "title": "L'Ain et ses partenaires se mobilisent pour la santé mentale des habitants",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWI2QnJJOGNyXy1jSk9GSnBpVWIyRXl6Q0ZMUEFxNXFJdDZxMEllYjZsaE9zYWl3dWhHaWNxWmpMNDNBNnhZdHZxVzFTMmRzM19oU0dzUWJhUUNCN0hfV0lORlZhczBVV3VNemdHTUc3TEE1VUZSd3p6aHlpSFNZU3I1cHNPc1NMeFFkbVo5allhUUVsZmhCYnlBOGZ4blhsTUtEZ082RDJ1LTJuVWNEZjhB?oc=5",
-   "source": "Lyon Capitale",
-   "published": "2026-12-02",
-   "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "ube341849",
-   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONFdETjBTakJnWjlQTXM5b2g5Vk0wWFhPcXIwYlRJRmd1dlUwUUZYTkU4RUd1LXR1WUxDQ2VfVFRfZTI1ei13LUhPQk9WNHFHOFp1REFKb0JEcEs0ZG5nVUZpbjZJaDhqLVBYSnRYVGszak1jekVIZW85V1pSRWs3anF6T1lYcWpuYllyeTNKSGdmSF9GUi0tR3BRV2tIOHBVWW1TT3drN2xabmpGZm5aazBYZFZhWlVra0xDSUZvbDhTMGpzQkJHeFl3LUtVQnZHdDR0bzAwYklaMHpKblR3S2pjeTh3ZTI5OTV0RWZLUlRyMVFKZFdyM09MeEtzNVZSSzFIcVNEZjdSQ3gwTWxqYl9adDE?oc=5",
-   "source": "maville.com",
+   "id": "u6888995",
+   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis »",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSERBRVFxUFlrYTEwU0lzbzlaUF9jcUZ2eTFreXM5UVZ4bkM5Skt6dXpfQ1ZMc0NUZnhVSzNPQm4zZTRSUFNMMkpQc0RCejFzWHJ6UFl4UHZnZV9HV3lETC14ak45NFRrTU00RWNEb3JJeGtVQnkzejNrLUZaRlQwY3V4R2lmQ1VaNDJEektfWU1SVEFmR1MxenlEdG1MVnNDYzNLenlYZFZVRVEzSnBhT3NfWG1uamh5OHVWN3RhZEl2QkYzVHVUYm1SaFBXZ1FOOFlrTzZpZ0hWSGl2QmVKWWx3VFFXQ3VnWWVEMlpXNmVtazFsZHFsSTF6azlKM2U4TDVucG82SzJmRUZXd1AyWEg0UWhYM0RtNXk3Umo1Z0hsN0VaOW5iZEhIdjAyeVdxa3o0Wmtn?oc=5",
+   "source": "Ouest-France",
    "published": "2026-12-01",
    "feed": "terme-exact"
   },
