@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-09T04:43:17+00:00",
+ "genere": "2026-12-09T16:25:48+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 12,
-   "retenus": 12,
+   "bruts": 11,
+   "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-06"
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 4,
-   "retenus": 4,
+   "bruts": 3,
+   "retenus": 3,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-08"
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 7,
-   "retenus": 7,
+   "bruts": 6,
+   "retenus": 6,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-08"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 19,
+ "total": 16,
  "items": [
   {
    "id": "ua8c44cb8",
@@ -172,30 +172,6 @@
    "source": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
    "published": "2026-11-26",
    "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "ub1bcc212",
-   "title": "Coutances. Le Gem Arrimage fait ses débuts sur les ondes avec une association",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUFob2hkZS1BaENod3FPVVJYYmQtdkxoVTRnNzd1TUtTQU9CVFRGVXJJTHlmZlB2bWRJMFN4bFR1NS05bFNXS0JxQmoyalk1VFRURVowdU9hSWRIRVhsZTQtRERJeEt3NHk0cVhJdlRWUHBISkhUcVMtbXBSV2ZWX3NXZHlzSnYtbWdlbHZ4ay10c2RWMEtfbXg5V0xjQ1d2WXZteUc0NFpocktreHBGS0NPS1JvZVhtYnU4T0l1bGI?oc=5",
-   "source": "lamanchelibre.fr",
-   "published": "2026-11-25",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "uc7f1167e",
-   "title": "Santé mentale : entre le généraliste et l’hôpital, le chaînon manquant",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmNCSXd4N3NvN2R4QUxWdDZMb2R5ajVmQ1NOY2l1SnpublJhT1FuSnNoN3pjY25LZE5IdHY5a1NsZE9RamVRVU5OS2xjYUJXRFpvSjJfYzJuLTk4SmRGTmpJcG5OZmJxM2RQTWNOMDRhNFJPbFFTQi1ReElJa0w4MXd3LVh2ZHBuc29vdkVkdkpJSXVqa01EdkZkS0VwcnhwVDBV?oc=5",
-   "source": "The Conversation",
-   "published": "2026-11-25",
-   "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "ua29c3d6",
-   "title": "Semaines d'information sur la santé mentale",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaks4bTZWbWVRWjlWcmRUdkRELWs2NDRaQkVKa0tQMWdLcEMxcGl1U09YdjJBanctd3ZTZzNwTW11cjdDRWVWSkxFQkVGTE0yQ0xhd3dZNlZPcF9sazlKZkJPaTg0d3hxNzdnM3ZBaUFzN0t0TVNRU1EyaUNib1hnNUZYVUpPUFZPUGxTcnhZTm53dWtRMktfTFB4Um1SMHN5UzdodA?oc=5",
-   "source": "Ville de Reims",
-   "published": "2026-11-25",
-   "feed": "sigle-qualifie"
   }
  ]
 }
