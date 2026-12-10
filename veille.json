@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-09T16:25:48+00:00",
+ "genere": "2026-12-10T08:48:57+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 3,
-   "retenus": 3,
+   "bruts": 2,
+   "retenus": 2,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-08"
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 6,
-   "retenus": 6,
+   "bruts": 4,
+   "retenus": 4,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-08"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 16,
+ "total": 14,
  "items": [
   {
    "id": "ua8c44cb8",
@@ -86,14 +86,6 @@
    "feed": "sigle-qualifie"
   },
   {
-   "id": "u61dc99bf",
-   "title": "Pithiviers : le Rotary club organise un marché de Noël pour financer un minibus pour le Groupe d'entraide mutuelle",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN1ZJYzV5bV8tUF9TZmRwWkJJS044NmNxbmlCQmpHTzJDRW1XZERZU21kYWV0NFJtTTFjWjI2Q09uR2t3NTF2LXBtTVZpNXRKN0pFeFRXVU9Gd3ZKbWlYbWY2cnczdjlCWDhQZ0RFdTlZLWdVQ3NoSDJZVnctVjQ2bnotUkYyaWx5RzFjWUJXT2RsU0FET0lCeE1jZS1Rdl9EM3FWVlljUHJvX1ZMYXNXYzFlQV80N2JZZjVCQ3JIM2NrVEZQU0E2Z2FyT29pNGFEZGJPNnBpV29KUWdzMkFDWXo0MGYtSUF1R0UtOWJHZmJpQTBzSkw5WXViU3FVdkhX?oc=5",
-   "source": "La République du Centre",
-   "published": "2026-12-04",
-   "feed": "terme-exact"
-  },
-  {
    "id": "uc00cab18",
    "title": "À Fort-de-France, le transport solidaire roule contre l'isolement",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzN6aUVMRGdha0lzbDlqZ3BvQkpwNUVDVkdUOUhUR1p0MXpjbWZTLTlKOEcxYWhGV1F4OEc5ZDZLVURCTXhSbkI3NVFIVTlhZ01SMUdYWHpONlVVNUVfSGVqQ3ZBNGVPVnJWdE9pNURIY0d4LVViTlVqOUJxbVo2M29FZ2lXNHBoQ1ExZkxJQzVTY2J1LWdseVpsbU9hZUtRLUt5QmI1RmhLT0NMLU9QWmdzbWV2d3ZlbUZWcnVnS0d6a2Nsa2tIc3dCOFVYZw?oc=5",
@@ -102,18 +94,10 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u6888995",
-   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis »",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSERBRVFxUFlrYTEwU0lzbzlaUF9jcUZ2eTFreXM5UVZ4bkM5Skt6dXpfQ1ZMc0NUZnhVSzNPQm4zZTRSUFNMMkpQc0RCejFzWHJ6UFl4UHZnZV9HV3lETC14ak45NFRrTU00RWNEb3JJeGtVQnkzejNrLUZaRlQwY3V4R2lmQ1VaNDJEektfWU1SVEFmR1MxenlEdG1MVnNDYzNLenlYZFZVRVEzSnBhT3NfWG1uamh5OHVWN3RhZEl2QkYzVHVUYm1SaFBXZ1FOOFlrTzZpZ0hWSGl2QmVKWWx3VFFXQ3VnWWVEMlpXNmVtazFsZHFsSTF6azlKM2U4TDVucG82SzJmRUZXd1AyWEg0UWhYM0RtNXk3Umo1Z0hsN0VaOW5iZEhIdjAyeVdxa3o0Wmtn?oc=5",
-   "source": "Ouest-France",
-   "published": "2026-12-01",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "ua63b7790",
-   "title": "« J’ai trouvé des amis à qui parler » : dans le Chablais, un lieu pour rompre l’isolement des personnes souffrant de troubles psychiques",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzFqNHJoNTZhcUM0bmhob3JMcV9KTXpOVHZEQXRseGtvanozRzJvc0tiS0djQWxmbXU5d2JVc09wa2s0ZjRrZ0M2R3FqdXRlSUZWei1tVF9fTFN2MC00V0FaT1FUVG1HWTBhaV9xR1pZbDYycXR4WWdDTk50SFc0UkVwaWl6T1B3V05vLUpNYkdISmlnVjN6YXdMWUlxMlEwbDF4NEsyTF9BajVBM3U1eDhWS2hXbk45Vi1vb3JicGVxVnU4VnEyQ2ozN1U2WHRS?oc=5",
-   "source": "Le Messager",
+   "id": "ube341849",
+   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONFdETjBTakJnWjlQTXM5b2g5Vk0wWFhPcXIwYlRJRmd1dlUwUUZYTkU4RUd1LXR1WUxDQ2VfVFRfZTI1ei13LUhPQk9WNHFHOFp1REFKb0JEcEs0ZG5nVUZpbjZJaDhqLVBYSnRYVGszak1jekVIZW85V1pSRWs3anF6T1lYcWpuYllyeTNKSGdmSF9GUi0tR3BRV2tIOHBVWW1TT3drN2xabmpGZm5aazBYZFZhWlVra0xDSUZvbDhTMGpzQkJHeFl3LUtVQnZHdDR0bzAwYklaMHpKblR3S2pjeTh3ZTI5OTV0RWZLUlRyMVFKZFdyM09MeEtzNVZSSzFIcVNEZjdSQ3gwTWxqYl9adDE?oc=5",
+   "source": "maville.com",
    "published": "2026-12-01",
    "feed": "terme-exact"
   },
@@ -122,6 +106,14 @@
    "title": "\"Ici, c’est ma deuxième famille\" : le témoignage des membres du Gem L’Élan, qui fêtait ses 10 ans à Tours",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOamVUNkRoZ1VGQ0VyVEY5ZFVZTXIySlRzYVhsWDA1MG43WjQxT0xRbHNGX1VLeVV1eHlzU3RXSEhYVmJBSFFBSGhYRTBsSmc2V3NoVWd5WjJNbllDSjUxQkpsbnFWT2JNVkM4ZnhpSjBzclllNzVVdXJwcGJFTEJUQllZQ3lRZVhmbHE1ZU5nYlY5WFl2TXM2dUVyOEpGakVTY29BdmgzMENzaHRPUWNmd21uMkRQUzFlcnl0ZTJid2dJbjNpNjVtX2plOGZxa2tNaXJpSTRmZDcwSllvWmY4c0JNNmxoUGJYbVc2dy01SExoSDA?oc=5",
    "source": "lanouvellerepublique.fr",
+   "published": "2026-11-30",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "ue1f42300",
+   "title": "Un mois de décembre riche en découvertes",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTZPR1o3QWYycFo2NUlvRGx5cjBtdDFheHFmWjg1TmVidmN6WFdYTUlJUk1RQ1dCU2JLRUM4clZNMnhYcEpkY205QV9maGtUT0tON21ZanBpRnh4Y2VSa05ITjF2NkNZRUEzS0FfaVdsMGtXR1FGQkFmZ3l5MjJwVXJRYk1sOGkyR2NmUGpUUFBZTUk?oc=5",
+   "source": "ladepeche.fr",
    "published": "2026-11-30",
    "feed": "terme-exact"
   },
@@ -142,36 +134,28 @@
    "feed": "terme-exact"
   },
   {
+   "id": "uf28b8411",
+   "title": "\"Pense à tout ce que tu sais faire et souris\" : ces petits mots qui redonnent le sourire aux patients d’une clinique à Poitiers",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNExKRlBiaUVqX2stOG1SX09Ra3ZZWHBlQUczMi12Mjd6LUdSVnJBQjNBNC1FYUR6VTRHbzBJLXZyYWNJUVVZaEl5OVdmTHRkRGtjN0ZfTF9fd0p2R3k0ZWdaS19mYTk4RkZJUjdLRjlLdThiU2JiQ2I4TnNjOEZ2Ty14R1JfVXRsVmpBczZZeHdreTQ4Q3hpSzd3RGlWRlpkbktlTEIwRHhjX1RSOWRmdGpSVnU1eGZLRmUxc2Zkc3lOb2U3TVNDOFZobzV6TWNZUFRTcThsaWc5c3ZmWFZBazdIdHE5Y3d4LXN0dkVxZmtLYnlEUklqdk5EdnNqOHl0Tk9pM1llUmpQcnM?oc=5",
+   "source": "lanouvellerepublique.fr",
+   "published": "2026-11-27",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u92518dad",
+   "title": "Cross de Vineuil : les coureurs du VSA maîtres à domicile ?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVNfV1l0Rnd3Y2RibWUyeHRIU25oSmZsUEhjUXdkWDVCVHpGS0tDbzRsVkdvTDlBcG1ySTZNY0F2YXU5S1JHTkRtMEJUS1ozZmh5Q2MxY0JTZ25JVHg0NXN6N2xwZHV2a0dmak81OGJTZEZwTDhHQ0x2c1E2a3B2RDRuQ1lrMUFpNHQ0dUw1aTJjU3Z6Q052eVZ1eFcwMWhfV214X3NGZVZiVkxv?oc=5",
+   "source": "lanouvellerepublique.fr",
+   "published": "2026-11-27",
+   "feed": "terme-exact"
+  },
+  {
    "id": "u3805f4f8",
    "title": "Monistrol-sur-Loire : un Groupe d'Entraide Mutuelle a ouvert dans le centre-ville pour rompre l'isolement",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBhTzhGTTlFc19zLVNyN002bFBqSVkweFIzZ29NN01ybDcyWWdsQ2Z2QnZxTGpUWHQyY3hCcEY0d0xjY2o2aC13eVp1N2R5cXVLR1BwU1k2bmZBMGRzSU1ZYkVTTHgwc0NxcmdGak9TbHdQcV9GRnpTVmM3bXJMWGZTbTluWEdteHRVNnhaejM?oc=5",
    "source": "La Commère 43",
    "published": "2026-11-26",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u1ed38d0a",
-   "title": "GEM 23 à La Souterraine : un lieu d'entraide pour rompre l'isolement après une lésion cérébrale",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVQ5S2pvOGRkMHZrTUxHeEZHdWF4ZTdYWDJqZWdVOXllcEJCSDd3VGVXcU1Nb1hYNW0yNUNSUi14Y19ZdzBpNS1Ka0xGSjM2UUZtWGlOU0daXzRnSkhhSEZxcWlBRk9TeHlzc01PbUZJb043SXU1cmhrQzkzZ01wbVpUQlZhbVhId2tIN1lMYXBfelktclhrcEtvbllsTW9FQjByeFJ6TUljZTFWbm8wbWNVVE1mVnNRSnMydw?oc=5",
-   "source": "ici.fr",
-   "published": "2026-11-26",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u4f2c8016",
-   "title": "Au quartier GEM à Narbonne, de petites sorties pour de grands pas vers la vie pour les jeunes atteints de troubles psychiques",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSEx1UDJiZGVYV2dSbVM1blJKM3U4LWVreUJvclA2RDBmbHhrZDltS0VfRDFlckp4YWdsV1hJSFNIdkdmZ1c3T1F4RUJMMFpIekNOdDEzcXdMeXNSWHhIRXYyME5acUN5SWZIWXpUdlRwQ3l0WUt6NEFTRjBkNmZRQVYwcDI4NWJNSlJXSXZndDlBdUIyVEY4cEVoOXp1M1NRemNxMTRDd3B1WUlvSHNBQzVVSk5nNWQ1cER1N3VQWVRfeDJzR0l2MWtXM1hKQm56MmVyNHJlbVljdmZQYllLVmM5Vkp5S3FNd3h6ZU5pejliTWtfVG4yVnZISGdCaW5Db2RWZW5LVQ?oc=5",
-   "source": "L'Indépendant",
-   "published": "2026-11-26",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u9b76aae7",
-   "title": "Bilan d’activité des groupes d’entraide mutuelle (GEM) - 2024",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEQ0UmtSS25jRXhUOUJ6Nks0ejZZSlNzNjlkMTl1dVR5TlJNM2ZLbU1MZ1NCNURnckVwTENmbV9nQllXVGpSYV9tT0pLVmJGWlJBanBDUzNEM3I2WlBWSjJLc0xmQ0UxVDYycGVzaEFVUzZ3bkU5Q2V0N0Q3QXJhZ1ZKZy1JZFQwUzM4QURQSm9oZw?oc=5",
-   "source": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
-   "published": "2026-11-26",
-   "feed": "terme-exact-pluriel"
   }
  ]
 }

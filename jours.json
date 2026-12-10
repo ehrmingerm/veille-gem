@@ -1,9 +1,36 @@
 {
- "maj": "2026-12-09T16:25:48+00:00",
- "jours_couverts": 49,
- "total": 61,
- "liens_non_resolus": 61,
+ "maj": "2026-12-10T08:48:57+00:00",
+ "jours_couverts": 50,
+ "total": 64,
+ "liens_non_resolus": 64,
  "jours": [
+  {
+   "date": "2026-12-10",
+   "items": [],
+   "collecte": "2026-12-10T08:48:57+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "items": [],
@@ -389,6 +416,18 @@
      "feed": "terme-exact-pluriel",
      "summary": "",
      "statut": ""
+    },
+    {
+     "id": "ue1f42300",
+     "title": "Un mois de décembre riche en découvertes",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTZPR1o3QWYycFo2NUlvRGx5cjBtdDFheHFmWjg1TmVidmN6WFdYTUlJUk1RQ1dCU2JLRUM4clZNMnhYcEpkY205QV9maGtUT0tON21ZanBpRnh4Y2VSa05ITjF2NkNZRUEzS0FfaVdsMGtXR1FGQkFmZ3l5MjJwVXJRYk1sOGkyR2NmUGpUUFBZTUk?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "ladepeche.fr",
+     "published": "2026-11-30",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
     }
    ],
    "collecte": "2026-11-30T13:24:16+00:00",
@@ -454,6 +493,30 @@
      "gnews": "",
      "resolu": false,
      "source": "Ouest-France",
+     "published": "2026-11-27",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "uf28b8411",
+     "title": "\"Pense à tout ce que tu sais faire et souris\" : ces petits mots qui redonnent le sourire aux patients d’une clinique à Poitiers",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNExKRlBiaUVqX2stOG1SX09Ra3ZZWHBlQUczMi12Mjd6LUdSVnJBQjNBNC1FYUR6VTRHbzBJLXZyYWNJUVVZaEl5OVdmTHRkRGtjN0ZfTF9fd0p2R3k0ZWdaS19mYTk4RkZJUjdLRjlLdThiU2JiQ2I4TnNjOEZ2Ty14R1JfVXRsVmpBczZZeHdreTQ4Q3hpSzd3RGlWRlpkbktlTEIwRHhjX1RSOWRmdGpSVnU1eGZLRmUxc2Zkc3lOb2U3TVNDOFZobzV6TWNZUFRTcThsaWc5c3ZmWFZBazdIdHE5Y3d4LXN0dkVxZmtLYnlEUklqdk5EdnNqOHl0Tk9pM1llUmpQcnM?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-11-27",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u92518dad",
+     "title": "Cross de Vineuil : les coureurs du VSA maîtres à domicile ?",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVNfV1l0Rnd3Y2RibWUyeHRIU25oSmZsUEhjUXdkWDVCVHpGS0tDbzRsVkdvTDlBcG1ySTZNY0F2YXU5S1JHTkRtMEJUS1ozZmh5Q2MxY0JTZ25JVHg0NXN6N2xwZHV2a0dmak81OGJTZEZwTDhHQ0x2c1E2a3B2RDRuQ1lrMUFpNHQ0dUw1aTJjU3Z6Q052eVZ1eFcwMWhfV214X3NGZVZiVkxv?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lanouvellerepublique.fr",
      "published": "2026-11-27",
      "feed": "terme-exact",
      "summary": "",
