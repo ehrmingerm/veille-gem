@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-10T08:48:57+00:00",
+ "genere": "2026-12-11T10:08:35+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,7 +10,7 @@
    "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-06"
+   "plus_recent": "2026-12-11"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -26,11 +26,11 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 4,
-   "retenus": 4,
+   "bruts": 5,
+   "retenus": 5,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-08"
+   "plus_recent": "2026-12-10"
   },
   {
    "cle": "federation",
@@ -45,6 +45,30 @@
  ],
  "total": 14,
  "items": [
+  {
+   "id": "u4503cdaf",
+   "title": "Salvagnac. Des créations solidaires au marché",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjVrc3ZWZ2hNYzk4UUFhZU1JNTREd2lwaDV3cTNncmpNUzdXTE5wUTkzc18yZUJnQ0RmZHpDckN6TFFWa1o4TFVrZU14ZzVrRHFSM1o4cE04TXZ5eGo0TTl4dmFaUEZqc1d0R3V2dmhKY0M3RTZVeFk0Y2lpY2NPS3dZQmk5NkZkNEZ3?oc=5",
+   "source": "ladepeche.fr",
+   "published": "2026-12-11",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u4dbdb53e",
+   "title": "L’association Pierre de Lune a remis des colis de Noël au réseau fraternel du centre communal d’action sociale",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEhodkU1RnQzYUF2clctTXYxLWpvOFpKTml0c1dBenhaRGNXT2lrbHJhaWRaS1dlQ1g1djBSWHlfZjB4R0k5dXFJX01OTjgxLVVSU0dkWW1uTXRJVFA5LURubURiQWtzNFhlWi1oTjQwcXlrNTdfbW9tQjUxcVZ4OEZ0SURvWFhhZGZhVEc5VXdBcHRmU2FWb2ZwUjdxRmNHREozRlRBLVZlcXd3cktpOWJheWlXaVNkdDNlWlZfUmJTbjkwVkttVTFPcmw2ajJlUEFjT1hwVWh0QzdBalk3MDVHT0d5Y1YycF9MLWJxQTNNUzg5aHc?oc=5",
+   "source": "lanouvellerepublique.fr",
+   "published": "2026-12-10",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u7a72ce97",
+   "title": "Santé mentale > Ciné débat > jeudi 10 décembre",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
+   "source": "Ville de Nogent-sur-Marne",
+   "published": "2026-12-10",
+   "feed": "sigle-qualifie"
+  },
   {
    "id": "ua8c44cb8",
    "title": "GEM L’Étincelle de Molsheim : quand l’expérience des troubles psychiques devient une force pour aider les autres",
@@ -78,12 +102,20 @@
    "feed": "sigle-qualifie"
   },
   {
-   "id": "u7a72ce97",
-   "title": "Santé mentale > Ciné débat",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
-   "source": "Ville de Nogent-sur-Marne",
-   "published": "2026-12-05",
-   "feed": "sigle-qualifie"
+   "id": "u691944b1",
+   "title": "Mont-de-Marsan : un nouveau groupe d’entraide pour rompre l’isolement des personnes sourdes et malvoyantes",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc1hOUUxFdXg4UjhWelgzc19QcEtUeThBd09heXVQMHFJeFAwbTNvb2dMWk9zM1V5RG9Eb3NmZTQteTdUR2UxLTNSTUVQWVZOYWxHeV9OVU5aWnRyUVdmYjJtNGRiZXJ5ZEpFaEV2aEs5ZXRMRDl3bkR0Ri05ejVpOXBxX0I5NlhqcVRpcEZGaGF2Y3d1RlowcEJsczBzZm9hWDhCVFNBMFRqSjN2c29BWnF1dU9EemRTdm5jVUVJX0Nocy1MSUl1NkNEQUpwNVpYVkw1RHFCcm4ta0dNbXJtUkE3YVRHMFg2ZlRQMg?oc=5",
+   "source": "Sud Ouest",
+   "published": "2026-12-04",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u61dc99bf",
+   "title": "Pithiviers : le Rotary club organise un marché de Noël pour financer un minibus pour le Groupe d'entraide mutuelle",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN1ZJYzV5bV8tUF9TZmRwWkJJS044NmNxbmlCQmpHTzJDRW1XZERZU21kYWV0NFJtTTFjWjI2Q09uR2t3NTF2LXBtTVZpNXRKN0pFeFRXVU9Gd3ZKbWlYbWY2cnczdjlCWDhQZ0RFdTlZLWdVQ3NoSDJZVnctVjQ2bnotUkYyaWx5RzFjWUJXT2RsU0FET0lCeE1jZS1Rdl9EM3FWVlljUHJvX1ZMYXNXYzFlQV80N2JZZjVCQ3JIM2NrVEZQU0E2Z2FyT29pNGFEZGJPNnBpV29KUWdzMkFDWXo0MGYtSUF1R0UtOWJHZmJpQTBzSkw5WXViU3FVdkhX?oc=5",
+   "source": "La République du Centre",
+   "published": "2026-12-04",
+   "feed": "terme-exact"
   },
   {
    "id": "uc00cab18",
@@ -123,38 +155,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2Z5emh1WnlLVF9NSDdNcXZaeTlxTVAtRDJGMzk0MUw2dVVUdElUWmZkTFNzM3g0WGNBRk5aLWNxbVZwQVRwN0pQMFV4d21peTJoUjk4YXczVkVicFo5T2lRVWcybnlQRjBkakdHbnpPc2FiWng3aWVxQmJzMVV0VHY4OHllcEVFaDI5RGhoWWVsWGxTbEpNZ3pTWkY3TTliOUZQdFln?oc=5",
    "source": "Le Progrès",
    "published": "2026-11-29",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u30f17b6d",
-   "title": "« Ici je me sens bien, c’est comme une deuxième famille » : à Dinard, le Sémaphore lutte contre l’isolement depuis 20 ans",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbTByVVYxQVYwcElDdGt3Qkw1Q0dqMmo1c0tTQTRJNGw2ZF82T2hSTFhqN3lVdVdxa1Q0Z2RxZFM4elhlSWxrR1p2ZDJOQXIyWjgtTGZTQzZ1aF9FZ283VTR6ZllSYW1SYkl4Yjl1ai1jZGJKdnc2V2JGQVNZM2NFc2JWQ0xrVlZ6VExNN3A1SG1jT2tpcjg3eGF3X1BTbzV1WU9hRUtKRk4zTEN1alBDRzNWQ1dVdTIxV2VIU3BGVHBZZ3Uxazh1SlU1LXlHemEyX2tONUpib0o1YU05S19yZkxIcEU0QmVncUE2YTltRWE5VVd4S0g3ZFQxLVB6R1ZGdURsdzQwVjVlS29JX1ZMV19GdnFGQ3ZQd25UUjVZYlBvV1Uw?oc=5",
-   "source": "Ouest-France",
-   "published": "2026-11-27",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "uf28b8411",
-   "title": "\"Pense à tout ce que tu sais faire et souris\" : ces petits mots qui redonnent le sourire aux patients d’une clinique à Poitiers",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNExKRlBiaUVqX2stOG1SX09Ra3ZZWHBlQUczMi12Mjd6LUdSVnJBQjNBNC1FYUR6VTRHbzBJLXZyYWNJUVVZaEl5OVdmTHRkRGtjN0ZfTF9fd0p2R3k0ZWdaS19mYTk4RkZJUjdLRjlLdThiU2JiQ2I4TnNjOEZ2Ty14R1JfVXRsVmpBczZZeHdreTQ4Q3hpSzd3RGlWRlpkbktlTEIwRHhjX1RSOWRmdGpSVnU1eGZLRmUxc2Zkc3lOb2U3TVNDOFZobzV6TWNZUFRTcThsaWc5c3ZmWFZBazdIdHE5Y3d4LXN0dkVxZmtLYnlEUklqdk5EdnNqOHl0Tk9pM1llUmpQcnM?oc=5",
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-11-27",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u92518dad",
-   "title": "Cross de Vineuil : les coureurs du VSA maîtres à domicile ?",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVNfV1l0Rnd3Y2RibWUyeHRIU25oSmZsUEhjUXdkWDVCVHpGS0tDbzRsVkdvTDlBcG1ySTZNY0F2YXU5S1JHTkRtMEJUS1ozZmh5Q2MxY0JTZ25JVHg0NXN6N2xwZHV2a0dmak81OGJTZEZwTDhHQ0x2c1E2a3B2RDRuQ1lrMUFpNHQ0dUw1aTJjU3Z6Q052eVZ1eFcwMWhfV214X3NGZVZiVkxv?oc=5",
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-11-27",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u3805f4f8",
-   "title": "Monistrol-sur-Loire : un Groupe d'Entraide Mutuelle a ouvert dans le centre-ville pour rompre l'isolement",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBhTzhGTTlFc19zLVNyN002bFBqSVkweFIzZ29NN01ybDcyWWdsQ2Z2QnZxTGpUWHQyY3hCcEY0d0xjY2o2aC13eVp1N2R5cXVLR1BwU1k2bmZBMGRzSU1ZYkVTTHgwc0NxcmdGak9TbHdQcV9GRnpTVmM3bXJMWGZTbTluWEdteHRVNnhaejM?oc=5",
-   "source": "La Commère 43",
-   "published": "2026-11-26",
    "feed": "terme-exact"
   }
  ]

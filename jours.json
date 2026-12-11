@@ -1,12 +1,65 @@
 {
- "maj": "2026-12-10T08:48:57+00:00",
- "jours_couverts": 50,
- "total": 64,
- "liens_non_resolus": 64,
+ "maj": "2026-12-11T10:08:35+00:00",
+ "jours_couverts": 51,
+ "total": 66,
+ "liens_non_resolus": 66,
  "jours": [
   {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "u4503cdaf",
+     "title": "Salvagnac. Des créations solidaires au marché",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjVrc3ZWZ2hNYzk4UUFhZU1JNTREd2lwaDV3cTNncmpNUzdXTE5wUTkzc18yZUJnQ0RmZHpDckN6TFFWa1o4TFVrZU14ZzVrRHFSM1o4cE04TXZ5eGo0TTl4dmFaUEZqc1d0R3V2dmhKY0M3RTZVeFk0Y2lpY2NPS3dZQmk5NkZkNEZ3?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "ladepeche.fr",
+     "published": "2026-12-11",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-11T10:08:35+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
-   "items": [],
+   "items": [
+    {
+     "id": "u4dbdb53e",
+     "title": "L’association Pierre de Lune a remis des colis de Noël au réseau fraternel du centre communal d’action sociale",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEhodkU1RnQzYUF2clctTXYxLWpvOFpKTml0c1dBenhaRGNXT2lrbHJhaWRaS1dlQ1g1djBSWHlfZjB4R0k5dXFJX01OTjgxLVVSU0dkWW1uTXRJVFA5LURubURiQWtzNFhlWi1oTjQwcXlrNTdfbW9tQjUxcVZ4OEZ0SURvWFhhZGZhVEc5VXdBcHRmU2FWb2ZwUjdxRmNHREozRlRBLVZlcXd3cktpOWJheWlXaVNkdDNlWlZfUmJTbjkwVkttVTFPcmw2ajJlUEFjT1hwVWh0QzdBalk3MDVHT0d5Y1YycF9MLWJxQTNNUzg5aHc?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-10",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-10T08:48:57+00:00",
    "flux": [
     {
