@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-11T10:08:35+00:00",
+ "maj": "2026-12-11T19:21:38+00:00",
  "jours_couverts": 51,
- "total": 66,
- "liens_non_resolus": 66,
+ "total": 67,
+ "liens_non_resolus": 67,
  "jours": [
   {
    "date": "2026-12-11",
@@ -18,9 +18,21 @@
      "feed": "terme-exact",
      "summary": "",
      "statut": ""
+    },
+    {
+     "id": "uf4f181d1",
+     "title": "Le Groupe d’entraide mutuelle de Bressuire rassemblé à la Guinguette à Jéjé",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX21mYVJ2X2VQcTlpajBTbWpCaFhfWkhiNUFIa1lHX0pFWlhfenVINno3M3NHRVRncFlxQTBQLThqYzZVWnpjS0oyVjdqTTZzamgwTUJBeUtzLWU5TTFqUG5ISzhTWVBpX1J6M3NLX240RGFKX2dKbjZzZnRNRVFqbnd5RWUzazhwTEV4cmthOEZ2NGJiSkxTSDlHcm95TEtZZXhQUGtHUndBV3NqdzBlSjdOTFhVb0x5YzYtOTlYUFZ1M1NhSGUyY0MteWo?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-11",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
     }
    ],
-   "collecte": "2026-12-11T10:08:35+00:00",
+   "collecte": "2026-12-11T19:21:38+00:00",
    "flux": [
     {
      "cle": "terme-exact",
