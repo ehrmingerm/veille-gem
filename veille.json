@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-11T19:21:38+00:00",
+ "genere": "2026-12-14T08:58:01+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,7 +10,7 @@
    "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-11"
+   "plus_recent": "2026-12-12"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -20,17 +20,17 @@
    "retenus": 2,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-08"
+   "plus_recent": "2026-12-12"
   },
   {
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 5,
-   "retenus": 5,
+   "bruts": 6,
+   "retenus": 6,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-10"
+   "plus_recent": "2026-12-13"
   },
   {
    "cle": "federation",
@@ -43,8 +43,40 @@
    "plus_recent": ""
   }
  ],
- "total": 14,
+ "total": 15,
  "items": [
+  {
+   "id": "uf90271e2",
+   "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
+   "source": "Le Bien Public",
+   "published": "2026-12-13",
+   "feed": "sigle-qualifie"
+  },
+  {
+   "id": "u3afd5758",
+   "title": "📸 En images. Montbard : l’art au service de l’inclusion au collège Pasteur",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHU2bG1vOC1uOXZUcEQ2WGNIVnpuU2tXWFo1OVdCdE5uaWF4LU4xeTZjTWM0ZFpkcllCd2hzREotaDBaSFVLTUo2QVFWR0RmZU9IS3BXU0RMMm8tMHVrS3dRbFFDTlo2VEhsakl2RjQ0aTctWngtMGFiSVBBT2xrTEc3NDhmV0M1Q3NqR3RWME9hdmE0R1JCVWJQMHZYa3N5dzRPXzY2SEQ?oc=5",
+   "source": "Le Bien Public",
+   "published": "2026-12-12",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u881f2bc9",
+   "title": "Uzerche : le documentaire \"Le premier jour du reste de notre vie\" donne la parole aux cérébro-lésés",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaU1TZFBaY2FPLXdEbmFvVWpWSHJoZHRwckpGRFhrUURtdWU2QWlZekFZV29UaUtxUlM4Rl8xdWR0SER1Y2JEYi1rcWNHQlZ3ZmhVMGZhaDlGSHUwNUFEclQ5c0ZuMkVaeVZRYUhoX2tVbnJVYndGOFVXZmtBZEphOVpjV0I1OUtmNUpqc3NzWDNfb3k4NHJmUldYWHdRMVJOaWs2REw4WmZxdlcwRTBwR0lubnBNSU55S2RLOTdPd1BuNXA5ZEprZXBEak9JelhhNlZfejdVSjVaVnZlaENlWi1mRFFjb2Vu?oc=5",
+   "source": "La Montagne",
+   "published": "2026-12-12",
+   "feed": "terme-exact-pluriel"
+  },
+  {
+   "id": "ueb7ea46d",
+   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
+   "source": "L'Alsace",
+   "published": "2026-12-12",
+   "feed": "terme-exact"
+  },
   {
    "id": "uf4f181d1",
    "title": "Le Groupe d’entraide mutuelle de Bressuire rassemblé à la Guinguette à Jéjé",
@@ -74,7 +106,7 @@
    "title": "Santé mentale > Ciné débat > jeudi 10 décembre",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
    "source": "Ville de Nogent-sur-Marne",
-   "published": "2026-12-10",
+   "published": "2026-12-09",
    "feed": "sigle-qualifie"
   },
   {
@@ -107,21 +139,13 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
    "source": "L'Indépendant",
    "published": "2026-12-06",
-   "feed": "sigle-qualifie"
+   "feed": "terme-exact"
   },
   {
    "id": "u691944b1",
    "title": "Mont-de-Marsan : un nouveau groupe d’entraide pour rompre l’isolement des personnes sourdes et malvoyantes",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc1hOUUxFdXg4UjhWelgzc19QcEtUeThBd09heXVQMHFJeFAwbTNvb2dMWk9zM1V5RG9Eb3NmZTQteTdUR2UxLTNSTUVQWVZOYWxHeV9OVU5aWnRyUVdmYjJtNGRiZXJ5ZEpFaEV2aEs5ZXRMRDl3bkR0Ri05ejVpOXBxX0I5NlhqcVRpcEZGaGF2Y3d1RlowcEJsczBzZm9hWDhCVFNBMFRqSjN2c29BWnF1dU9EemRTdm5jVUVJX0Nocy1MSUl1NkNEQUpwNVpYVkw1RHFCcm4ta0dNbXJtUkE3YVRHMFg2ZlRQMg?oc=5",
    "source": "Sud Ouest",
-   "published": "2026-12-04",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u61dc99bf",
-   "title": "Pithiviers : le Rotary club organise un marché de Noël pour financer un minibus pour le Groupe d'entraide mutuelle",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN1ZJYzV5bV8tUF9TZmRwWkJJS044NmNxbmlCQmpHTzJDRW1XZERZU21kYWV0NFJtTTFjWjI2Q09uR2t3NTF2LXBtTVZpNXRKN0pFeFRXVU9Gd3ZKbWlYbWY2cnczdjlCWDhQZ0RFdTlZLWdVQ3NoSDJZVnctVjQ2bnotUkYyaWx5RzFjWUJXT2RsU0FET0lCeE1jZS1Rdl9EM3FWVlljUHJvX1ZMYXNXYzFlQV80N2JZZjVCQ3JIM2NrVEZQU0E2Z2FyT29pNGFEZGJPNnBpV29KUWdzMkFDWXo0MGYtSUF1R0UtOWJHZmJpQTBzSkw5WXViU3FVdkhX?oc=5",
-   "source": "La République du Centre",
    "published": "2026-12-04",
    "feed": "terme-exact"
   },
@@ -139,22 +163,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONFdETjBTakJnWjlQTXM5b2g5Vk0wWFhPcXIwYlRJRmd1dlUwUUZYTkU4RUd1LXR1WUxDQ2VfVFRfZTI1ei13LUhPQk9WNHFHOFp1REFKb0JEcEs0ZG5nVUZpbjZJaDhqLVBYSnRYVGszak1jekVIZW85V1pSRWs3anF6T1lYcWpuYllyeTNKSGdmSF9GUi0tR3BRV2tIOHBVWW1TT3drN2xabmpGZm5aazBYZFZhWlVra0xDSUZvbDhTMGpzQkJHeFl3LUtVQnZHdDR0bzAwYklaMHpKblR3S2pjeTh3ZTI5OTV0RWZLUlRyMVFKZFdyM09MeEtzNVZSSzFIcVNEZjdSQ3gwTWxqYl9adDE?oc=5",
    "source": "maville.com",
    "published": "2026-12-01",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u5d864f38",
-   "title": "\"Ici, c’est ma deuxième famille\" : le témoignage des membres du Gem L’Élan, qui fêtait ses 10 ans à Tours",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOamVUNkRoZ1VGQ0VyVEY5ZFVZTXIySlRzYVhsWDA1MG43WjQxT0xRbHNGX1VLeVV1eHlzU3RXSEhYVmJBSFFBSGhYRTBsSmc2V3NoVWd5WjJNbllDSjUxQkpsbnFWT2JNVkM4ZnhpSjBzclllNzVVdXJwcGJFTEJUQllZQ3lRZVhmbHE1ZU5nYlY5WFl2TXM2dUVyOEpGakVTY29BdmgzMENzaHRPUWNmd21uMkRQUzFlcnl0ZTJid2dJbjNpNjVtX2plOGZxa2tNaXJpSTRmZDcwSllvWmY4c0JNNmxoUGJYbVc2dy01SExoSDA?oc=5",
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-11-30",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u904063e2",
-   "title": "Monistrol-sur-Loire. Groupe d’entraide mutuel : « Ici on ne soigne pas, on se retrouve »",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2Z5emh1WnlLVF9NSDdNcXZaeTlxTVAtRDJGMzk0MUw2dVVUdElUWmZkTFNzM3g0WGNBRk5aLWNxbVZwQVRwN0pQMFV4d21peTJoUjk4YXczVkVicFo5T2lRVWcybnlQRjBkakdHbnpPc2FiWng3aWVxQmJzMVV0VHY4OHllcEVFaDI5RGhoWWVsWGxTbEpNZ3pTWkY3TTliOUZQdFln?oc=5",
-   "source": "Le Progrès",
-   "published": "2026-11-29",
    "feed": "terme-exact"
   }
  ]

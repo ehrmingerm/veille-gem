@@ -1,9 +1,94 @@
 {
- "maj": "2026-12-11T19:21:38+00:00",
- "jours_couverts": 51,
- "total": 67,
- "liens_non_resolus": 67,
+ "maj": "2026-12-14T08:58:01+00:00",
+ "jours_couverts": 54,
+ "total": 71,
+ "liens_non_resolus": 71,
  "jours": [
+  {
+   "date": "2026-12-14",
+   "items": [],
+   "collecte": "2026-12-14T08:58:01+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "uf90271e2",
+     "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Bien Public",
+     "published": "2026-12-13",
+     "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "u3afd5758",
+     "title": "📸 En images. Montbard : l’art au service de l’inclusion au collège Pasteur",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHU2bG1vOC1uOXZUcEQ2WGNIVnpuU2tXWFo1OVdCdE5uaWF4LU4xeTZjTWM0ZFpkcllCd2hzREotaDBaSFVLTUo2QVFWR0RmZU9IS3BXU0RMMm8tMHVrS3dRbFFDTlo2VEhsakl2RjQ0aTctWngtMGFiSVBBT2xrTEc3NDhmV0M1Q3NqR3RWME9hdmE0R1JCVWJQMHZYa3N5dzRPXzY2SEQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Bien Public",
+     "published": "2026-12-12",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u881f2bc9",
+     "title": "Uzerche : le documentaire \"Le premier jour du reste de notre vie\" donne la parole aux cérébro-lésés",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaU1TZFBaY2FPLXdEbmFvVWpWSHJoZHRwckpGRFhrUURtdWU2QWlZekFZV29UaUtxUlM4Rl8xdWR0SER1Y2JEYi1rcWNHQlZ3ZmhVMGZhaDlGSHUwNUFEclQ5c0ZuMkVaeVZRYUhoX2tVbnJVYndGOFVXZmtBZEphOVpjV0I1OUtmNUpqc3NzWDNfb3k4NHJmUldYWHdRMVJOaWs2REw4WmZxdlcwRTBwR0lubnBNSU55S2RLOTdPd1BuNXA5ZEprZXBEak9JelhhNlZfejdVSjVaVnZlaENlWi1mRFFjb2Vu?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "La Montagne",
+     "published": "2026-12-12",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "ueb7ea46d",
+     "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "L'Alsace",
+     "published": "2026-12-12",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "items": [
