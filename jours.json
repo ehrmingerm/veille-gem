@@ -1,13 +1,38 @@
 {
- "maj": "2026-12-14T08:58:01+00:00",
+ "maj": "2026-12-14T18:58:29+00:00",
  "jours_couverts": 54,
- "total": 71,
- "liens_non_resolus": 71,
+ "total": 73,
+ "liens_non_resolus": 73,
  "jours": [
   {
    "date": "2026-12-14",
-   "items": [],
-   "collecte": "2026-12-14T08:58:01+00:00",
+   "items": [
+    {
+     "id": "u60143426",
+     "title": "La CPAM de Haute-Vienne soutient dix projets menés par neuf associations haut-viennoises, dont trois coups de cœur",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSzZyakZoSy1vRVFvZm9GU0MtQThtT3VfaFo3Ti1IVDNBaWMtVjJ1WUR3a0EtMUY2R25sZEtueUNmUGRmYlQyN0dFOHFPTXFJX0NWVGZuNmJTblBOSmJnTVNtNE05cTVMd2hzV1FkQVRaYUNiM3liR3BybjdROG01cDJ3cy1POEVMM3cxQjhaVEFiZ1p0NzRueVFjZTRqRTBGWHZiSGQ2S1lVLTdjT0pLbllDcEhOUkt4YjFRUS1ZaVdCWklublhOdHJBNmZuS0pyR1Q3R1kyMWVMX01BdTR4emRKcHpaSnhjeU1FbENocWRyekgtU3NMUkhhX190Y3ZPRy1z?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Populaire du Centre",
+     "published": "2026-12-14",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "ue7cb5cd3",
+     "title": "SALVAGNAC. Le GEM autisme du Tarn au marché de Noël",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeVhoclkxQlA2WER2di1URkYteExYMEtOcjdoVjJiZ1M2VjN6N2FRLXcxM1FsWTR1Mk9TNGxueGdRblZNQ01BSVRkSFA2M2VMTkxiSVRrelVuaVVENXZRVU1laVRlS2ZwN19LeDM5UzQxMm5UNUlUOUF5ZXc4blJSMXcxYUU4ZDRNODNneDNHbnZndzJQRldual93?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "letarnlibre.com",
+     "published": "2026-12-14",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-14T18:58:29+00:00",
    "flux": [
     {
      "cle": "terme-exact",
@@ -22,7 +47,7 @@
     {
      "cle": "sigle-qualifie",
      "etat": "ok",
-     "retenus": 6
+     "retenus": 7
     },
     {
      "cle": "federation",
