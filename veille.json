@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-14T18:58:29+00:00",
+ "genere": "2026-12-15T14:57:21+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 11,
-   "retenus": 11,
+   "bruts": 10,
+   "retenus": 10,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-14"
@@ -155,7 +155,7 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
    "source": "L'Indépendant",
    "published": "2026-12-06",
-   "feed": "sigle-qualifie"
+   "feed": "terme-exact"
   },
   {
    "id": "uc00cab18",
@@ -166,12 +166,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ube341849",
-   "title": "Les adhérents du Gem Arrimage ont fait de la radio et parlé d’eux à Coutances : « L’empathie fait du bien, on sort ragaillardis",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONFdETjBTakJnWjlQTXM5b2g5Vk0wWFhPcXIwYlRJRmd1dlUwUUZYTkU4RUd1LXR1WUxDQ2VfVFRfZTI1ei13LUhPQk9WNHFHOFp1REFKb0JEcEs0ZG5nVUZpbjZJaDhqLVBYSnRYVGszak1jekVIZW85V1pSRWs3anF6T1lYcWpuYllyeTNKSGdmSF9GUi0tR3BRV2tIOHBVWW1TT3drN2xabmpGZm5aazBYZFZhWlVra0xDSUZvbDhTMGpzQkJHeFl3LUtVQnZHdDR0bzAwYklaMHpKblR3S2pjeTh3ZTI5OTV0RWZLUlRyMVFKZFdyM09MeEtzNVZSSzFIcVNEZjdSQ3gwTWxqYl9adDE?oc=5",
-   "source": "maville.com",
-   "published": "2026-12-01",
-   "feed": "terme-exact"
+   "id": "u531cbdf1",
+   "title": "Thonon-les-Bains. Trois services en charge de la santé mentale regroupés au Ténéré",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVU0MmtVNVBYN3NNbHR5S0NuNExxQ3d6OTVvU2xhMmVzUkJLT3ZDR01kR2l0Uk5FQVpDMnVaa3k0N1JsNnZSdXhqRU5VemVYSDIyRXptajBrUDhRa21zWWt2V01vZlZOaE5lYmE1VjR6aHdsWVJaeDd4THVGZDFiX2h0aENPUktyUVVxc1ppZGkwYnZtUHhuT0hPVWZOUUVadzdKN1hQMHk0emhT?oc=5",
+   "source": "Le Dauphiné Libéré",
+   "published": "2026-12-02",
+   "feed": "sigle-qualifie"
   }
  ]
 }

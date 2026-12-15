@@ -1,9 +1,36 @@
 {
- "maj": "2026-12-14T18:58:29+00:00",
- "jours_couverts": 54,
- "total": 73,
- "liens_non_resolus": 73,
+ "maj": "2026-12-15T14:57:21+00:00",
+ "jours_couverts": 55,
+ "total": 74,
+ "liens_non_resolus": 74,
  "jours": [
+  {
+   "date": "2026-12-15",
+   "items": [],
+   "collecte": "2026-12-15T14:57:21+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "items": [
@@ -473,6 +500,18 @@
      "source": "ECO Savoie Mont Blanc",
      "published": "2026-12-02",
      "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u531cbdf1",
+     "title": "Thonon-les-Bains. Trois services en charge de la santé mentale regroupés au Ténéré",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVU0MmtVNVBYN3NNbHR5S0NuNExxQ3d6OTVvU2xhMmVzUkJLT3ZDR01kR2l0Uk5FQVpDMnVaa3k0N1JsNnZSdXhqRU5VemVYSDIyRXptajBrUDhRa21zWWt2V01vZlZOaE5lYmE1VjR6aHdsWVJaeDd4THVGZDFiX2h0aENPUktyUVVxc1ppZGkwYnZtUHhuT0hPVWZOUUVadzdKN1hQMHk0emhT?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Dauphiné Libéré",
+     "published": "2026-12-02",
+     "feed": "sigle-qualifie",
      "summary": "",
      "statut": ""
     }
