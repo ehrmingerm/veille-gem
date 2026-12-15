@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-15T14:57:21+00:00",
+ "genere": "2026-12-15T22:55:17+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 10,
-   "retenus": 10,
+   "bruts": 11,
+   "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-14"
@@ -131,7 +131,7 @@
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObm9UYzJEaU0tbTF5bTBkdWNmNC1MSFFRT1VFdVB5aFVmajZ2bGZ1RWJBT2V2UmQ5VGlveFVKVFJadGliYVRNUkdOY0U2Uk9odFpHa2ktUi11TWxWRU9OX0tEVDk2aFFOUTUwVW9FeDBsZFY0aERUbkEzUlo3NTEtbzNBem9QckZELXFnbEdfaWV3N0MtMi15ejh5WnFXTDBMNDdPTnlpaTU5ODBEMlI3NEFJVkF4VFVPeGc3V3pZVWtDaHBoS0EtZHkwVDJSM2RkY0J4OFV0aE1fVmtGWC1GOWxESUJnNGNEQVZuYnlrUXdNUkYwTS1CNjZaakZGZUNuSzRzOExhdDU?oc=5",
    "source": "ici.fr",
    "published": "2026-12-08",
-   "feed": "sigle-qualifie"
+   "feed": "terme-exact"
   },
   {
    "id": "u65fa5824",
