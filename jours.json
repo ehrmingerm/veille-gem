@@ -1,13 +1,26 @@
 {
- "maj": "2026-12-16T09:10:29+00:00",
+ "maj": "2026-12-16T14:12:31+00:00",
  "jours_couverts": 56,
- "total": 76,
- "liens_non_resolus": 76,
+ "total": 77,
+ "liens_non_resolus": 77,
  "jours": [
   {
    "date": "2026-12-16",
-   "items": [],
-   "collecte": "2026-12-16T09:10:29+00:00",
+   "items": [
+    {
+     "id": "ufd1b8856",
+     "title": "A Narbonne, le Dakilla Squad réalise un début de saison en fanfare tout en poursuivant ses actions sociales et d'inclusion",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2F6RWdMak80M1ptUy1VWF9Lb0F2eUJKcFJSZms4M1B6TXJCQjVacVdlbnBfOUN6cVV6dEU5dE9vM3o3X05pSjlLS1kwSWRPWUdTMXFzbnZfQzNUZmlqaDlRODlKanFUeE55N1ZqV2hublpKaFpoenl5RjZLRmZFTTlZaEczbFFzYTgzRWFOQWd4dGhMSGNQNmRtVzIwbWZtRFFUVURIaVVmQXhPQmdHZE5TMkdvQTBsckRWS1hIR1Q0akdCSVVyNWxBQnd4aFFTWGZ1czBfZnNOU3Y0dThLOVZ0cmpYOHl0clgwak9LU1dBRk85NnFLZVZ4cDJGNUkyTWc?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "L'Indépendant",
+     "published": "2026-12-16",
+     "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-16T14:12:31+00:00",
    "flux": [
     {
      "cle": "terme-exact",
@@ -17,7 +30,7 @@
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 0
+     "retenus": 2
     },
     {
      "cle": "sigle-qualifie",

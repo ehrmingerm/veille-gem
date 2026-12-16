@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T09:10:29+00:00",
+ "genere": "2026-12-16T14:12:31+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,11 +16,11 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 0,
-   "retenus": 0,
+   "bruts": 2,
+   "retenus": 2,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": ""
+   "plus_recent": "2026-12-16"
   },
   {
    "cle": "sigle-qualifie",
@@ -43,8 +43,16 @@
    "plus_recent": ""
   }
  ],
- "total": 14,
+ "total": 16,
  "items": [
+  {
+   "id": "ufd1b8856",
+   "title": "A Narbonne, le Dakilla Squad réalise un début de saison en fanfare tout en poursuivant ses actions sociales et d'inclusion",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2F6RWdMak80M1ptUy1VWF9Lb0F2eUJKcFJSZms4M1B6TXJCQjVacVdlbnBfOUN6cVV6dEU5dE9vM3o3X05pSjlLS1kwSWRPWUdTMXFzbnZfQzNUZmlqaDlRODlKanFUeE55N1ZqV2hublpKaFpoenl5RjZLRmZFTTlZaEczbFFzYTgzRWFOQWd4dGhMSGNQNmRtVzIwbWZtRFFUVURIaVVmQXhPQmdHZE5TMkdvQTBsckRWS1hIR1Q0akdCSVVyNWxBQnd4aFFTWGZ1czBfZnNOU3Y0dThLOVZ0cmpYOHl0clgwak9LU1dBRk85NnFLZVZ4cDJGNUkyTWc?oc=5",
+   "source": "L'Indépendant",
+   "published": "2026-12-16",
+   "feed": "terme-exact-pluriel"
+  },
   {
    "id": "ub812e4a8",
    "title": "La santé mentale en partage - Pyrénées-Orientales - Prades",
@@ -84,6 +92,14 @@
    "source": "Le Bien Public",
    "published": "2026-12-12",
    "feed": "terme-exact"
+  },
+  {
+   "id": "u881f2bc9",
+   "title": "Uzerche : le documentaire \"Le premier jour du reste de notre vie\" donne la parole aux cérébro-lésés",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaU1TZFBaY2FPLXdEbmFvVWpWSHJoZHRwckpGRFhrUURtdWU2QWlZekFZV29UaUtxUlM4Rl8xdWR0SER1Y2JEYi1rcWNHQlZ3ZmhVMGZhaDlGSHUwNUFEclQ5c0ZuMkVaeVZRYUhoX2tVbnJVYndGOFVXZmtBZEphOVpjV0I1OUtmNUpqc3NzWDNfb3k4NHJmUldYWHdRMVJOaWs2REw4WmZxdlcwRTBwR0lubnBNSU55S2RLOTdPd1BuNXA5ZEprZXBEak9JelhhNlZfejdVSjVaVnZlaENlWi1mRFFjb2Vu?oc=5",
+   "source": "La Montagne",
+   "published": "2026-12-12",
+   "feed": "terme-exact-pluriel"
   },
   {
    "id": "uf4f181d1",
