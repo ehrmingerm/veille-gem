@@ -1,12 +1,52 @@
 {
- "maj": "2026-12-15T22:55:17+00:00",
- "jours_couverts": 55,
- "total": 74,
- "liens_non_resolus": 74,
+ "maj": "2026-12-16T09:10:29+00:00",
+ "jours_couverts": 56,
+ "total": 76,
+ "liens_non_resolus": 76,
  "jours": [
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "items": [],
+   "collecte": "2026-12-16T09:10:29+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "id": "ub812e4a8",
+     "title": "La santé mentale en partage - Pyrénées-Orientales - Prades",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQy1JX2NrNmt2UEQ4R1BWcmFzRFpBVWtmcElvV3A5d0lwN2w4U3BFdlU0RkV4R19PNFBWZVlXNndSREdxUjVSRldxUV9FTU5vWGxxOVJOUS1pWGh3M2tVa2tFWXhPVGNKLTgwVnlVRDlRNjZjV0pjYXNVd2h4YS1tUXhiclZEWm9zbVNOS0VRMmU4enZKTl9mWA?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "www.lepetitjournal.net",
+     "published": "2026-12-15",
+     "feed": "sigle-qualifie",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-15T22:55:17+00:00",
    "flux": [
     {
@@ -284,6 +324,18 @@
      "source": "Handicap.fr",
      "published": "2026-12-08",
      "feed": "terme-exact-pluriel",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "uad3fd79d",
+     "title": "Solidarité. L'association Du Bessin au Népal, engagée depuis 2012, va bientôt fêter ses quinze ans",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdE03bXV4dzVpS0NfTnU5cGxkYWV5NTNJUTFrdjV5TmoxVVBoaV8yYUNpLUcwZW9BYUJhWlJqdDZ1S2E4Zy1aNHA5VTRHZHJRV2kyc1JLeTRES1h1ZUpzMVhpV2JwZndNcTVzTnpFcXk1RzdVTTY2aS1oa05NTE1xUGQ5Vl8xVWg0eFdWWXN2MGNmZHVDRFFUQ3Ftb1RpOXJkazdVeEVRZGVXUkpRNEJUQUNfVHFQNDh0VzBaMk1GOXY0UTFZcnFUa2xSVVY1Z0dpWFVscnhkdS1wUQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lamanchelibre.fr",
+     "published": "2026-12-08",
+     "feed": "terme-exact",
      "summary": "",
      "statut": ""
     }

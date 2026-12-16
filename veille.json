@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-15T22:55:17+00:00",
+ "genere": "2026-12-16T09:10:29+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,11 +16,11 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 0,
+   "retenus": 0,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-12"
+   "plus_recent": ""
   },
   {
    "cle": "sigle-qualifie",
@@ -30,7 +30,7 @@
    "retenus": 7,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-14"
+   "plus_recent": "2026-12-15"
   },
   {
    "cle": "federation",
@@ -43,8 +43,16 @@
    "plus_recent": ""
   }
  ],
- "total": 16,
+ "total": 14,
  "items": [
+  {
+   "id": "ub812e4a8",
+   "title": "La santé mentale en partage - Pyrénées-Orientales - Prades",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQy1JX2NrNmt2UEQ4R1BWcmFzRFpBVWtmcElvV3A5d0lwN2w4U3BFdlU0RkV4R19PNFBWZVlXNndSREdxUjVSRldxUV9FTU5vWGxxOVJOUS1pWGh3M2tVa2tFWXhPVGNKLTgwVnlVRDlRNjZjV0pjYXNVd2h4YS1tUXhiclZEWm9zbVNOS0VRMmU4enZKTl9mWA?oc=5",
+   "source": "www.lepetitjournal.net",
+   "published": "2026-12-15",
+   "feed": "sigle-qualifie"
+  },
   {
    "id": "u60143426",
    "title": "La CPAM de Haute-Vienne soutient dix projets menés par neuf associations haut-viennoises, dont trois coups de cœur",
@@ -74,22 +82,6 @@
    "title": "📸 En images. Montbard : l’art au service de l’inclusion au collège Pasteur",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHU2bG1vOC1uOXZUcEQ2WGNIVnpuU2tXWFo1OVdCdE5uaWF4LU4xeTZjTWM0ZFpkcllCd2hzREotaDBaSFVLTUo2QVFWR0RmZU9IS3BXU0RMMm8tMHVrS3dRbFFDTlo2VEhsakl2RjQ0aTctWngtMGFiSVBBT2xrTEc3NDhmV0M1Q3NqR3RWME9hdmE0R1JCVWJQMHZYa3N5dzRPXzY2SEQ?oc=5",
    "source": "Le Bien Public",
-   "published": "2026-12-12",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u881f2bc9",
-   "title": "Uzerche : le documentaire \"Le premier jour du reste de notre vie\" donne la parole aux cérébro-lésés",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaU1TZFBaY2FPLXdEbmFvVWpWSHJoZHRwckpGRFhrUURtdWU2QWlZekFZV29UaUtxUlM4Rl8xdWR0SER1Y2JEYi1rcWNHQlZ3ZmhVMGZhaDlGSHUwNUFEclQ5c0ZuMkVaeVZRYUhoX2tVbnJVYndGOFVXZmtBZEphOVpjV0I1OUtmNUpqc3NzWDNfb3k4NHJmUldYWHdRMVJOaWs2REw4WmZxdlcwRTBwR0lubnBNSU55S2RLOTdPd1BuNXA5ZEprZXBEak9JelhhNlZfejdVSjVaVnZlaENlWi1mRFFjb2Vu?oc=5",
-   "source": "La Montagne",
-   "published": "2026-12-12",
-   "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "ueb7ea46d",
-   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
-   "source": "L'Alsace",
    "published": "2026-12-12",
    "feed": "terme-exact"
   },
@@ -126,20 +118,20 @@
    "feed": "sigle-qualifie"
   },
   {
+   "id": "uad3fd79d",
+   "title": "Solidarité. L'association Du Bessin au Népal, engagée depuis 2012, va bientôt fêter ses quinze ans",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdE03bXV4dzVpS0NfTnU5cGxkYWV5NTNJUTFrdjV5TmoxVVBoaV8yYUNpLUcwZW9BYUJhWlJqdDZ1S2E4Zy1aNHA5VTRHZHJRV2kyc1JLeTRES1h1ZUpzMVhpV2JwZndNcTVzTnpFcXk1RzdVTTY2aS1oa05NTE1xUGQ5Vl8xVWg0eFdWWXN2MGNmZHVDRFFUQ3Ftb1RpOXJkazdVeEVRZGVXUkpRNEJUQUNfVHFQNDh0VzBaMk1GOXY0UTFZcnFUa2xSVVY1Z0dpWFVscnhkdS1wUQ?oc=5",
+   "source": "lamanchelibre.fr",
+   "published": "2026-12-08",
+   "feed": "terme-exact"
+  },
+  {
    "id": "ua8c44cb8",
    "title": "GEM L’Étincelle de Molsheim : quand l’expérience des troubles psychiques devient une force pour aider les autres",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObm9UYzJEaU0tbTF5bTBkdWNmNC1MSFFRT1VFdVB5aFVmajZ2bGZ1RWJBT2V2UmQ5VGlveFVKVFJadGliYVRNUkdOY0U2Uk9odFpHa2ktUi11TWxWRU9OX0tEVDk2aFFOUTUwVW9FeDBsZFY0aERUbkEzUlo3NTEtbzNBem9QckZELXFnbEdfaWV3N0MtMi15ejh5WnFXTDBMNDdPTnlpaTU5ODBEMlI3NEFJVkF4VFVPeGc3V3pZVWtDaHBoS0EtZHkwVDJSM2RkY0J4OFV0aE1fVmtGWC1GOWxESUJnNGNEQVZuYnlrUXdNUkYwTS1CNjZaakZGZUNuSzRzOExhdDU?oc=5",
    "source": "ici.fr",
    "published": "2026-12-08",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u65fa5824",
-   "title": "Après une opération, comment organiser le retour à domicile",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkg5VXZCZlotX0c1bDFhc1RZeDZSQVl3c2RjT3p3Y0l6a0Zqay0xRUVYNXdPUmttNlNGMXhOWGJHa3RkTmhPUlRYaHRGZlg2X3EyVE03X0NZTDU1ZjVudkhBZGI3ZDNKQlBIRVlpd3NZdE9qakV1alpnQlRNbE4wamhHOVZkRUdUaVRiLXo4WEE5elhUZDBBYTZuem9SeVFuV0VmMGJ3?oc=5",
-   "source": "Handicap.fr",
-   "published": "2026-12-08",
-   "feed": "terme-exact-pluriel"
   },
   {
    "id": "u5bb11250",
@@ -164,14 +156,6 @@
    "source": "martinique.franceantilles.fr",
    "published": "2026-12-04",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u531cbdf1",
-   "title": "Thonon-les-Bains. Trois services en charge de la santé mentale regroupés au Ténéré",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVU0MmtVNVBYN3NNbHR5S0NuNExxQ3d6OTVvU2xhMmVzUkJLT3ZDR01kR2l0Uk5FQVpDMnVaa3k0N1JsNnZSdXhqRU5VemVYSDIyRXptajBrUDhRa21zWWt2V01vZlZOaE5lYmE1VjR6aHdsWVJaeDd4THVGZDFiX2h0aENPUktyUVVxc1ppZGkwYnZtUHhuT0hPVWZOUUVadzdKN1hQMHk0emhT?oc=5",
-   "source": "Le Dauphiné Libéré",
-   "published": "2026-12-02",
-   "feed": "sigle-qualifie"
   }
  ]
 }
