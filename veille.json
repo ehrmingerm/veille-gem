@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T14:12:31+00:00",
+ "genere": "2026-12-17T01:23:05+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 16,
+ "total": 17,
  "items": [
   {
    "id": "ufd1b8856",
@@ -84,6 +84,14 @@
    "source": "Le Bien Public",
    "published": "2026-12-13",
    "feed": "sigle-qualifie"
+  },
+  {
+   "id": "ueb7ea46d",
+   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
+   "source": "L'Alsace",
+   "published": "2026-12-12",
+   "feed": "terme-exact"
   },
   {
    "id": "u3afd5758",
@@ -163,7 +171,7 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
    "source": "L'Indépendant",
    "published": "2026-12-06",
-   "feed": "terme-exact"
+   "feed": "sigle-qualifie"
   },
   {
    "id": "uc00cab18",
