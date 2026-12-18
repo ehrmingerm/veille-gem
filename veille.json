@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T23:32:54+00:00",
+ "genere": "2026-12-18T09:26:21+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 3,
+   "retenus": 3,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-16"
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 7,
-   "retenus": 7,
+   "bruts": 6,
+   "retenus": 6,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-15"
@@ -78,12 +78,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "uf90271e2",
-   "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
-   "source": "Le Bien Public",
-   "published": "2026-12-13",
-   "feed": "sigle-qualifie"
+   "id": "ueb7ea46d",
+   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
+   "source": "L'Alsace",
+   "published": "2026-12-12",
+   "feed": "terme-exact"
   },
   {
    "id": "u3afd5758",
@@ -150,6 +150,14 @@
    "feed": "terme-exact"
   },
   {
+   "id": "u65fa5824",
+   "title": "Après une opération, comment organiser le retour à domicile",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkg5VXZCZlotX0c1bDFhc1RZeDZSQVl3c2RjT3p3Y0l6a0Zqay0xRUVYNXdPUmttNlNGMXhOWGJHa3RkTmhPUlRYaHRGZlg2X3EyVE03X0NZTDU1ZjVudkhBZGI3ZDNKQlBIRVlpd3NZdE9qakV1alpnQlRNbE4wamhHOVZkRUdUaVRiLXo4WEE5elhUZDBBYTZuem9SeVFuV0VmMGJ3?oc=5",
+   "source": "Handicap.fr",
+   "published": "2026-12-08",
+   "feed": "terme-exact-pluriel"
+  },
+  {
    "id": "u5bb11250",
    "title": "Solidarité et fierté pour le marché de Noël de l’Arche",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUs3TWEwcHRwRWpSaGFQcWs0MFNoa292WnNFY3VpcGVnMWNuRFNzN1RfYm5iRXozdUhpNnF1TTFLcXpwbXVNNnNQR2tFYmhhSHBhRkF3LVBla0Z5aWVCYklCc3RFU1JYaXVFS25uNUVKQTdrQjdpUnhHRHV4alQ2X2NfZThXTkItdVJEQ0Jaa3lRSHJtZG5fc1JfX1Bsc1JQcnlWcExR?oc=5",
@@ -164,14 +172,6 @@
    "source": "L'Indépendant",
    "published": "2026-12-06",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "uc00cab18",
-   "title": "À Fort-de-France, le transport solidaire roule contre l'isolement",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzN6aUVMRGdha0lzbDlqZ3BvQkpwNUVDVkdUOUhUR1p0MXpjbWZTLTlKOEcxYWhGV1F4OEc5ZDZLVURCTXhSbkI3NVFIVTlhZ01SMUdYWHpONlVVNUVfSGVqQ3ZBNGVPVnJWdE9pNURIY0d4LVViTlVqOUJxbVo2M29FZ2lXNHBoQ1ExZkxJQzVTY2J1LWdseVpsbU9hZUtRLUt5QmI1RmhLT0NMLU9QWmdzbWV2d3ZlbUZWcnVnS0d6a2Nsa2tIc3dCOFVYZw?oc=5",
-   "source": "martinique.franceantilles.fr",
-   "published": "2026-12-04",
-   "feed": "terme-exact"
   }
  ]
 }
