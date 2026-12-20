@@ -1,9 +1,53 @@
 {
- "maj": "2026-12-18T09:26:21+00:00",
- "jours_couverts": 58,
- "total": 77,
- "liens_non_resolus": 77,
+ "maj": "2026-12-20T23:24:04+00:00",
+ "jours_couverts": 60,
+ "total": 78,
+ "liens_non_resolus": 78,
  "jours": [
+  {
+   "date": "2026-12-20",
+   "items": [],
+   "collecte": "2026-12-20T23:24:04+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "uf87e369a",
+     "title": "Solidarité. Le Lions club de Bayeux offre des boîtes de Noël au foyer Jacques-Cornu",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYktyZTlLMnZ4dUtIZUxPdGhBVGFjZEpTd09vS3FRc3A5RTZwR0VKdEFIaXhYZDlaWjE2bUZXaUJyQUJTUXRKcXNWTDRSQzFlT0VyYzF1clVlN2NYTVZJdTJQRFAzNlM2cnAtNGkzNm9kWjFqRTVKVHNmVU9EN2xBVk1oeUNvdlIxNnBrQno5UTJjdnFsLVhPTjZaM2x1TndsQ1I4QkZVZUZCU0tTZHN3YmVrM0I0UVRMclpDRXF3cXk1bDQzNE5YaQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lamanchelibre.fr",
+     "published": "2026-12-19",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "items": [],

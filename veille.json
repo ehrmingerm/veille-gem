@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-18T09:26:21+00:00",
+ "genere": "2026-12-20T23:24:04+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,7 +10,7 @@
    "retenus": 10,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-14"
+   "plus_recent": "2026-12-19"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -46,6 +46,14 @@
  "total": 16,
  "items": [
   {
+   "id": "uf87e369a",
+   "title": "Solidarité. Le Lions club de Bayeux offre des boîtes de Noël au foyer Jacques-Cornu",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYktyZTlLMnZ4dUtIZUxPdGhBVGFjZEpTd09vS3FRc3A5RTZwR0VKdEFIaXhYZDlaWjE2bUZXaUJyQUJTUXRKcXNWTDRSQzFlT0VyYzF1clVlN2NYTVZJdTJQRFAzNlM2cnAtNGkzNm9kWjFqRTVKVHNmVU9EN2xBVk1oeUNvdlIxNnBrQno5UTJjdnFsLVhPTjZaM2x1TndsQ1I4QkZVZUZCU0tTZHN3YmVrM0I0UVRMclpDRXF3cXk1bDQzNE5YaQ?oc=5",
+   "source": "lamanchelibre.fr",
+   "published": "2026-12-19",
+   "feed": "terme-exact"
+  },
+  {
    "id": "ufd1b8856",
    "title": "A Narbonne, le Dakilla Squad réalise un début de saison en fanfare tout en poursuivant ses actions sociales et d'inclusion",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2F6RWdMak80M1ptUy1VWF9Lb0F2eUJKcFJSZms4M1B6TXJCQjVacVdlbnBfOUN6cVV6dEU5dE9vM3o3X05pSjlLS1kwSWRPWUdTMXFzbnZfQzNUZmlqaDlRODlKanFUeE55N1ZqV2hublpKaFpoenl5RjZLRmZFTTlZaEczbFFzYTgzRWFOQWd4dGhMSGNQNmRtVzIwbWZtRFFUVURIaVVmQXhPQmdHZE5TMkdvQTBsckRWS1hIR1Q0akdCSVVyNWxBQnd4aFFTWGZ1czBfZnNOU3Y0dThLOVZ0cmpYOHl0clgwak9LU1dBRk85NnFLZVZ4cDJGNUkyTWc?oc=5",
@@ -76,6 +84,14 @@
    "source": "letarnlibre.com",
    "published": "2026-12-14",
    "feed": "terme-exact"
+  },
+  {
+   "id": "uf90271e2",
+   "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
+   "source": "Le Bien Public",
+   "published": "2026-12-13",
+   "feed": "sigle-qualifie"
   },
   {
    "id": "ueb7ea46d",
@@ -156,22 +172,6 @@
    "source": "Handicap.fr",
    "published": "2026-12-08",
    "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "u5bb11250",
-   "title": "Solidarité et fierté pour le marché de Noël de l’Arche",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUs3TWEwcHRwRWpSaGFQcWs0MFNoa292WnNFY3VpcGVnMWNuRFNzN1RfYm5iRXozdUhpNnF1TTFLcXpwbXVNNnNQR2tFYmhhSHBhRkF3LVBla0Z5aWVCYklCc3RFU1JYaXVFS25uNUVKQTdrQjdpUnhHRHV4alQ2X2NfZThXTkItdVJEQ0Jaa3lRSHJtZG5fc1JfX1Bsc1JQcnlWcExR?oc=5",
-   "source": "www.lamarseillaise.fr",
-   "published": "2026-12-06",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u2d4766f1",
-   "title": "\"La bonne santé mentale\" pour tous à Prades",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTdzV3pTME1LcF9nXzdENzBZeEdmTUhOWlVCNEJVd2JqUkRqa2NPZDUxNEp6dnFoT2wtVVZvMWdSekNaRzUtVjVFbm1ac2J0WVNTd2tuWklUTDlZcktyd1pjdzFnZmcxc1M1ejh6QkluUXJETWZQRTdGN0lXV3pPYXJReWg4M0pwN3oyaGdmVElvNENFUkNqVQ?oc=5",
-   "source": "L'Indépendant",
-   "published": "2026-12-06",
-   "feed": "sigle-qualifie"
   }
  ]
 }
