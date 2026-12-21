@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-20T23:24:04+00:00",
+ "genere": "2026-12-21T10:23:41+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 6,
-   "retenus": 6,
+   "bruts": 5,
+   "retenus": 5,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-15"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 16,
+ "total": 15,
  "items": [
   {
    "id": "uf87e369a",
@@ -140,14 +140,6 @@
    "source": "lanouvellerepublique.fr",
    "published": "2026-12-10",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u7a72ce97",
-   "title": "Santé mentale > Ciné débat > jeudi 10 décembre",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
-   "source": "Ville de Nogent-sur-Marne",
-   "published": "2026-12-09",
-   "feed": "sigle-qualifie"
   },
   {
    "id": "uad3fd79d",
