@@ -1,13 +1,26 @@
 {
- "maj": "2026-12-22T02:03:26+00:00",
+ "maj": "2026-12-22T10:01:49+00:00",
  "jours_couverts": 62,
- "total": 80,
- "liens_non_resolus": 80,
+ "total": 81,
+ "liens_non_resolus": 81,
  "jours": [
   {
    "date": "2026-12-22",
-   "items": [],
-   "collecte": "2026-12-22T02:03:26+00:00",
+   "items": [
+    {
+     "id": "ubffb642d",
+     "title": "À Saint-Lô, un coup de pouce de 9 000 € pour le Groupe d’entraide mutuelle Les Manchots troubles du spectre autistique avec le Rotary club",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRjB4YmRnQzBYT25aZVc5R0tmQW1lNVBTN3R4YzIyTDRhSE05aTZTR281MjFYTXZWemlIV2dUWHhZeGkySTNLRkZDTkxpVXcxMlNLdkYyZG1ub1VFaWIzeVJ0NV9aekZHWGFDZnc4R1BmdG1QMXRYcVM5Sjd0TkF1VTZZcldNZFpUQzU0TjZGdnlWMm0tTXpkVnhmTWwtREQ4dTFYMEZJckFRTWpyQ0dKQWQ1OFB0a2VEaThjbTdvRzZoRTlsQ3R6bTRwbUFsbEswb0R6VkR1UFdiS3BUZ2ZFVTM0cXFUdXdHdGxLYzV1R2Fkcy0tMTBSMHRPd29MLVRQbXZUTG05NWVDZzdIcDdzTWhnbGszSnc5eXNJZm5NRWRhLWx5QWcxTl93MHdvX0ViaUp4cVFreXZnaXdXSmFZMUstMktfZWNXdnBiNDJMMA?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ouest-France",
+     "published": "2026-12-22",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-22T10:01:49+00:00",
    "flux": [
     {
      "cle": "terme-exact",
@@ -22,7 +35,7 @@
     {
      "cle": "sigle-qualifie",
      "etat": "ok",
-     "retenus": 6
+     "retenus": 3
     },
     {
      "cle": "federation",
