@@ -1,33 +1,33 @@
 {
- "genere": "2026-12-21T10:23:41+00:00",
+ "genere": "2026-12-22T02:03:26+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 10,
-   "retenus": 10,
+   "bruts": 9,
+   "retenus": 9,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-19"
+   "plus_recent": "2026-12-21"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 3,
-   "retenus": 3,
+   "bruts": 4,
+   "retenus": 4,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-16"
+   "plus_recent": "2026-12-20"
   },
   {
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 5,
-   "retenus": 5,
+   "bruts": 6,
+   "retenus": 6,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-15"
@@ -45,6 +45,22 @@
  ],
  "total": 15,
  "items": [
+  {
+   "id": "u1b028ae",
+   "title": "À Dinan, pour ne pas passer Noël seuls, ils réveillonneront ensemble",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FtdWVfNHkwLW9WS0Z6SllsMXRyb2hDRmhaMVh3eEpkZjNQWlRDMnZ5TlQxeWlBQ3hRZEdleHJlTGw5ZVdfRFQ1cnpidDU4M0VSOEFFUkFOUGtXclp0ZWhwWElOdFdoUldQV2h4eUFrSXhsWDZZQzlXT014SzhYakZlX0lMRGM0cy1SWEpHb1k1anE3aGJERmo5YlhpeVRsUGNVc0luVXpreW9WbVp3UzZhak84OFI0TXdONVRjUkJjUDBmaXFJQkxud0Y?oc=5",
+   "source": "Le Télégramme",
+   "published": "2026-12-21",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "ue15d0e5a",
+   "title": "Sandra, adhérente devenue secrétaire d’un Groupe d’entraide mutuelle : « Ici j’ai ma place »",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGdvVU51NHBETElTVGtieEtQMjhpZjl4blBFSzhyR3hsRmdYc0xqTkJoNklHZHkwNVgxOTRCbVNkT1N1NkhOWlZ4RFd2VFpsaFlZMWNxbDh0S016YkF1Y1NRN0NOMU1Zc0NYNms0M3FIV0ZYRDhDc2F0Ri12YUstWlRZT3RyTWJzOUJkd3RoM2RaeFVDNUJPNGkyNWtpSGFKODFCX2tkRElfWUdKSEVJbTFHSE5JbVYyZF9CUHpYbUM2YXM?oc=5",
+   "source": "L'Alsace",
+   "published": "2026-12-20",
+   "feed": "terme-exact"
+  },
   {
    "id": "uf87e369a",
    "title": "Solidarité. Le Lions club de Bayeux offre des boîtes de Noël au foyer Jacques-Cornu",
@@ -78,28 +94,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ue7cb5cd3",
-   "title": "SALVAGNAC. Le GEM autisme du Tarn au marché de Noël",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeVhoclkxQlA2WER2di1URkYteExYMEtOcjdoVjJiZ1M2VjN6N2FRLXcxM1FsWTR1Mk9TNGxueGdRblZNQ01BSVRkSFA2M2VMTkxiSVRrelVuaVVENXZRVU1laVRlS2ZwN19LeDM5UzQxMm5UNUlUOUF5ZXc4blJSMXcxYUU4ZDRNODNneDNHbnZndzJQRldual93?oc=5",
-   "source": "letarnlibre.com",
-   "published": "2026-12-14",
-   "feed": "terme-exact"
-  },
-  {
    "id": "uf90271e2",
    "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
    "source": "Le Bien Public",
    "published": "2026-12-13",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "ueb7ea46d",
-   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
-   "source": "L'Alsace",
-   "published": "2026-12-12",
-   "feed": "terme-exact"
   },
   {
    "id": "u3afd5758",
@@ -142,12 +142,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "uad3fd79d",
-   "title": "Solidarité. L'association Du Bessin au Népal, engagée depuis 2012, va bientôt fêter ses quinze ans",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdE03bXV4dzVpS0NfTnU5cGxkYWV5NTNJUTFrdjV5TmoxVVBoaV8yYUNpLUcwZW9BYUJhWlJqdDZ1S2E4Zy1aNHA5VTRHZHJRV2kyc1JLeTRES1h1ZUpzMVhpV2JwZndNcTVzTnpFcXk1RzdVTTY2aS1oa05NTE1xUGQ5Vl8xVWg0eFdWWXN2MGNmZHVDRFFUQ3Ftb1RpOXJkazdVeEVRZGVXUkpRNEJUQUNfVHFQNDh0VzBaMk1GOXY0UTFZcnFUa2xSVVY1Z0dpWFVscnhkdS1wUQ?oc=5",
-   "source": "lamanchelibre.fr",
-   "published": "2026-12-08",
-   "feed": "terme-exact"
+   "id": "u7a72ce97",
+   "title": "Santé mentale > Ciné débat > jeudi 10 décembre",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
+   "source": "Ville de Nogent-sur-Marne",
+   "published": "2026-12-09",
+   "feed": "sigle-qualifie"
   },
   {
    "id": "ua8c44cb8",

@@ -1,12 +1,52 @@
 {
- "maj": "2026-12-21T10:23:41+00:00",
- "jours_couverts": 61,
- "total": 78,
- "liens_non_resolus": 78,
+ "maj": "2026-12-22T02:03:26+00:00",
+ "jours_couverts": 62,
+ "total": 80,
+ "liens_non_resolus": 80,
  "jours": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "items": [],
+   "collecte": "2026-12-22T02:03:26+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "u1b028ae",
+     "title": "À Dinan, pour ne pas passer Noël seuls, ils réveillonneront ensemble",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FtdWVfNHkwLW9WS0Z6SllsMXRyb2hDRmhaMVh3eEpkZjNQWlRDMnZ5TlQxeWlBQ3hRZEdleHJlTGw5ZVdfRFQ1cnpidDU4M0VSOEFFUkFOUGtXclp0ZWhwWElOdFdoUldQV2h4eUFrSXhsWDZZQzlXT014SzhYakZlX0lMRGM0cy1SWEpHb1k1anE3aGJERmo5YlhpeVRsUGNVc0luVXpreW9WbVp3UzZhak84OFI0TXdONVRjUkJjUDBmaXFJQkxud0Y?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Télégramme",
+     "published": "2026-12-21",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-21T10:23:41+00:00",
    "flux": [
     {
@@ -33,7 +73,20 @@
   },
   {
    "date": "2026-12-20",
-   "items": [],
+   "items": [
+    {
+     "id": "ue15d0e5a",
+     "title": "Sandra, adhérente devenue secrétaire d’un Groupe d’entraide mutuelle : « Ici j’ai ma place »",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGdvVU51NHBETElTVGtieEtQMjhpZjl4blBFSzhyR3hsRmdYc0xqTkJoNklHZHkwNVgxOTRCbVNkT1N1NkhOWlZ4RFd2VFpsaFlZMWNxbDh0S016YkF1Y1NRN0NOMU1Zc0NYNms0M3FIV0ZYRDhDc2F0Ri12YUstWlRZT3RyTWJzOUJkd3RoM2RaeFVDNUJPNGkyNWtpSGFKODFCX2tkRElfWUdKSEVJbTFHSE5JbVYyZF9CUHpYbUM2YXM?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "L'Alsace",
+     "published": "2026-12-20",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-20T23:24:04+00:00",
    "flux": [
     {
