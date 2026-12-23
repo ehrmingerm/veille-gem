@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-22T10:01:49+00:00",
+ "genere": "2026-12-23T00:22:40+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 9,
-   "retenus": 9,
+   "bruts": 8,
+   "retenus": 8,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-22"
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 3,
-   "retenus": 3,
+   "bruts": 2,
+   "retenus": 2,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-13"
@@ -43,22 +43,22 @@
    "plus_recent": ""
   }
  ],
- "total": 13,
+ "total": 10,
  "items": [
   {
-   "id": "ubffb642d",
-   "title": "À Saint-Lô, un coup de pouce de 9 000 € pour le Groupe d’entraide mutuelle Les Manchots troubles du spectre autistique avec le Rotary club",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNRjB4YmRnQzBYT25aZVc5R0tmQW1lNVBTN3R4YzIyTDRhSE05aTZTR281MjFYTXZWemlIV2dUWHhZeGkySTNLRkZDTkxpVXcxMlNLdkYyZG1ub1VFaWIzeVJ0NV9aekZHWGFDZnc4R1BmdG1QMXRYcVM5Sjd0TkF1VTZZcldNZFpUQzU0TjZGdnlWMm0tTXpkVnhmTWwtREQ4dTFYMEZJckFRTWpyQ0dKQWQ1OFB0a2VEaThjbTdvRzZoRTlsQ3R6bTRwbUFsbEswb0R6VkR1UFdiS3BUZ2ZFVTM0cXFUdXdHdGxLYzV1R2Fkcy0tMTBSMHRPd29MLVRQbXZUTG05NWVDZzdIcDdzTWhnbGszSnc5eXNJZm5NRWRhLWx5QWcxTl93MHdvX0ViaUp4cVFreXZnaXdXSmFZMUstMktfZWNXdnBiNDJMMA?oc=5",
+   "id": "uc00f9c09",
+   "title": "« Il y a toujours un besoin de rencontre » : au centre socioculturel à Châteaubriant, le repas partagé de Noël ne laisse personne de côté",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQNks4eTdMeTJ2MUhXSkVuV1lfRko2YWh4UVQ2dDVkOGpDZlJtakd1RXdDY1ota1ctOTdWM0JFZW0yNGRFdWlIcHBlbU95TjN1dTZxOHpfX0ZQYnFpMEhFYnQ1TGNFUXpDd3pDT2dVaE1FZnNrR3dhVW9VVVNIZnQ3Q25KZXN3RzdFd3V0amk0NjYxWm5uMXREd2Q3VFZMZTd2dDJ1QnNSY0dVNnRsNWdoRjFabHpzN2RtbkNXdm9UQkw3bEJKT0FSOHFjdl96M3NDemhXMlpjVkJmRmdtaXNXdUdVbWNjSGprdm1hZUYtQzE0eVdnUjNBbmxqRWFxTUNQN1NIcExGNUNhaUZmUklCNUw1a19vb1pOU29UdnQzR3d3R0NFMkJva0VHQzFQOVNVMktvTC1HekdtRnlTS25XYXNfQ0hLYldWUnQ1YVc5anl2LXc?oc=5",
    "source": "Ouest-France",
    "published": "2026-12-22",
    "feed": "terme-exact"
   },
   {
-   "id": "u1b028ae",
-   "title": "À Dinan, pour ne pas passer Noël seuls, ils réveillonneront ensemble",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FtdWVfNHkwLW9WS0Z6SllsMXRyb2hDRmhaMVh3eEpkZjNQWlRDMnZ5TlQxeWlBQ3hRZEdleHJlTGw5ZVdfRFQ1cnpidDU4M0VSOEFFUkFOUGtXclp0ZWhwWElOdFdoUldQV2h4eUFrSXhsWDZZQzlXT014SzhYakZlX0lMRGM0cy1SWEpHb1k1anE3aGJERmo5YlhpeVRsUGNVc0luVXpreW9WbVp3UzZhak84OFI0TXdONVRjUkJjUDBmaXFJQkxud0Y?oc=5",
-   "source": "Le Télégramme",
-   "published": "2026-12-21",
+   "id": "ufb52e2d",
+   "title": "À Saint-Lô, un coup de pouce de 9 000 € pour le Groupe d’entraide mutuelle Les Manchots troubles du spectre autistique avec le Rotary club",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVEptb1lDSU5DcU1tczZhendNanhpRUh5bnZURzFaZ0g5OG9Jd1pONFdiNVI0bUlYUFhQc0syNFZmNnNuUFNRd2gwUFEzTWxHN1Q4LWJZZXM5cW1nbldOZTJTc045emp1bHVVWXQ1djRfczRBMld6SnVYc08yZ3lOU2hUekc0aFpXT2lOR3p0Yy1IR1Z3RUw3Sm9PaFJjMUhqNXQxUTlIcDc1V2U1c2J1OWI5VF9VaTV6dlY1RTZ1V0R2OVlHWEpHM2FPY2ZyenFpZy14UjVqeV9iSlJnY21rYjZlNXJaRlhxWWxucktVdEJmbGpfR01CdnhBbkZhWmhTOHVBTkZjaDBuMG9NbGVRRmZHS0M3NEJHWTBva2pINWZPR21hQy1GVjdB?oc=5",
+   "source": "maville.com",
+   "published": "2026-12-22",
    "feed": "terme-exact"
   },
   {
@@ -70,11 +70,11 @@
    "feed": "terme-exact"
   },
   {
-   "id": "uf87e369a",
-   "title": "Solidarité. Le Lions club de Bayeux offre des boîtes de Noël au foyer Jacques-Cornu",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYktyZTlLMnZ4dUtIZUxPdGhBVGFjZEpTd09vS3FRc3A5RTZwR0VKdEFIaXhYZDlaWjE2bUZXaUJyQUJTUXRKcXNWTDRSQzFlT0VyYzF1clVlN2NYTVZJdTJQRFAzNlM2cnAtNGkzNm9kWjFqRTVKVHNmVU9EN2xBVk1oeUNvdlIxNnBrQno5UTJjdnFsLVhPTjZaM2x1TndsQ1I4QkZVZUZCU0tTZHN3YmVrM0I0UVRMclpDRXF3cXk1bDQzNE5YaQ?oc=5",
-   "source": "lamanchelibre.fr",
-   "published": "2026-12-19",
+   "id": "u1b028ae",
+   "title": "À Dinan, pour ne pas passer Noël seuls, ils réveillonneront ensemble",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FtdWVfNHkwLW9WS0Z6SllsMXRyb2hDRmhaMVh3eEpkZjNQWlRDMnZ5TlQxeWlBQ3hRZEdleHJlTGw5ZVdfRFQ1cnpidDU4M0VSOEFFUkFOUGtXclp0ZWhwWElOdFdoUldQV2h4eUFrSXhsWDZZQzlXT014SzhYakZlX0lMRGM0cy1SWEpHb1k1anE3aGJERmo5YlhpeVRsUGNVc0luVXpreW9WbVp3UzZhak84OFI0TXdONVRjUkJjUDBmaXFJQkxud0Y?oc=5",
+   "source": "Le Télégramme",
+   "published": "2026-12-21",
    "feed": "terme-exact"
   },
   {
@@ -92,22 +92,6 @@
    "source": "Le Bien Public",
    "published": "2026-12-13",
    "feed": "sigle-qualifie"
-  },
-  {
-   "id": "ueb7ea46d",
-   "title": "Mulhouse. Le premier marché de Noël du GEM la Navette dans ses nouveaux locaux avenue Auguste-Wicky",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHprbUozamE3QmRJTFlfTHY5X1pIQkxwZ2dtTEV4bm9xRDJPMmNXTWw1WFpraFBVMnJLN2FsbXo1MTZuSHJQbnpSbnNaSWVRdFpiVDUtVGs3Mkgya3RKVzJ6V3pGRHFOYm42N25wRlIwVktmalNfTFNRNEh1aXJXdThJUEwxREtfaXBXR1dZb0dQVUlxVi10VDE4VzBoYjRpeUF3ZXBkOGg2X3RXdTF4aFl5Wm42MmNFdllocUhtRmk2ZW5vTUZHem44VVJNVWNLSTcwOUtR?oc=5",
-   "source": "L'Alsace",
-   "published": "2026-12-12",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u3afd5758",
-   "title": "📸 En images. Montbard : l’art au service de l’inclusion au collège Pasteur",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHU2bG1vOC1uOXZUcEQ2WGNIVnpuU2tXWFo1OVdCdE5uaWF4LU4xeTZjTWM0ZFpkcllCd2hzREotaDBaSFVLTUo2QVFWR0RmZU9IS3BXU0RMMm8tMHVrS3dRbFFDTlo2VEhsakl2RjQ0aTctWngtMGFiSVBBT2xrTEc3NDhmV0M1Q3NqR3RWME9hdmE0R1JCVWJQMHZYa3N5dzRPXzY2SEQ?oc=5",
-   "source": "Le Bien Public",
-   "published": "2026-12-12",
-   "feed": "terme-exact"
   },
   {
    "id": "u881f2bc9",
@@ -140,14 +124,6 @@
    "source": "lanouvellerepublique.fr",
    "published": "2026-12-10",
    "feed": "terme-exact"
-  },
-  {
-   "id": "u7a72ce97",
-   "title": "Santé mentale > Ciné débat > jeudi 10 décembre",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdWZiR3Atbld3LTM2Z3ZCckpHMmkwU1k2NzBlLWJqQkVJa1FwS2IyMUlOSUJzUFQ2MV9jRVZFdUVVZVRVMFQ1Y25RR2hOZGZ3dFlNZ3NDWmZfeVdNdnNERWJ1a2lwYUZfcmc?oc=5",
-   "source": "Ville de Nogent-sur-Marne",
-   "published": "2026-12-09",
-   "feed": "sigle-qualifie"
   }
  ]
 }
