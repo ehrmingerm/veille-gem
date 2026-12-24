@@ -1,12 +1,52 @@
 {
- "maj": "2026-12-23T09:49:49+00:00",
- "jours_couverts": 63,
- "total": 82,
- "liens_non_resolus": 82,
+ "maj": "2026-12-24T00:11:59+00:00",
+ "jours_couverts": 64,
+ "total": 83,
+ "liens_non_resolus": 83,
  "jours": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "items": [],
+   "collecte": "2026-12-24T00:11:59+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "u64aeac1d",
+     "title": "Autour du prince Albert II de Monaco, l’association D’Amore Psy célèbre dix ans d’engagement, de solidarité et de belles rencontres humaines",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVnQtVl9FQS1HWC0xOUhROTlfVUp0cHF2QnhqcHVaTm1nbDJFM19tZ2V6TXdKaVRYY0g1dlRlOHFQMFNJQU5yZXF1MElqam5udWVVMXh3ZFBFNTVoT29mMk8ySFprcUJhc2VUYmRCNzREaXF6c2VyTlRaVktrdHl2VzdPU3JTZVJQejJna3F5eXAwdi1FQVJfemgzLUxEMXlQX19nQ244Yld4TDhxQk5rUWlwejllYVlvRDhYRmNmYjR1QlhZYUpvcXdLVDBvcGlVVlBOTldlSDdpVC1ubjdUbzh1cUp3dlJIRmVMd3Z5TGNFM0UyRmtRaWFwYV9icl9CX25Mb21YQmtGRDhmS1RsSFJydDFwckU?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Nice-Matin",
+     "published": "2026-12-23",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-23T09:49:49+00:00",
    "flux": [
     {

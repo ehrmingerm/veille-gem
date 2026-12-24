@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-23T09:49:49+00:00",
+ "genere": "2026-12-24T00:11:59+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,7 +10,7 @@
    "retenus": 8,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-22"
+   "plus_recent": "2026-12-23"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -45,6 +45,14 @@
  ],
  "total": 10,
  "items": [
+  {
+   "id": "u64aeac1d",
+   "title": "Autour du prince Albert II de Monaco, l’association D’Amore Psy célèbre dix ans d’engagement, de solidarité et de belles rencontres humaines",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVnQtVl9FQS1HWC0xOUhROTlfVUp0cHF2QnhqcHVaTm1nbDJFM19tZ2V6TXdKaVRYY0g1dlRlOHFQMFNJQU5yZXF1MElqam5udWVVMXh3ZFBFNTVoT29mMk8ySFprcUJhc2VUYmRCNzREaXF6c2VyTlRaVktrdHl2VzdPU3JTZVJQejJna3F5eXAwdi1FQVJfemgzLUxEMXlQX19nQ244Yld4TDhxQk5rUWlwejllYVlvRDhYRmNmYjR1QlhZYUpvcXdLVDBvcGlVVlBOTldlSDdpVC1ubjdUbzh1cUp3dlJIRmVMd3Z5TGNFM0UyRmtRaWFwYV9icl9CX25Mb21YQmtGRDhmS1RsSFJydDFwckU?oc=5",
+   "source": "Nice-Matin",
+   "published": "2026-12-23",
+   "feed": "terme-exact"
+  },
   {
    "id": "uc00f9c09",
    "title": "« Il y a toujours un besoin de rencontre » : au centre socioculturel à Châteaubriant, le repas partagé de Noël ne laisse personne de côté",
@@ -106,14 +114,6 @@
    "title": "Le Groupe d’entraide mutuelle de Bressuire rassemblé à la Guinguette à Jéjé",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX21mYVJ2X2VQcTlpajBTbWpCaFhfWkhiNUFIa1lHX0pFWlhfenVINno3M3NHRVRncFlxQTBQLThqYzZVWnpjS0oyVjdqTTZzamgwTUJBeUtzLWU5TTFqUG5ISzhTWVBpX1J6M3NLX240RGFKX2dKbjZzZnRNRVFqbnd5RWUzazhwTEV4cmthOEZ2NGJiSkxTSDlHcm95TEtZZXhQUGtHUndBV3NqdzBlSjdOTFhVb0x5YzYtOTlYUFZ1M1NhSGUyY0MteWo?oc=5",
    "source": "lanouvellerepublique.fr",
-   "published": "2026-12-11",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u4503cdaf",
-   "title": "Salvagnac. Des créations solidaires au marché",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjVrc3ZWZ2hNYzk4UUFhZU1JNTREd2lwaDV3cTNncmpNUzdXTE5wUTkzc18yZUJnQ0RmZHpDckN6TFFWa1o4TFVrZU14ZzVrRHFSM1o4cE04TXZ5eGo0TTl4dmFaUEZqc1d0R3V2dmhKY0M3RTZVeFk0Y2lpY2NPS3dZQmk5NkZkNEZ3?oc=5",
-   "source": "ladepeche.fr",
    "published": "2026-12-11",
    "feed": "terme-exact"
   },
