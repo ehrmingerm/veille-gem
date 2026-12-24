@@ -1,18 +1,31 @@
 {
- "maj": "2026-12-24T00:11:59+00:00",
+ "maj": "2026-12-24T10:08:52+00:00",
  "jours_couverts": 64,
- "total": 83,
- "liens_non_resolus": 83,
+ "total": 84,
+ "liens_non_resolus": 84,
  "jours": [
   {
    "date": "2026-12-24",
-   "items": [],
-   "collecte": "2026-12-24T00:11:59+00:00",
+   "items": [
+    {
+     "id": "uf02a2339",
+     "title": "Un Noël solidaire et survolté pour des adultes handicapés d’Angoulême",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcy1xdm1BazhYNG02NmRtWHp5VGZnbXlCYXJRSzRhN1ZNYURQNG9rVlp2MERCTmgtUkF2Uk02N1pvSlhOampxczdRc0phMllTT3drUFpObU1XaWpyN2ZSQmJDcEJvOUdDYjdsWVpqY3kzcG0td1U0S0lPTGZ4VDJqdnBma3pDa09BM3pIUzN0VEsyRFhHZnRtb2xPNWxQc2NqWWlPNS0xN2RsR1dEVW5qdE5oUGNkZzJwUWxhMHp4Tng4MW5iRFFnSm5R?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Charente Libre",
+     "published": "2026-12-24",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2026-12-24T10:08:52+00:00",
    "flux": [
     {
      "cle": "terme-exact",
      "etat": "ok",
-     "retenus": 8
+     "retenus": 9
     },
     {
      "cle": "terme-exact-pluriel",
@@ -22,7 +35,7 @@
     {
      "cle": "sigle-qualifie",
      "etat": "ok",
-     "retenus": 2
+     "retenus": 1
     },
     {
      "cle": "federation",

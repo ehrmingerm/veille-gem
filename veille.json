@@ -1,16 +1,16 @@
 {
- "genere": "2026-12-24T00:11:59+00:00",
+ "genere": "2026-12-24T10:08:52+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 8,
-   "retenus": 8,
+   "bruts": 9,
+   "retenus": 9,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-23"
+   "plus_recent": "2026-12-24"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -26,8 +26,8 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 1,
+   "retenus": 1,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-13"
@@ -43,8 +43,16 @@
    "plus_recent": ""
   }
  ],
- "total": 10,
+ "total": 11,
  "items": [
+  {
+   "id": "uf02a2339",
+   "title": "Un Noël solidaire et survolté pour des adultes handicapés d’Angoulême",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcy1xdm1BazhYNG02NmRtWHp5VGZnbXlCYXJRSzRhN1ZNYURQNG9rVlp2MERCTmgtUkF2Uk02N1pvSlhOampxczdRc0phMllTT3drUFpObU1XaWpyN2ZSQmJDcEJvOUdDYjdsWVpqY3kzcG0td1U0S0lPTGZ4VDJqdnBma3pDa09BM3pIUzN0VEsyRFhHZnRtb2xPNWxQc2NqWWlPNS0xN2RsR1dEVW5qdE5oUGNkZzJwUWxhMHp4Tng4MW5iRFFnSm5R?oc=5",
+   "source": "Charente Libre",
+   "published": "2026-12-24",
+   "feed": "terme-exact"
+  },
   {
    "id": "u64aeac1d",
    "title": "Autour du prince Albert II de Monaco, l’association D’Amore Psy célèbre dix ans d’engagement, de solidarité et de belles rencontres humaines",
@@ -118,11 +126,11 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u4dbdb53e",
-   "title": "L’association Pierre de Lune a remis des colis de Noël au réseau fraternel du centre communal d’action sociale",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEhodkU1RnQzYUF2clctTXYxLWpvOFpKTml0c1dBenhaRGNXT2lrbHJhaWRaS1dlQ1g1djBSWHlfZjB4R0k5dXFJX01OTjgxLVVSU0dkWW1uTXRJVFA5LURubURiQWtzNFhlWi1oTjQwcXlrNTdfbW9tQjUxcVZ4OEZ0SURvWFhhZGZhVEc5VXdBcHRmU2FWb2ZwUjdxRmNHREozRlRBLVZlcXd3cktpOWJheWlXaVNkdDNlWlZfUmJTbjkwVkttVTFPcmw2ajJlUEFjT1hwVWh0QzdBalk3MDVHT0d5Y1YycF9MLWJxQTNNUzg5aHc?oc=5",
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-12-10",
+   "id": "u4503cdaf",
+   "title": "Salvagnac. Des créations solidaires au marché",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbjVrc3ZWZ2hNYzk4UUFhZU1JNTREd2lwaDV3cTNncmpNUzdXTE5wUTkzc18yZUJnQ0RmZHpDckN6TFFWa1o4TFVrZU14ZzVrRHFSM1o4cE04TXZ5eGo0TTl4dmFaUEZqc1d0R3V2dmhKY0M3RTZVeFk0Y2lpY2NPS3dZQmk5NkZkNEZ3?oc=5",
+   "source": "ladepeche.fr",
+   "published": "2026-12-11",
    "feed": "terme-exact"
   }
  ]
