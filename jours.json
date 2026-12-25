@@ -1,9 +1,36 @@
 {
- "maj": "2026-12-24T10:08:52+00:00",
- "jours_couverts": 64,
- "total": 84,
- "liens_non_resolus": 84,
+ "maj": "2026-12-25T00:05:07+00:00",
+ "jours_couverts": 65,
+ "total": 85,
+ "liens_non_resolus": 85,
  "jours": [
+  {
+   "date": "2026-12-25",
+   "items": [],
+   "collecte": "2026-12-25T00:05:07+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "items": [
@@ -14,6 +41,18 @@
      "gnews": "",
      "resolu": false,
      "source": "Charente Libre",
+     "published": "2026-12-24",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u253883a4",
+     "title": "Le Fouilloux. À Montendre, le GEM renforce les liens par la médiation équine",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTRKYmo1emtBZUpXdENONHZMamoyQ21ZMGJOQnZ2OUJjaF9OQVRfQ0hPWndtSWlqOW42WjVXbjN3T2hrdXRKa3dLd3BxckhLRmhYdnFPYzhNUjZqYzJxcy1DaEoyRjM2eWw5dlp4VXI1U25aWjVfQmxkNGFMT19IQ055ajRhMDZVQy1GRXZ2a3djX2xTMXlNT1N0azgxWDV2emVtYS03d0RoZ3laOEJUdWRCbVFiN0JaNUFvVA?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "hautesaintonge.fr",
      "published": "2026-12-24",
      "feed": "terme-exact",
      "summary": "",
