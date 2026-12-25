@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-25T00:05:07+00:00",
+ "genere": "2026-12-25T10:17:23+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 9,
-   "retenus": 9,
+   "bruts": 8,
+   "retenus": 8,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-24"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 11,
+ "total": 10,
  "items": [
   {
    "id": "u253883a4",
@@ -124,14 +124,6 @@
    "source": "La Montagne",
    "published": "2026-12-12",
    "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "uf4f181d1",
-   "title": "Le Groupe d’entraide mutuelle de Bressuire rassemblé à la Guinguette à Jéjé",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX21mYVJ2X2VQcTlpajBTbWpCaFhfWkhiNUFIa1lHX0pFWlhfenVINno3M3NHRVRncFlxQTBQLThqYzZVWnpjS0oyVjdqTTZzamgwTUJBeUtzLWU5TTFqUG5ISzhTWVBpX1J6M3NLX240RGFKX2dKbjZzZnRNRVFqbnd5RWUzazhwTEV4cmthOEZ2NGJiSkxTSDlHcm95TEtZZXhQUGtHUndBV3NqdzBlSjdOTFhVb0x5YzYtOTlYUFZ1M1NhSGUyY0MteWo?oc=5",
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-12-11",
-   "feed": "terme-exact"
   }
  ]
 }
