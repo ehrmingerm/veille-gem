@@ -1,12 +1,81 @@
 {
- "maj": "2026-12-25T10:17:23+00:00",
- "jours_couverts": 65,
- "total": 85,
- "liens_non_resolus": 85,
+ "maj": "2026-12-27T23:43:41+00:00",
+ "jours_couverts": 67,
+ "total": 90,
+ "liens_non_resolus": 90,
  "jours": [
   {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "items": [],
+   "collecte": "2026-12-27T23:43:41+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "u1ba29506",
+     "title": "Charente-Maritime. À Montendre, le GEM renforce les liens par la médiation équine",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMko0UnVKWWZaeExmM0FPWVBSX2tLOVJpWm5GZ1Y4NktFTl9ERnRxNlR6VVV2VHU5M0pmY0xPdmI3Z1JVeDBRNVZYOFVMZEp1M0RwNEp6YkRhZW1fd3RtSUw1eExQbTlUVHQwbmFGT3g4Z2gwUHpJTFNRNFY0T0JLRTY1LWpldzQ1UUlBcDd2YkswbURsWmFONlRBTlphYm5BNy1yd29XN1hNRUVOQV9uTDJJeUZxQU1aQTVfdVdGYzZzS1E?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "hautesaintonge.fr",
+     "published": "2026-12-26",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "u7030921a",
+     "title": "Famille, enfance, cadeaux… Cinq membres du Groupe d’entraide mutuelle de Bayeux racontent leur plus beau souvenir de Noël",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN2RscUd2bW5CTGZCZEJBNE5jaWRodXJITmI1RjBLU0VKVk9tRGNzV2JSZWFpSGF1QTFVUGVncTVsX1RYYTJOV1pkUFNIV1JKZXR3alpYR1dhQTNEcGQtcFNrRE1sTDRNem1zNEVxOEVXbEFyb1poVTM5U3JhaEc1eEpJdlpsdmxBYVNfZ0k2bzJvd2lYNEtaWGxpX0lXRl9ESXRyZlVKSl9FM1lYVXZPRjhEVE5sM29IOWFSd09neEJnZEJZbmJ2dUdlOWl1aGxtRmpGMUhkWXpNUXVCNEhOX2RsdHdSX2JfeUFNaV9qbjRya3dsRVhXUV9GWWtlSW1hQnJzSW9B?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "maville.com",
+     "published": "2026-12-25",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u743b654b",
+     "title": "REPORTAGE. Cette association de Dinan a permis à des personnes seules de se réunir pour le réveillon de Noël",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeE5kVmdDNzdfRF9FUXEtNDVCT0t0NG85dzFXb2JvTFFKOXBiZFE3RnViVUpibmZsT3oxQlhad3d5THJMX1Q5TTUtdWt0Mkh0anA2S050LXNRZV93V2lpWDhMRTJSeUpsazhaUVpoZU1DcVVDNHZJdHhhV2pucGR0amg3U1NBQ1RSaWNQWnFRSzdXVlJ1SFgyUDhSTkM5UVFtNTNFWE96WFljLS1YOXFyd0lkVVR5VlV2ME5EVUQyWVBRU0RrMVZ0T1hpcktWaHMwY1Rnb2h2ZUd5ZFFocjJ3WEtuYVc3S0dMTkhHMi1HYkdrbm53WWJWNk1UTkI0UEl6T0pHbTFrZkwzcW1vX0ZuNzVsemdaWU1yS2dR?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Ouest-France",
+     "published": "2026-12-25",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-25T10:17:23+00:00",
    "flux": [
     {
@@ -53,6 +122,18 @@
      "gnews": "",
      "resolu": false,
      "source": "hautesaintonge.fr",
+     "published": "2026-12-24",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "u6fe90cc7",
+     "title": "Frouard. Le GEM Val de Lorraine réunit ses adhérents pour les fêtes et lutte contre l’isolement",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXFDTkZUTmVlVnNYWWZBcE04M3ZaWmRqbkMzZDlZN2JaN3F3ZkxGNlY2d2tTT2J2aHBtdHlZVWVQd0JHTGN2bm5CNTZCQTAtR0hrVVNrZWlPMmp2dVpNSmI4U2trWDNsMFE3b3YtNHhjVEhMNEl2ZllCTjVWckhRZmhGQkVLczVFTkVWbWh3amhXRURRQU1nYnppNkVKbGZ5WFFwdVBMbDJ0MWZUZVU3bnVlcUJtVW91SUdNUkRJSEd2Ukw3aGRXb2VacUk0NXM?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "L'Est Républicain",
      "published": "2026-12-24",
      "feed": "terme-exact",
      "summary": "",
@@ -225,6 +306,18 @@
      "gnews": "",
      "resolu": false,
      "source": "L'Alsace",
+     "published": "2026-12-20",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    },
+    {
+     "id": "uad7acf25",
+     "title": "Albertville. Les adhérents du GEM Renaissance préparent Noël",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWJvZTFzalZyVll5WldvVE5RZVR6U1dKNHZvX2hiZk1CNWJOWVBaeFJpcWdOS3M0Z1ZNanVvRnJaOUdnTXNzVmZJeWZKd2FDRGhYQVE2akpITUFHYTlxRm96TXVsNzZEdVBpWWZEVGhQeXFHRW9ERWhaeV90UnY1U1QtWVVsd3JmN25XUGltcnU2QTFvaHNr?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Le Dauphiné Libéré",
      "published": "2026-12-20",
      "feed": "terme-exact",
      "summary": "",

@@ -1,23 +1,23 @@
 {
- "genere": "2026-12-25T10:17:23+00:00",
+ "genere": "2026-12-27T23:43:41+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 8,
-   "retenus": 8,
+   "bruts": 12,
+   "retenus": 12,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-24"
+   "plus_recent": "2026-12-26"
   },
   {
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 4,
-   "retenus": 4,
+   "bruts": 1,
+   "retenus": 1,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-22"
@@ -26,11 +26,11 @@
    "cle": "sigle-qualifie",
    "requete": "GEM (\"santé mentale\" OR \"handicap psychique\" OR \"pair-aidance\") when:14d",
    "etat": "ok",
-   "bruts": 1,
-   "retenus": 1,
+   "bruts": 0,
+   "retenus": 0,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-13"
+   "plus_recent": ""
   },
   {
    "cle": "federation",
@@ -46,10 +46,34 @@
  "total": 10,
  "items": [
   {
-   "id": "u253883a4",
-   "title": "Le Fouilloux. À Montendre, le GEM renforce les liens par la médiation équine",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTRKYmo1emtBZUpXdENONHZMamoyQ21ZMGJOQnZ2OUJjaF9OQVRfQ0hPWndtSWlqOW42WjVXbjN3T2hrdXRKa3dLd3BxckhLRmhYdnFPYzhNUjZqYzJxcy1DaEoyRjM2eWw5dlp4VXI1U25aWjVfQmxkNGFMT19IQ055ajRhMDZVQy1GRXZ2a3djX2xTMXlNT1N0azgxWDV2emVtYS03d0RoZ3laOEJUdWRCbVFiN0JaNUFvVA?oc=5",
+   "id": "u1ba29506",
+   "title": "Charente-Maritime. À Montendre, le GEM renforce les liens par la médiation équine",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMko0UnVKWWZaeExmM0FPWVBSX2tLOVJpWm5GZ1Y4NktFTl9ERnRxNlR6VVV2VHU5M0pmY0xPdmI3Z1JVeDBRNVZYOFVMZEp1M0RwNEp6YkRhZW1fd3RtSUw1eExQbTlUVHQwbmFGT3g4Z2gwUHpJTFNRNFY0T0JLRTY1LWpldzQ1UUlBcDd2YkswbURsWmFONlRBTlphYm5BNy1yd29XN1hNRUVOQV9uTDJJeUZxQU1aQTVfdVdGYzZzS1E?oc=5",
    "source": "hautesaintonge.fr",
+   "published": "2026-12-26",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u7030921a",
+   "title": "Famille, enfance, cadeaux… Cinq membres du Groupe d’entraide mutuelle de Bayeux racontent leur plus beau souvenir de Noël",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN2RscUd2bW5CTGZCZEJBNE5jaWRodXJITmI1RjBLU0VKVk9tRGNzV2JSZWFpSGF1QTFVUGVncTVsX1RYYTJOV1pkUFNIV1JKZXR3alpYR1dhQTNEcGQtcFNrRE1sTDRNem1zNEVxOEVXbEFyb1poVTM5U3JhaEc1eEpJdlpsdmxBYVNfZ0k2bzJvd2lYNEtaWGxpX0lXRl9ESXRyZlVKSl9FM1lYVXZPRjhEVE5sM29IOWFSd09neEJnZEJZbmJ2dUdlOWl1aGxtRmpGMUhkWXpNUXVCNEhOX2RsdHdSX2JfeUFNaV9qbjRya3dsRVhXUV9GWWtlSW1hQnJzSW9B?oc=5",
+   "source": "maville.com",
+   "published": "2026-12-25",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u743b654b",
+   "title": "REPORTAGE. Cette association de Dinan a permis à des personnes seules de se réunir pour le réveillon de Noël",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeE5kVmdDNzdfRF9FUXEtNDVCT0t0NG85dzFXb2JvTFFKOXBiZFE3RnViVUpibmZsT3oxQlhad3d5THJMX1Q5TTUtdWt0Mkh0anA2S050LXNRZV93V2lpWDhMRTJSeUpsazhaUVpoZU1DcVVDNHZJdHhhV2pucGR0amg3U1NBQ1RSaWNQWnFRSzdXVlJ1SFgyUDhSTkM5UVFtNTNFWE96WFljLS1YOXFyd0lkVVR5VlV2ME5EVUQyWVBRU0RrMVZ0T1hpcktWaHMwY1Rnb2h2ZUd5ZFFocjJ3WEtuYVc3S0dMTkhHMi1HYkdrbm53WWJWNk1UTkI0UEl6T0pHbTFrZkwzcW1vX0ZuNzVsemdaWU1yS2dR?oc=5",
+   "source": "Ouest-France",
+   "published": "2026-12-25",
+   "feed": "terme-exact"
+  },
+  {
+   "id": "u6fe90cc7",
+   "title": "Frouard. Le GEM Val de Lorraine réunit ses adhérents pour les fêtes et lutte contre l’isolement",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXFDTkZUTmVlVnNYWWZBcE04M3ZaWmRqbkMzZDlZN2JaN3F3ZkxGNlY2d2tTT2J2aHBtdHlZVWVQd0JHTGN2bm5CNTZCQTAtR0hrVVNrZWlPMmp2dVpNSmI4U2trWDNsMFE3b3YtNHhjVEhMNEl2ZllCTjVWckhRZmhGQkVLczVFTkVWbWh3amhXRURRQU1nYnppNkVKbGZ5WFFwdVBMbDJ0MWZUZVU3bnVlcUJtVW91SUdNUkRJSEd2Ukw3aGRXb2VacUk0NXM?oc=5",
+   "source": "L'Est Républicain",
    "published": "2026-12-24",
    "feed": "terme-exact"
   },
@@ -78,19 +102,11 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ufb52e2d",
+   "id": "ub1e34c63",
    "title": "À Saint-Lô, un coup de pouce de 9 000 € pour le Groupe d’entraide mutuelle Les Manchots troubles du spectre autistique avec le Rotary club",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVEptb1lDSU5DcU1tczZhendNanhpRUh5bnZURzFaZ0g5OG9Jd1pONFdiNVI0bUlYUFhQc0syNFZmNnNuUFNRd2gwUFEzTWxHN1Q4LWJZZXM5cW1nbldOZTJTc045emp1bHVVWXQ1djRfczRBMld6SnVYc08yZ3lOU2hUekc0aFpXT2lOR3p0Yy1IR1Z3RUw3Sm9PaFJjMUhqNXQxUTlIcDc1V2U1c2J1OWI5VF9VaTV6dlY1RTZ1V0R2OVlHWEpHM2FPY2ZyenFpZy14UjVqeV9iSlJnY21rYjZlNXJaRlhxWWxucktVdEJmbGpfR01CdnhBbkZhWmhTOHVBTkZjaDBuMG9NbGVRRmZHS0M3NEJHWTBva2pINWZPR21hQy1GVjdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPY1JhazRzbnA1Rjd5ZEVTNUozUTZvWTNIUDg4Z3hWOUtUaXRoa2lfX1lKeGg0MG1sNmo0eHhMc3dQWFdicHUwYk1BS1NYeEVLaXd0TnpycGdhQVI1aGpmM2RjaV81eDZmbldwcFVjUXoyMkdYVHZNeVhKdzRRaDV3NUJyREMySW1rbk1pWTRVNmFlTGp4YjBvR2tzaTFHWDJIVlBtamlZeTdyQS1lWFdSOWpJck5qMnQzeE1QSjhDUHozenNRXzJyYWc4UUVRYkRGUnVuSUpCaWtWZFRRZlRINWxzakFpOVlUWG0wd1B4RUdoVlhpdnNYZ0tmRXZBY3BOa2RHdlRwbmFMUU5MWDNnbXZOeTktVUh0YmdYUERaSWxRSnFGaGdWRnpyeUlrSEdYSFBj?oc=5",
    "source": "maville.com",
    "published": "2026-12-22",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "ue15d0e5a",
-   "title": "Sandra, adhérente devenue secrétaire d’un Groupe d’entraide mutuelle : « Ici j’ai ma place »",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGdvVU51NHBETElTVGtieEtQMjhpZjl4blBFSzhyR3hsRmdYc0xqTkJoNklHZHkwNVgxOTRCbVNkT1N1NkhOWlZ4RFd2VFpsaFlZMWNxbDh0S016YkF1Y1NRN0NOMU1Zc0NYNms0M3FIV0ZYRDhDc2F0Ri12YUstWlRZT3RyTWJzOUJkd3RoM2RaeFVDNUJPNGkyNWtpSGFKODFCX2tkRElfWUdKSEVJbTFHSE5JbVYyZF9CUHpYbUM2YXM?oc=5",
-   "source": "L'Alsace",
-   "published": "2026-12-21",
    "feed": "terme-exact"
   },
   {
@@ -102,28 +118,12 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ufd1b8856",
-   "title": "A Narbonne, le Dakilla Squad réalise un début de saison en fanfare tout en poursuivant ses actions sociales et d'inclusion",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2F6RWdMak80M1ptUy1VWF9Lb0F2eUJKcFJSZms4M1B6TXJCQjVacVdlbnBfOUN6cVV6dEU5dE9vM3o3X05pSjlLS1kwSWRPWUdTMXFzbnZfQzNUZmlqaDlRODlKanFUeE55N1ZqV2hublpKaFpoenl5RjZLRmZFTTlZaEczbFFzYTgzRWFOQWd4dGhMSGNQNmRtVzIwbWZtRFFUVURIaVVmQXhPQmdHZE5TMkdvQTBsckRWS1hIR1Q0akdCSVVyNWxBQnd4aFFTWGZ1czBfZnNOU3Y0dThLOVZ0cmpYOHl0clgwak9LU1dBRk85NnFLZVZ4cDJGNUkyTWc?oc=5",
-   "source": "L'Indépendant",
-   "published": "2026-12-16",
-   "feed": "terme-exact-pluriel"
-  },
-  {
-   "id": "uf90271e2",
-   "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
-   "source": "Le Bien Public",
-   "published": "2026-12-13",
-   "feed": "sigle-qualifie"
-  },
-  {
-   "id": "u881f2bc9",
-   "title": "Uzerche : le documentaire \"Le premier jour du reste de notre vie\" donne la parole aux cérébro-lésés",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaU1TZFBaY2FPLXdEbmFvVWpWSHJoZHRwckpGRFhrUURtdWU2QWlZekFZV29UaUtxUlM4Rl8xdWR0SER1Y2JEYi1rcWNHQlZ3ZmhVMGZhaDlGSHUwNUFEclQ5c0ZuMkVaeVZRYUhoX2tVbnJVYndGOFVXZmtBZEphOVpjV0I1OUtmNUpqc3NzWDNfb3k4NHJmUldYWHdRMVJOaWs2REw4WmZxdlcwRTBwR0lubnBNSU55S2RLOTdPd1BuNXA5ZEprZXBEak9JelhhNlZfejdVSjVaVnZlaENlWi1mRFFjb2Vu?oc=5",
-   "source": "La Montagne",
-   "published": "2026-12-12",
-   "feed": "terme-exact-pluriel"
+   "id": "uad7acf25",
+   "title": "Albertville. Les adhérents du GEM Renaissance préparent Noël",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWJvZTFzalZyVll5WldvVE5RZVR6U1dKNHZvX2hiZk1CNWJOWVBaeFJpcWdOS3M0Z1ZNanVvRnJaOUdnTXNzVmZJeWZKd2FDRGhYQVE2akpITUFHYTlxRm96TXVsNzZEdVBpWWZEVGhQeXFHRW9ERWhaeV90UnY1U1QtWVVsd3JmN25XUGltcnU2QTFvaHNr?oc=5",
+   "source": "Le Dauphiné Libéré",
+   "published": "2026-12-20",
+   "feed": "terme-exact"
   }
  ]
 }
