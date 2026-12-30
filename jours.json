@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T01:17:32+00:00",
+ "maj": "2026-12-30T10:34:58+00:00",
  "jours_couverts": 70,
  "total": 91,
  "liens_non_resolus": 91,
@@ -7,7 +7,7 @@
   {
    "date": "2026-12-30",
    "items": [],
-   "collecte": "2026-12-30T01:17:32+00:00",
+   "collecte": "2026-12-30T10:34:58+00:00",
    "flux": [
     {
      "cle": "terme-exact",
@@ -17,7 +17,7 @@
     {
      "cle": "terme-exact-pluriel",
      "etat": "ok",
-     "retenus": 2
+     "retenus": 1
     },
     {
      "cle": "sigle-qualifie",

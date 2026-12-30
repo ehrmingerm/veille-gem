@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T01:17:32+00:00",
+ "genere": "2026-12-30T10:34:58+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -16,8 +16,8 @@
    "cle": "terme-exact-pluriel",
    "requete": "\"groupes d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 2,
-   "retenus": 2,
+   "bruts": 1,
+   "retenus": 1,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-22"
@@ -43,7 +43,7 @@
    "plus_recent": ""
   }
  ],
- "total": 11,
+ "total": 10,
  "items": [
   {
    "id": "u288d028e",
@@ -110,9 +110,9 @@
    "feed": "terme-exact"
   },
   {
-   "id": "ub1e34c63",
+   "id": "u53e79f65",
    "title": "À Saint-Lô, un coup de pouce de 9 000 € pour le Groupe d’entraide mutuelle Les Manchots troubles du spectre autistique avec le Rotary club",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPY1JhazRzbnA1Rjd5ZEVTNUozUTZvWTNIUDg4Z3hWOUtUaXRoa2lfX1lKeGg0MG1sNmo0eHhMc3dQWFdicHUwYk1BS1NYeEVLaXd0TnpycGdhQVI1aGpmM2RjaV81eDZmbldwcFVjUXoyMkdYVHZNeVhKdzRRaDV3NUJyREMySW1rbk1pWTRVNmFlTGp4YjBvR2tzaTFHWDJIVlBtamlZeTdyQS1lWFdSOWpJck5qMnQzeE1QSjhDUHozenNRXzJyYWc4UUVRYkRGUnVuSUpCaWtWZFRRZlRINWxzakFpOVlUWG0wd1B4RUdoVlhpdnNYZ0tmRXZBY3BOa2RHdlRwbmFMUU5MWDNnbXZOeTktVUh0YmdYUERaSWxRSnFGaGdWRnpyeUlrSEdYSFBj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPV0dJU0JlaHhiZm9wbzlHMGRkelJIMUZ5aURKUUZnbDZKb2NuLXJtWVgyNzN6OE5PUmtZMUhZSlM2RzdaUXotNWxaaWhkR2o3bEhTWG1zQzg3cXNGMEFJZDFsRERYbURPV3llSTJkN1hHeG1EcExOdEJQU3VfSldnUUtwdjJKTlJxQ2pVWWhiUXVVQXFkelVjQjhNUGRDS3Q5ZDF5bE5laHdnU1d0QU1jOTQ2RTQzTi05ckYycjZORHJnNUNGYWZ2dzNWUUQ1dTltQ1NSRUFYcFl0ZjhIOUhIazFObzRTVkQwSTFjTWluVWZIQ2lnTWhWYkpsRHdNUE82bG9jSG5TdkFFc2s0T2tPcERLM2cwaEVsX2s4cGJtcnQ5SHNkckw0Ug?oc=5",
    "source": "maville.com",
    "published": "2026-12-22",
    "feed": "terme-exact"
@@ -124,14 +124,6 @@
    "source": "Le Télégramme",
    "published": "2026-12-21",
    "feed": "terme-exact"
-  },
-  {
-   "id": "ufd1b8856",
-   "title": "A Narbonne, le Dakilla Squad réalise un début de saison en fanfare tout en poursuivant ses actions sociales et d'inclusion",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2F6RWdMak80M1ptUy1VWF9Lb0F2eUJKcFJSZms4M1B6TXJCQjVacVdlbnBfOUN6cVV6dEU5dE9vM3o3X05pSjlLS1kwSWRPWUdTMXFzbnZfQzNUZmlqaDlRODlKanFUeE55N1ZqV2hublpKaFpoenl5RjZLRmZFTTlZaEczbFFzYTgzRWFOQWd4dGhMSGNQNmRtVzIwbWZtRFFUVURIaVVmQXhPQmdHZE5TMkdvQTBsckRWS1hIR1Q0akdCSVVyNWxBQnd4aFFTWGZ1czBfZnNOU3Y0dThLOVZ0cmpYOHl0clgwak9LU1dBRk85NnFLZVZ4cDJGNUkyTWc?oc=5",
-   "source": "L'Indépendant",
-   "published": "2026-12-16",
-   "feed": "terme-exact-pluriel"
   }
  ]
 }
