@@ -1,12 +1,52 @@
 {
- "maj": "2026-12-29T10:46:15+00:00",
- "jours_couverts": 69,
- "total": 90,
- "liens_non_resolus": 90,
+ "maj": "2026-12-30T01:17:32+00:00",
+ "jours_couverts": 70,
+ "total": 91,
+ "liens_non_resolus": 91,
  "jours": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "items": [],
+   "collecte": "2026-12-30T01:17:32+00:00",
+   "flux": [
+    {
+     "cle": "terme-exact",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "terme-exact-pluriel",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "sigle-qualifie",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "federation",
+     "etat": "ok",
+     "retenus": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "u288d028e",
+     "title": "Mirecourt. À Mirecourt, le Groupe d'entraide mutuelle (Gem) offre des cadeaux de Noël à tous ses adhérents",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUmxDM3hTTEpodmpuR09ONTktRDdyeEhHUVhKVG9pMDEtUHQ0YWhHM0JQNklrOEN4TkVFYnJNMl9EZTJPTGliUVF4UV9FNGQ2bjJ4SS1mNEM3SENVWndBQmhTRjEtYlFnc2xTNXZocDlfRWZueTdhUGswWE1FNXNIY2NWWkQzTXVjekRXaVVXSGFId3JyUXcyODhSUENRellrNHF1aUV5bU44TnphZHd0UTVpMlljQ182VzQyUWdESDhaQTdITFFOZDV6VVNMZDFPME14d3Jicw?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "Vosges Matin",
+     "published": "2026-12-29",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
    "collecte": "2026-12-29T10:46:15+00:00",
    "flux": [
     {
