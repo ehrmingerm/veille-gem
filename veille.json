@@ -1,13 +1,13 @@
 {
- "genere": "2026-12-30T10:34:58+00:00",
+ "genere": "2026-12-31T00:59:35+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
    "cle": "terme-exact",
    "requete": "\"groupe d'entraide mutuelle\" when:14d",
    "etat": "ok",
-   "bruts": 12,
-   "retenus": 12,
+   "bruts": 11,
+   "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
    "plus_recent": "2026-12-29"
@@ -62,17 +62,17 @@
    "feed": "terme-exact"
   },
   {
-   "id": "u7030921a",
-   "title": "Famille, enfance, cadeaux… Cinq membres du Groupe d’entraide mutuelle de Bayeux racontent leur plus beau souvenir de Noël",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN2RscUd2bW5CTGZCZEJBNE5jaWRodXJITmI1RjBLU0VKVk9tRGNzV2JSZWFpSGF1QTFVUGVncTVsX1RYYTJOV1pkUFNIV1JKZXR3alpYR1dhQTNEcGQtcFNrRE1sTDRNem1zNEVxOEVXbEFyb1poVTM5U3JhaEc1eEpJdlpsdmxBYVNfZ0k2bzJvd2lYNEtaWGxpX0lXRl9ESXRyZlVKSl9FM1lYVXZPRjhEVE5sM29IOWFSd09neEJnZEJZbmJ2dUdlOWl1aGxtRmpGMUhkWXpNUXVCNEhOX2RsdHdSX2JfeUFNaV9qbjRya3dsRVhXUV9GWWtlSW1hQnJzSW9B?oc=5",
-   "source": "maville.com",
+   "id": "u743b654b",
+   "title": "REPORTAGE. Cette association de Dinan a permis à des personnes seules de se réunir pour le réveillon de Noël",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeE5kVmdDNzdfRF9FUXEtNDVCT0t0NG85dzFXb2JvTFFKOXBiZFE3RnViVUpibmZsT3oxQlhad3d5THJMX1Q5TTUtdWt0Mkh0anA2S050LXNRZV93V2lpWDhMRTJSeUpsazhaUVpoZU1DcVVDNHZJdHhhV2pucGR0amg3U1NBQ1RSaWNQWnFRSzdXVlJ1SFgyUDhSTkM5UVFtNTNFWE96WFljLS1YOXFyd0lkVVR5VlV2ME5EVUQyWVBRU0RrMVZ0T1hpcktWaHMwY1Rnb2h2ZUd5ZFFocjJ3WEtuYVc3S0dMTkhHMi1HYkdrbm53WWJWNk1UTkI0UEl6T0pHbTFrZkwzcW1vX0ZuNzVsemdaWU1yS2dR?oc=5",
+   "source": "Ouest-France",
    "published": "2026-12-25",
    "feed": "terme-exact"
   },
   {
-   "id": "u743b654b",
-   "title": "REPORTAGE. Cette association de Dinan a permis à des personnes seules de se réunir pour le réveillon de Noël",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeE5kVmdDNzdfRF9FUXEtNDVCT0t0NG85dzFXb2JvTFFKOXBiZFE3RnViVUpibmZsT3oxQlhad3d5THJMX1Q5TTUtdWt0Mkh0anA2S050LXNRZV93V2lpWDhMRTJSeUpsazhaUVpoZU1DcVVDNHZJdHhhV2pucGR0amg3U1NBQ1RSaWNQWnFRSzdXVlJ1SFgyUDhSTkM5UVFtNTNFWE96WFljLS1YOXFyd0lkVVR5VlV2ME5EVUQyWVBRU0RrMVZ0T1hpcktWaHMwY1Rnb2h2ZUd5ZFFocjJ3WEtuYVc3S0dMTkhHMi1HYkdrbm53WWJWNk1UTkI0UEl6T0pHbTFrZkwzcW1vX0ZuNzVsemdaWU1yS2dR?oc=5",
+   "id": "u6bb0ed12",
+   "title": "Famille, enfance, cadeaux… Cinq membres du Groupe d’entraide mutuelle de Bayeux racontent leur plus beau souvenir de Noël",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQaGludUJBTmlqaVZIeHRPaGwwNGFIWk9XclFXU1lCdXFUYXRTSC02NXcxVVFLV1Y4Yk5tb3cxcm9XM2swNVQ0THRVbjNYTmsxZTNRSUJ3WjROSzFhUVpaU1ZONzIzTVg2Z2w0di1NYlBFWFZkbHcwQ3hQWmNhQUVjd2RGNm9uNk9Bbm1QMUttRWw0MW9zN3FKbnpMMUI3VVI4Mm1tdlVZNUlhdmlZd2dCMUhrZjFhNkRqbWh1dmd5eTR0RW42eVROZTRXZ3Q4ZV9YbVhza2EwTEFianZuQjZEeWF0VkVzZGU4dWlONGN1YVhRa2JxbEl6cTFwNHVYWGZJaVVlN2VsYS1ZSDBJYjFDMVFYVXlYSTBVVlV3TF85NUFfUVZ0NU5oQ0VQSm8wZw?oc=5",
    "source": "Ouest-France",
    "published": "2026-12-25",
    "feed": "terme-exact"
