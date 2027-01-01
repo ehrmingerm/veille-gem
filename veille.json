@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T10:37:51+00:00",
+ "genere": "2027-01-01T01:21:03+00:00",
  "fenetre_jours": 14,
  "flux": [
   {
@@ -10,7 +10,7 @@
    "retenus": 11,
    "hors_fenetre": 0,
    "exclus": 0,
-   "plus_recent": "2026-12-29"
+   "plus_recent": "2026-12-31"
   },
   {
    "cle": "terme-exact-pluriel",
@@ -45,6 +45,14 @@
  ],
  "total": 10,
  "items": [
+  {
+   "id": "ua6a0a7d6",
+   "title": "\"Ne pas être seul pour passer la nouvelle année\" : ce réveillon solidaire à six euros mobilise 150 personnes pour rompre l'isolement",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPa0FCd0pSTE1LRnhPb0xveWtnQ2ZRTmozeFlrSG4wZC1BUHE2WXpoUGIyTGZOek45SlJ3a3RHV0NaeFZhS2JpaXJrMW1mcjE0Y0ZEMnptei1meHU0TWNiaUE4TEZpMHJpeW1ibVpDVmtMM09ha1NTbTVyc0IxNGl1NE8tYk84ZEVlOXhuc0dybjhaenk1N3c1Vkw4Unp4T00tWVVSU3FyQ1JsQUxBSXBPZkczZ25HZFRzc01zQU5idVlLb2VHTVFTa0Fnd250UlFmM2xlQkJHUGFWc0s5TzMxd1lnOTFPbXl2V3BDWnp5Z2RlR2YwWlRMcHdPbUU4T0FiTkQzN1RuMVNYWTNycGhweE5MV3hJQnlCUkpZbzdiRTJPNXkySnZuTDN6d3VsRnZpb0JDalA5c21oMTQ?oc=5",
+   "source": "France 3 Régions",
+   "published": "2026-12-31",
+   "feed": "terme-exact"
+  },
   {
    "id": "u288d028e",
    "title": "Mirecourt. À Mirecourt, le Groupe d'entraide mutuelle (Gem) offre des cadeaux de Noël à tous ses adhérents",
@@ -91,14 +99,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcy1xdm1BazhYNG02NmRtWHp5VGZnbXlCYXJRSzRhN1ZNYURQNG9rVlp2MERCTmgtUkF2Uk02N1pvSlhOampxczdRc0phMllTT3drUFpObU1XaWpyN2ZSQmJDcEJvOUdDYjdsWVpqY3kzcG0td1U0S0lPTGZ4VDJqdnBma3pDa09BM3pIUzN0VEsyRFhHZnRtb2xPNWxQc2NqWWlPNS0xN2RsR1dEVW5qdE5oUGNkZzJwUWxhMHp4Tng4MW5iRFFnSm5R?oc=5",
    "source": "Charente Libre",
    "published": "2026-12-24",
-   "feed": "terme-exact"
-  },
-  {
-   "id": "u64aeac1d",
-   "title": "Autour du prince Albert II de Monaco, l’association D’Amore Psy célèbre dix ans d’engagement, de solidarité et de belles rencontres humaines",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVnQtVl9FQS1HWC0xOUhROTlfVUp0cHF2QnhqcHVaTm1nbDJFM19tZ2V6TXdKaVRYY0g1dlRlOHFQMFNJQU5yZXF1MElqam5udWVVMXh3ZFBFNTVoT29mMk8ySFprcUJhc2VUYmRCNzREaXF6c2VyTlRaVktrdHl2VzdPU3JTZVJQejJna3F5eXAwdi1FQVJfemgzLUxEMXlQX19nQ244Yld4TDhxQk5rUWlwejllYVlvRDhYRmNmYjR1QlhZYUpvcXdLVDBvcGlVVlBOTldlSDdpVC1ubjdUbzh1cUp3dlJIRmVMd3Z5TGNFM0UyRmtRaWFwYV9icl9CX25Mb21YQmtGRDhmS1RsSFJydDFwckU?oc=5",
-   "source": "Nice-Matin",
-   "published": "2026-12-23",
    "feed": "terme-exact"
   },
   {
