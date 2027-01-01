@@ -1,13 +1,26 @@
 {
- "maj": "2027-01-01T01:21:03+00:00",
+ "maj": "2027-01-01T10:55:05+00:00",
  "jours_couverts": 72,
- "total": 92,
- "liens_non_resolus": 92,
+ "total": 93,
+ "liens_non_resolus": 93,
  "jours": [
   {
    "date": "2027-01-01",
-   "items": [],
-   "collecte": "2027-01-01T01:21:03+00:00",
+   "items": [
+    {
+     "id": "u1f3e8233",
+     "title": "Bolbec. Un GEM voit le jour pour \"rompre l'isolement\"",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWpsd25yYlMwRHVSS1BTRkdKajZSVXlTelkxMjR3aUJWeldlSnJjc202XzN1VXUyekNid0JHNVJVeFVpUEN3Yl9aZzkwR1Y1UDhlb2p6QXg0em1ZWlNxbmpSaHV1bkRVQmRrSGdYbE1Kb3JmcUY2SHZPdkxycUxUUmVDUENNLXlSbEhROXRNcTlWSEZxei1CaV9CYjREM2pDVnJB?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "lecourriercauchois.fr",
+     "published": "2027-01-01",
+     "feed": "terme-exact",
+     "summary": "",
+     "statut": ""
+    }
+   ],
+   "collecte": "2027-01-01T10:55:05+00:00",
    "flux": [
     {
      "cle": "terme-exact",
